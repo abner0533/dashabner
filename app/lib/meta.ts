@@ -1,5 +1,4 @@
 import snapshotData from "@/app/data/meta-snapshot.json";
-import { env as workerEnv } from "cloudflare:workers";
 
 type MetaAction = {
   action_type?: string;
@@ -175,8 +174,7 @@ export type MetricTotals = {
 const snapshot = snapshotData as MetaSnapshot;
 
 function runtimeEnv(key: string) {
-  const binding = (workerEnv as Record<string, string | undefined>)[key];
-  return binding || process.env[key];
+  return process.env[key];
 }
 
 const actionAliases = {
