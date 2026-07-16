@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-07-16T00:00:00.000Z",
+  "source": "public_placeholder",
+  "apiVersion": "v25.0",
+  "dateRange": {
+    "since": "2026-07-01",
+    "until": "2026-07-16"
+  },
+  "account": {
+    "id": "act_203103632123673",
+    "name": "CA PRINCIPAL",
+    "currency": "BRL",
+    "timezone_name": "America/Sao_Paulo"
+  },
+  "raw": {
+    "insights": [],
+    "ads": [],
+    "adsets": [],
+    "adsError": null,
+    "adsetsError": null
+  }
+}
