@@ -1007,7 +1007,6 @@ export function DashboardClient() {
       const params = new URLSearchParams({
         since: range.since,
         until: range.until,
-        account: "203103632123673",
       });
       if (useComparison) {
         params.set("compareSince", comparison.since);

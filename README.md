@@ -22,7 +22,7 @@ Crie um `.env.local` ou configure as variaveis no processo:
 
 ```env
 META_ACCESS_TOKEN=
-META_AD_ACCOUNT_IDS=act_203103632123673
+META_AD_ACCOUNT_IDS=act_INSIRA_O_ID_DA_CONTA
 META_API_VERSION=v25.0
 ```
 

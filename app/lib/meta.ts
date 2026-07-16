@@ -408,7 +408,7 @@ function getDefaultRange() {
 }
 
 function cleanAccountId(value: string | null | undefined) {
-  return (value || snapshot.account.id || "act_203103632123673").replace(/^act_/, "");
+  return (value || snapshot.account.id || "act_000000000000000").replace(/^act_/, "");
 }
 
 export function resolveRequestConfig(params: URLSearchParams): RequestConfig {
