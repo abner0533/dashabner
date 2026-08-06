@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Bluma — Beleza e bem-estar no seu tempo</title>
-<meta name="description" content="Especialistas certificadas em beleza e bem-estar que vão até a sua casa. Responda 3 perguntas rápidas e conheça a Bluma, com a confiança Natura.">
+<meta name="description" content="Especialistas certificadas em beleza e bem-estar que vão até a sua casa. Responda 4 perguntas rápidas e conheça a Bluma, com a confiança Natura.">
 
 <!-- Open Graph -->
 <meta property="og:title" content="Bluma — Beleza e bem-estar no seu tempo">
-<meta property="og:description" content="Especialistas certificadas que vão até a sua casa. Responda 3 perguntas rápidas para personalizar sua experiência.">
+<meta property="og:description" content="Especialistas certificadas que vão até a sua casa. Responda 4 perguntas rápidas para personalizar sua experiência.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="/bluma-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bluma — Beleza e bem-estar no seu tempo">
-<meta name="twitter:description" content="Especialistas certificadas que vão até a sua casa. Responda 3 perguntas rápidas para personalizar sua experiência.">
+<meta name="twitter:description" content="Especialistas certificadas que vão até a sua casa. Responda 4 perguntas rápidas para personalizar sua experiência.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -171,6 +171,13 @@
     color:var(--teal-dark);
     margin-bottom:20px;
   }
+  .question-hint{
+    font-size:13px;
+    color:var(--teal-dark);
+    opacity:0.6;
+    margin-top:-14px;
+    margin-bottom:18px;
+  }
   .options{
     display:flex;
     flex-direction:column;
@@ -195,20 +202,31 @@
     background:#f3ebfb;
   }
 
-  /* Price anchor block */
-  .price-block{
-    background:var(--white);
-    border-radius:16px;
-    padding:20px;
-    margin-bottom:20px;
-    border-left:4px solid var(--orange);
+  /* Checkbox-style option (multi-select question) */
+  .option-card.option-checkbox{
+    display:flex;
+    align-items:center;
+    gap:14px;
   }
-  .price-block p{
-    margin:0;
-    font-size:15px;
-    color:var(--teal-dark);
+  .option-checkbox .check-box{
+    flex-shrink:0;
+    width:22px;
+    height:22px;
+    border-radius:6px;
+    border:2px solid var(--teal-dark);
+    opacity:0.35;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:14px;
+    color:var(--white);
+    transition:all 0.15s ease;
   }
-  .price-block strong{color:var(--orange);}
+  .option-checkbox.selected .check-box{
+    background:var(--orange);
+    border-color:var(--orange);
+    opacity:1;
+  }
 
   /* Result screens */
   .result-icon{
@@ -323,9 +341,9 @@
   </div>
 
   <div class="progress-wrap" id="progressWrap">
-    <div class="progress-label" id="progressLabel">Pergunta 1 de 3</div>
+    <div class="progress-label" id="progressLabel">Pergunta 1 de 4</div>
     <div class="progress-track">
-      <div class="progress-fill" id="progressFill" style="width:33.33%"></div>
+      <div class="progress-fill" id="progressFill" style="width:25%"></div>
     </div>
   </div>
 
@@ -333,33 +351,38 @@
   <section class="screen active" id="screen-hero">
     <div class="hero-card">
       <h1>Beleza e bem-estar no seu tempo.</h1>
-      <p>Especialistas certificadas que vão até a sua casa. Antes de baixar o app, responda 3 perguntas rápidas para a gente personalizar sua experiência.</p>
+      <p>Especialistas certificadas que vão até a sua casa. Antes de baixar o app, responda 4 perguntas rápidas para a gente personalizar sua experiência.</p>
       <button class="btn btn-primary" id="btnStart">Começar</button>
     </div>
   </section>
 
-  <!-- Pergunta 1 -->
+  <!-- Pergunta 1: serviços de interesse (múltipla escolha) -->
   <section class="screen" id="screen-q1">
-    <h2 class="question-title">Você costuma fazer algum desses serviços? (manicure, massagem, escova, cuidados estéticos...)</h2>
+    <h2 class="question-title">Qual serviço você tem interesse em agendar na Bluma?</h2>
+    <p class="question-hint">Selecione uma ou mais opções.</p>
     <div class="options" id="options-q1"></div>
     <button class="btn btn-primary" id="btnNextQ1" disabled>Avançar</button>
   </section>
 
-  <!-- Pergunta 2 -->
+  <!-- Pergunta 2: hábito de consumo -->
   <section class="screen" id="screen-q2">
-    <h2 class="question-title">Onde você costuma fazer esses serviços hoje?</h2>
+    <h2 class="question-title">Você costuma fazer algum desses serviços?</h2>
     <div class="options" id="options-q2"></div>
     <button class="btn btn-primary" id="btnNextQ2" disabled>Avançar</button>
   </section>
 
-  <!-- Pergunta 3 -->
+  <!-- Pergunta 3: canal atual -->
   <section class="screen" id="screen-q3">
-    <div class="price-block">
-      <p id="priceBlockText"></p>
-    </div>
-    <h2 class="question-title">Faz sentido para você?</h2>
+    <h2 class="question-title">Onde você costuma fazer esses serviços hoje?</h2>
     <div class="options" id="options-q3"></div>
-    <button class="btn btn-primary" id="btnNextQ3" disabled>Ver resultado</button>
+    <button class="btn btn-primary" id="btnNextQ3" disabled>Avançar</button>
+  </section>
+
+  <!-- Pergunta 4: intenção de agendamento -->
+  <section class="screen" id="screen-q4">
+    <h2 class="question-title">Quando você pretende agendar seu primeiro atendimento com a Bluma?</h2>
+    <div class="options" id="options-q4"></div>
+    <button class="btn btn-primary" id="btnNextQ4" disabled>Ver resultado</button>
   </section>
 
   <!-- Resultado: Qualificado -->
@@ -417,21 +440,11 @@
      CONFIGURAÇÃO — EDITE AQUI
      ============================================================ */
 
-  // Preços de ancoragem exibidos na Pergunta 3. Atualize quando definidos.
-  var PRICE_MANICURE = 'R$XX';
-  var PRICE_MASSAGEM = 'R$XX';
-
   // Links das lojas de app
   var APP_STORE_URL = 'https://apps.apple.com/app/bluma';
   var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.bluma';
 
   /* ============================================================ */
-
-  // Preenche o texto de ancoragem de preço com as variáveis acima
-  document.getElementById('priceBlockText').innerHTML =
-    'A Bluma conecta você com especialistas certificadas que vão até a sua casa. ' +
-    'Nossos serviços começam a partir de <strong>' + PRICE_MANICURE + '</strong> para manicure e ' +
-    '<strong>' + PRICE_MASSAGEM + '</strong> para massagem.';
 
   // Aplica os links de loja nos botões
   ['btnAppStoreQualified', 'btnAppStoreMid'].forEach(function(id){
@@ -456,54 +469,90 @@
 
   /* ============================================================
      PERGUNTAS
+     q1 é múltipla escolha (multi:true); demais são escolha única.
      ============================================================ */
   var QUESTIONS = {
-    q1: [
-      { value:'A', text:'Sim, com frequência' },
-      { value:'B', text:'De vez em quando' },
-      { value:'C', text:'Raramente ou nunca' }
-    ],
-    q2: [
-      { value:'A', text:'Em salão ou clínica' },
-      { value:'B', text:'Chamo profissional em casa' },
-      { value:'C', text:'Vario entre os dois' },
-      { value:'D', text:'Não faço' }
-    ],
-    q3: [
-      { value:'A', text:'Sim, quero conhecer o app' },
-      { value:'B', text:'Tenho interesse, quero saber mais primeiro' },
-      { value:'C', text:'Está fora do meu orçamento agora' }
-    ]
+    q1: {
+      multi: true,
+      options: [
+        { value:'A', text:'Manicure e pedicure' },
+        { value:'B', text:'Massagem relaxante' },
+        { value:'C', text:'Escova e penteado' },
+        { value:'D', text:'Estética facial' },
+        { value:'E', text:'Estética corporal' },
+        { value:'F', text:'Depilação' }
+      ]
+    },
+    q2: {
+      multi: false,
+      options: [
+        { value:'A', text:'Sim, com frequência' },
+        { value:'B', text:'De vez em quando' },
+        { value:'C', text:'Raramente ou nunca' }
+      ]
+    },
+    q3: {
+      multi: false,
+      options: [
+        { value:'A', text:'Em salão ou clínica' },
+        { value:'B', text:'Chamo profissional em casa' },
+        { value:'C', text:'Vario entre os dois' },
+        { value:'D', text:'Não faço' }
+      ]
+    },
+    q4: {
+      multi: false,
+      options: [
+        { value:'A', text:'Quero agendar o quanto antes' },
+        { value:'B', text:'Ainda estou avaliando, quero saber mais primeiro' },
+        { value:'C', text:'Não estou pensando em agendar no momento' }
+      ]
+    }
   };
 
-  var answers = { q1:null, q2:null, q3:null };
-  var answerTexts = { q1:null, q2:null, q3:null };
+  // Respostas: string para perguntas de escolha única, array para q1 (múltipla escolha)
+  var answers = { q1:[], q2:null, q3:null, q4:null };
 
   /* ============================================================
      RENDERIZAÇÃO DAS OPÇÕES
      ============================================================ */
   function renderOptions(questionKey){
+    var question = QUESTIONS[questionKey];
     var container = document.getElementById('options-' + questionKey);
     container.innerHTML = '';
-    QUESTIONS[questionKey].forEach(function(opt){
+    question.options.forEach(function(opt){
       var card = document.createElement('button');
       card.type = 'button';
-      card.className = 'option-card';
-      card.textContent = opt.text;
+      card.className = question.multi ? 'option-card option-checkbox' : 'option-card';
       card.setAttribute('data-value', opt.value);
-      card.addEventListener('click', function(){
-        selectAnswer(questionKey, opt.value, opt.text, card);
-      });
+
+      if (question.multi) {
+        var checkBox = document.createElement('span');
+        checkBox.className = 'check-box';
+        var label = document.createElement('span');
+        label.textContent = opt.text;
+        card.appendChild(checkBox);
+        card.appendChild(label);
+        card.addEventListener('click', function(){
+          toggleMultiAnswer(questionKey, opt.value, opt.text, card);
+        });
+      } else {
+        card.textContent = opt.text;
+        card.addEventListener('click', function(){
+          selectSingleAnswer(questionKey, opt.value, opt.text, card);
+        });
+      }
+
       container.appendChild(card);
     });
   }
   renderOptions('q1');
   renderOptions('q2');
   renderOptions('q3');
+  renderOptions('q4');
 
-  function selectAnswer(questionKey, value, text, cardEl){
+  function selectSingleAnswer(questionKey, value, text, cardEl){
     answers[questionKey] = value;
-    answerTexts[questionKey] = text;
 
     var container = document.getElementById('options-' + questionKey);
     Array.prototype.forEach.call(container.children, function(child){
@@ -521,11 +570,32 @@
     });
   }
 
+  function toggleMultiAnswer(questionKey, value, text, cardEl){
+    var selectedValues = answers[questionKey];
+    var index = selectedValues.indexOf(value);
+    var nowSelected = index === -1;
+
+    if (nowSelected) {
+      selectedValues.push(value);
+    } else {
+      selectedValues.splice(index, 1);
+    }
+    cardEl.classList.toggle('selected', nowSelected);
+
+    document.getElementById('btnNext' + questionKey.toUpperCase()).disabled = selectedValues.length === 0;
+
+    gtmPush({
+      event: 'quiz_answer',
+      question: questionKey,
+      answer: value,
+      answer_text: text,
+      selected: nowSelected
+    });
+  }
+
   /* ============================================================
      NAVEGAÇÃO ENTRE TELAS
      ============================================================ */
-  var SCREEN_ORDER = ['hero','q1','q2','q3'];
-
   function showScreen(id){
     document.querySelectorAll('.screen').forEach(function(s){
       s.classList.remove('active');
@@ -536,8 +606,8 @@
   function updateProgress(questionNumber){
     var wrap = document.getElementById('progressWrap');
     wrap.classList.add('active');
-    document.getElementById('progressLabel').textContent = 'Pergunta ' + questionNumber + ' de 3';
-    document.getElementById('progressFill').style.width = (questionNumber / 3 * 100) + '%';
+    document.getElementById('progressLabel').textContent = 'Pergunta ' + questionNumber + ' de 4';
+    document.getElementById('progressFill').style.width = (questionNumber / 4 * 100) + '%';
   }
 
   document.getElementById('btnStart').addEventListener('click', function(){
@@ -556,6 +626,11 @@
   });
 
   document.getElementById('btnNextQ3').addEventListener('click', function(){
+    updateProgress(4);
+    showScreen('q4');
+  });
+
+  document.getElementById('btnNextQ4').addEventListener('click', function(){
     finishQuiz();
   });
 
@@ -563,19 +638,19 @@
      LÓGICA DE PERFIL E RESULTADO
      ============================================================ */
   function computeProfile(){
-    // Desqualificado: raramente/nunca faz (P1=C) E está fora do orçamento (P3=C)
-    if (answers.q1 === 'C' && answers.q3 === 'C') {
+    // Desqualificado: raramente/nunca faz (q2=C) E não pensa em agendar agora (q4=C)
+    if (answers.q2 === 'C' && answers.q4 === 'C') {
       return 'disqualified';
     }
-    // Meio-termo: quer saber mais primeiro
-    if (answers.q3 === 'B') {
+    // Meio-termo: ainda avaliando, quer saber mais primeiro
+    if (answers.q4 === 'B') {
       return 'mid';
     }
-    // Qualificado: topo do funil, quer conhecer o app (cobre P3=A em qualquer combinação de P1)
-    if (answers.q3 === 'A') {
+    // Qualificado: quer agendar o quanto antes (cobre q4=A em qualquer combinação de q2)
+    if (answers.q4 === 'A') {
       return 'qualified';
     }
-    // Fallback (ex.: P3=C sem P1=C) tratado como desqualificado
+    // Fallback (ex.: q4=C sem q2=C) tratado como desqualificado
     return 'disqualified';
   }
 
@@ -584,9 +659,10 @@
 
     gtmPush({
       event: 'quiz_complete',
-      q1: answers.q1,
+      q1: answers.q1.join(','),
       q2: answers.q2,
       q3: answers.q3,
+      q4: answers.q4,
       profile: profile,
       utm_source: utmParams.utm_source,
       utm_medium: utmParams.utm_medium,
