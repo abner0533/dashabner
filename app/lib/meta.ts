@@ -504,6 +504,44 @@ async function graphIds<T>(
   return rows;
 }
 
+const insightFields = [
+  "date_start",
+  "date_stop",
+  "account_id",
+  "account_name",
+  "campaign_id",
+  "campaign_name",
+  "adset_id",
+  "adset_name",
+  "ad_id",
+  "ad_name",
+  "spend",
+  "impressions",
+  "reach",
+  "frequency",
+  "clicks",
+  "inline_link_clicks",
+  "outbound_clicks",
+  "ctr",
+  "cpc",
+  "cpm",
+  "website_ctr",
+  "actions",
+  "action_values",
+  "purchase_roas",
+  "cost_per_action_type",
+  "video_p25_watched_actions",
+  "video_p50_watched_actions",
+  "video_p75_watched_actions",
+  "video_p95_watched_actions",
+  "video_p100_watched_actions",
+  "video_avg_time_watched_actions",
+  "video_thruplay_watched_actions",
+].join(",");
+
+const adFields =
+  "id,name,adset_id,campaign_id,status,effective_status,creative{id,name,thumbnail_url,image_url,video_id,object_story_id,effective_instagram_story_id,effective_object_story_id},campaign{id,name,objective,status,effective_status},adset{id,name,status,effective_status}";
+
 async function fetchLiveSnapshot(
   config: RequestConfig,
   includeEntities = true
@@ -522,41 +560,6 @@ async function fetchLiveSnapshot(
       fields: "id,name,account_status,currency,timezone_name,amount_spent",
     }
   );
-
-  const insightFields = [
-    "date_start",
-    "date_stop",
-    "account_id",
-    "account_name",
-    "campaign_id",
-    "campaign_name",
-    "adset_id",
-    "adset_name",
-    "ad_id",
-    "ad_name",
-    "spend",
-    "impressions",
-    "reach",
-    "frequency",
-    "clicks",
-    "inline_link_clicks",
-    "outbound_clicks",
-    "ctr",
-    "cpc",
-    "cpm",
-    "website_ctr",
-    "actions",
-    "action_values",
-    "purchase_roas",
-    "cost_per_action_type",
-    "video_p25_watched_actions",
-    "video_p50_watched_actions",
-    "video_p75_watched_actions",
-    "video_p95_watched_actions",
-    "video_p100_watched_actions",
-    "video_avg_time_watched_actions",
-    "video_thruplay_watched_actions",
-  ].join(",");
 
   const insights = await graphPaged<MetaInsightRow>(
     config.apiVersion,
@@ -585,12 +588,7 @@ async function fetchLiveSnapshot(
   let adsetsError: string | null = null;
 
   if (includeEntities) try {
-    ads = await graphIds<MetaAd>(
-      config.apiVersion,
-      token,
-      adIds,
-      "id,name,adset_id,campaign_id,status,effective_status,creative{id,name,thumbnail_url,image_url,video_id,object_story_id,effective_instagram_story_id,effective_object_story_id},campaign{id,name,objective,status,effective_status},adset{id,name,status,effective_status}"
-    );
+    ads = await graphIds<MetaAd>(config.apiVersion, token, adIds, adFields);
   } catch (error) {
     adsError = error instanceof Error ? error.message : "Erro ao buscar anuncios.";
   }
@@ -955,6 +953,255 @@ export async function buildDashboardData(config: RequestConfig) {
   return {
     ...data,
     comparison: await buildComparison("snapshot"),
+  };
+}
+
+export const MAX_CREATIVE_RANGE_DAYS = 186;
+
+export type CreativeAsset = MetricTotals & {
+  mediaType: "video" | "image" | "other";
+  adCount: number;
+  adIds: string[];
+  campaignNames: string[];
+  adsetNames: string[];
+  nameVariants: string[];
+};
+
+export type CreativeConfig = {
+  accountId: string;
+  since: string;
+  until: string;
+  apiVersion: string;
+};
+
+function shiftIsoDate(date: string, days: number) {
+  const parsed = new Date(`${date}T00:00:00`);
+  parsed.setDate(parsed.getDate() + days);
+  return parsed.toISOString().slice(0, 10);
+}
+
+// Duplicating an ad in Meta Ads Manager keeps the creative asset but often
+// mints a new creative id and appends a "Copia"/"Copy" suffix to the ad name,
+// so the raw name (minus that suffix) is the only stable way to recognize reuse.
+function normalizeAdName(name: string | undefined) {
+  const raw = (name || "").trim();
+  if (!raw) return "";
+  return raw
+    .replace(/(\s*[-–—]\s*c[oó]pia(\s*\d+)?)+$/gi, "")
+    .replace(/\s*\(c[oó]pia(\s*\d+)?\)$/gi, "")
+    .replace(/\s+c[oó]pia(\s*\d+)?$/gi, "")
+    .replace(/\s+copy(\s*\d+)?$/gi, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function detectMediaType(ad: MetaAd | undefined): "video" | "image" | "other" {
+  if (!ad?.creative) return "other";
+  if (ad.creative.video_id) return "video";
+  if (ad.creative.image_url || ad.creative.thumbnail_url) return "image";
+  return "other";
+}
+
+export function resolveCreativeConfig(params: URLSearchParams): CreativeConfig {
+  const accountFromEnv = runtimeEnv("META_AD_ACCOUNT_IDS")?.split(",")[0]?.trim();
+  const until = params.get("until") || new Date().toISOString().slice(0, 10);
+  const requestedSince = params.get("since") || shiftIsoDate(until, -29);
+  const earliestAllowed = shiftIsoDate(until, -(MAX_CREATIVE_RANGE_DAYS - 1));
+  const since = requestedSince < earliestAllowed ? earliestAllowed : requestedSince;
+
+  return {
+    accountId: cleanAccountId(params.get("account") || accountFromEnv),
+    since,
+    until,
+    apiVersion: runtimeEnv("META_API_VERSION") || "v25.0",
+  };
+}
+
+async function fetchCreativeSnapshot(config: CreativeConfig): Promise<MetaSnapshot> {
+  const token = runtimeEnv("META_ACCESS_TOKEN");
+  if (!token) throw new Error("META_ACCESS_TOKEN ausente.");
+
+  const accountId = cleanAccountId(config.accountId);
+  const timeRange = JSON.stringify({ since: config.since, until: config.until });
+
+  const account = await graphGet<MetaSnapshot["account"]>(
+    config.apiVersion,
+    token,
+    `act_${accountId}`,
+    {
+      fields: "id,name,account_status,currency,timezone_name,amount_spent",
+    }
+  );
+
+  // No time_increment: one aggregated row per ad across the whole window,
+  // which keeps a 6-month pull light enough for a single request/response cycle.
+  const insights = await graphPaged<MetaInsightRow>(
+    config.apiVersion,
+    token,
+    `act_${accountId}/insights`,
+    {
+      fields: insightFields,
+      level: "ad",
+      time_range: timeRange,
+      action_report_time: "conversion",
+      limit: "500",
+    }
+  );
+
+  const adIds = [...new Set(insights.map((row) => row.ad_id).filter(Boolean))] as string[];
+
+  let ads: MetaAd[] = [];
+  let adsError: string | null = null;
+  try {
+    ads = await graphIds<MetaAd>(config.apiVersion, token, adIds, adFields);
+  } catch (error) {
+    adsError = error instanceof Error ? error.message : "Erro ao buscar anuncios.";
+  }
+
+  return {
+    generatedAt: new Date().toISOString(),
+    source: "meta_api_live",
+    apiVersion: config.apiVersion,
+    dateRange: { since: config.since, until: config.until },
+    account,
+    raw: { insights, ads, adsets: [], adsError, adsetsError: null },
+  };
+}
+
+function groupByAdName(snapshotInput: MetaSnapshot) {
+  const adsById = new Map((snapshotInput.raw.ads || []).map((ad) => [ad.id, ad]));
+
+  type MutableGroup = CreativeAsset & {
+    adIdSet: Set<string>;
+    campaignSet: Map<string, string>;
+    adsetSet: Map<string, string>;
+    nameVariantSet: Set<string>;
+  };
+
+  const groups = new Map<string, MutableGroup>();
+
+  for (const row of snapshotInput.raw.insights || []) {
+    const ad = row.ad_id ? adsById.get(row.ad_id) : undefined;
+    const rawName = (row.ad_name || ad?.name || "Anuncio sem nome").trim();
+    const normalized = normalizeAdName(rawName) || rawName;
+    const key = normalized.toLowerCase();
+
+    let group = groups.get(key);
+    if (!group) {
+      group = {
+        ...createTotals(key, normalized),
+        mediaType: "other",
+        adCount: 0,
+        adIds: [],
+        campaignNames: [],
+        adsetNames: [],
+        nameVariants: [],
+        adIdSet: new Set(),
+        campaignSet: new Map(),
+        adsetSet: new Map(),
+        nameVariantSet: new Set(),
+      };
+      groups.set(key, group);
+    }
+
+    addMetrics(group, rowMetrics(row));
+    group.nameVariantSet.add(rawName);
+    if (row.ad_id) group.adIdSet.add(row.ad_id);
+
+    const mediaType = detectMediaType(ad);
+    if (group.mediaType === "other" || (group.mediaType === "image" && mediaType === "video")) {
+      group.mediaType = mediaType;
+    }
+
+    if (!group.thumbnail) {
+      group.thumbnail = ad?.creative?.image_url || enhanceThumbnailUrl(ad?.creative?.thumbnail_url);
+    }
+    if (!group.videoId) group.videoId = ad?.creative?.video_id;
+    if (!group.creativeId) group.creativeId = ad?.creative?.id;
+    if (!group.storyId) {
+      group.storyId = ad?.creative?.effective_object_story_id || ad?.creative?.object_story_id;
+    }
+    if (!group.previewUrl && group.storyId) group.previewUrl = storyPreviewUrl(group.storyId);
+
+    const campaignId = ad?.campaign_id || ad?.campaign?.name;
+    if (campaignId && ad?.campaign?.name) group.campaignSet.set(campaignId, ad.campaign.name);
+    const adsetId = ad?.adset_id || ad?.adset?.name;
+    if (adsetId && ad?.adset?.name) group.adsetSet.set(adsetId, ad.adset.name);
+
+    const status = ad?.effective_status || ad?.status;
+    if (status === "ACTIVE") group.status = "ACTIVE";
+    else if (!group.status) group.status = status;
+  }
+
+  return [...groups.values()].map((group) => {
+    finalizeTotals(group);
+    group.adIds = [...group.adIdSet];
+    group.adCount = group.adIdSet.size;
+    group.campaignNames = [...group.campaignSet.values()];
+    group.adsetNames = [...group.adsetSet.values()];
+    group.nameVariants = [...group.nameVariantSet];
+    group.campaignName = group.campaignNames[0];
+    group.adsetName = group.adsetNames[0];
+    group.secondary =
+      group.campaignNames.length > 1
+        ? `${group.campaignNames.length} campanhas`
+        : group.campaignNames[0];
+    const clean: Partial<MutableGroup> = { ...group };
+    delete clean.adIdSet;
+    delete clean.campaignSet;
+    delete clean.adsetSet;
+    delete clean.nameVariantSet;
+    return clean as CreativeAsset;
+  });
+}
+
+function sortCreatives(rows: CreativeAsset[]) {
+  return rows.sort(
+    (a, b) => b.purchases - a.purchases || b.roas - a.roas || b.spend - a.spend
+  );
+}
+
+export async function buildCreativeLibrary(config: CreativeConfig) {
+  let mode: "live" | "snapshot" = "snapshot";
+  let snapshotInput = snapshot;
+  let activeRange = snapshot.dateRange;
+  let liveError: string | null = null;
+
+  if (runtimeEnv("META_ACCESS_TOKEN")) {
+    try {
+      snapshotInput = await fetchCreativeSnapshot(config);
+      mode = "live";
+      activeRange = { since: config.since, until: config.until };
+    } catch (error) {
+      liveError = error instanceof Error ? `Falha no live: ${error.message}` : "Falha no live.";
+    }
+  }
+
+  const all = groupByAdName(snapshotInput);
+  const videos = sortCreatives(all.filter((item) => item.mediaType === "video"));
+  const images = sortCreatives(all.filter((item) => item.mediaType === "image"));
+  const other = sortCreatives(all.filter((item) => item.mediaType === "other"));
+
+  return {
+    status: {
+      mode,
+      generatedAt: snapshotInput.generatedAt,
+      source: snapshotInput.source,
+      apiVersion: snapshotInput.apiVersion,
+      account: snapshotInput.account,
+      dateRange: activeRange,
+      maxRangeDays: MAX_CREATIVE_RANGE_DAYS,
+      warnings: [
+        snapshotInput.raw.adsError,
+        mode === "snapshot"
+          ? "Exibindo fotografia local porque o token nao esta salvo no projeto."
+          : null,
+        liveError,
+      ].filter(Boolean) as string[],
+    },
+    videos,
+    images,
+    other,
   };
 }
 
