@@ -1129,6 +1129,105 @@ th button {
   color: var(--muted);
 }
 
+.range-notice {
+  display: block;
+  margin-top: 6px;
+  color: var(--coral);
+  font-size: 12px;
+}
+
+.media-tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 18px 0;
+}
+
+.media-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid transparent;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  padding: 9px 14px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.media-tabs button em {
+  border: 1px solid rgba(226, 188, 90, 0.3);
+  border-radius: 999px;
+  padding: 1px 7px;
+  color: var(--gold);
+  font-size: 11px;
+  font-style: normal;
+}
+
+.media-tabs button.active {
+  border-color: var(--line) var(--line) transparent;
+  background: rgba(226, 188, 90, 0.08);
+  color: var(--cream);
+}
+
+.asset-panel .creative-grid {
+  padding: 16px 18px 20px;
+}
+
+.sort-select {
+  display: flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(6, 6, 6, 0.45);
+  padding: 0 10px;
+  color: var(--muted);
+}
+
+.sort-select select {
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--ink);
+  padding: 9px 4px;
+}
+
+.sort-select select option {
+  background: var(--bg-2);
+  color: var(--ink);
+}
+
+.media-type-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid rgba(226, 188, 90, 0.2);
+  border-radius: 999px;
+  background: rgba(6, 6, 6, 0.76);
+  color: var(--gold);
+}
+
+.asset-card .creative-media > span {
+  top: 8px;
+  right: 8px;
+  left: auto;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.empty-state {
+  padding: 40px 18px;
+  color: var(--muted);
+  text-align: center;
+}
+
 @media (max-width: 1280px) {
   .metric-grid {
     grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -1194,7 +1293,8 @@ th button {
     inset: 14px;
   }
 
-  .anchor-nav {
+  .anchor-nav,
+  .media-tabs {
     overflow-x: auto;
     flex-wrap: nowrap;
     padding-bottom: 2px;

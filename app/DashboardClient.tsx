@@ -29,6 +29,7 @@ import {
   Users,
   X,
 } from "lucide-react";
+import Link from "next/link";
 import { type MouseEvent, useEffect, useMemo, useState } from "react";
 
 type MetricTotals = {
@@ -1067,6 +1068,7 @@ export function DashboardClient() {
             <a href="#campaigns">Campanhas</a>
             <a href="#audiences">Públicos</a>
             <a href="#creatives">Criativos</a>
+            <Link href="/criativos">Biblioteca de criativos</Link>
           </div>
         </div>
 
