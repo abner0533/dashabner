@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Bluma — Beleza e bem-estar no seu tempo</title>
-<meta name="description" content="Especialistas certificadas em beleza e bem-estar que vão até a sua casa. Responda 4 perguntas rápidas e conheça a Bluma, com a confiança Natura.">
+<meta name="description" content="Especialistas certificadas em beleza e bem-estar que vão até a sua casa. Responda 4 perguntas rápidas e libere um desconto exclusivo pro seu primeiro agendamento.">
 
 <!-- Open Graph -->
 <meta property="og:title" content="Bluma — Beleza e bem-estar no seu tempo">
-<meta property="og:description" content="Especialistas certificadas que vão até a sua casa. Responda 4 perguntas rápidas para personalizar sua experiência.">
+<meta property="og:description" content="Especialistas certificadas que vão até a sua casa. Responda 4 perguntas rápidas e libere um desconto exclusivo pro seu primeiro agendamento.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="/bluma-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Bluma — Beleza e bem-estar no seu tempo">
-<meta name="twitter:description" content="Especialistas certificadas que vão até a sua casa. Responda 4 perguntas rápidas para personalizar sua experiência.">
+<meta name="twitter:description" content="Especialistas certificadas que vão até a sua casa. Responda 4 perguntas rápidas e libere um desconto exclusivo pro seu primeiro agendamento.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -228,6 +228,29 @@
     opacity:1;
   }
 
+  /* Chat bubble (reação personalizada estilo "chat vendedor") */
+  .chat-label{
+    font-size:12px;
+    font-weight:700;
+    color:var(--orange);
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+    margin-bottom:8px;
+    display:flex;
+    align-items:center;
+    gap:6px;
+  }
+  .chat-bubble{
+    background:var(--white);
+    border-radius:4px 18px 18px 18px;
+    padding:16px 18px;
+    margin-bottom:12px;
+    box-shadow:0 2px 10px rgba(26,51,45,0.06);
+    font-size:15px;
+    color:var(--teal-dark);
+    line-height:1.55;
+  }
+
   /* Result screens */
   .result-icon{
     font-size:44px;
@@ -251,24 +274,11 @@
     opacity:0.85;
     font-size:15px;
   }
-  .bullet-list{
-    list-style:none;
-    padding:0;
-    margin:16px 0 4px;
-  }
-  .bullet-list li{
-    background:var(--lavender);
-    border-radius:12px;
-    padding:12px 16px;
-    margin-bottom:10px;
-    font-size:15px;
-    color:var(--teal-dark);
-  }
   .store-buttons{
     display:flex;
     flex-direction:column;
     gap:12px;
-    margin-top:16px;
+    margin-top:4px;
   }
   .store-btn{
     display:flex;
@@ -277,6 +287,46 @@
     gap:8px;
     background:var(--teal-dark);
     color:var(--white);
+  }
+
+  /* Cupom de desconto */
+  .coupon-box{
+    background:var(--lavender);
+    border:2px dashed var(--orange);
+    border-radius:16px;
+    padding:18px;
+    text-align:center;
+    margin:4px 0 20px;
+  }
+  .coupon-label{
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    color:var(--teal-dark);
+    opacity:0.7;
+    margin-bottom:6px;
+  }
+  .coupon-code{
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    font-weight:700;
+    color:var(--teal-dark);
+    margin-bottom:6px;
+  }
+  .coupon-timer{
+    font-size:13px;
+    color:var(--orange);
+    font-weight:700;
+  }
+  .coupon-timer span{
+    font-variant-numeric:tabular-nums;
+  }
+  .coupon-disclaimer{
+    font-size:12px;
+    opacity:0.55;
+    text-align:center;
+    margin-top:14px;
+    margin-bottom:0;
   }
 
   input[type="email"]{
@@ -351,68 +401,64 @@
   <section class="screen active" id="screen-hero">
     <div class="hero-card">
       <h1>Beleza e bem-estar no seu tempo.</h1>
-      <p>Especialistas certificadas que vão até a sua casa. Antes de baixar o app, responda 4 perguntas rápidas para a gente personalizar sua experiência.</p>
-      <button class="btn btn-primary" id="btnStart">Começar</button>
+      <p>Chega de perder hora com salão. Especialistas certificadas vão até você, no dia e horário que escolher. Responda 4 perguntas rápidas e libere um desconto exclusivo pro seu primeiro agendamento.</p>
+      <button class="btn btn-primary" id="btnStart">Quero meu desconto</button>
     </div>
   </section>
 
   <!-- Pergunta 1: serviços de interesse (múltipla escolha) -->
   <section class="screen" id="screen-q1">
-    <h2 class="question-title">Qual serviço você tem interesse em agendar na Bluma?</h2>
-    <p class="question-hint">Selecione uma ou mais opções.</p>
+    <h2 class="question-title">Qual serviço você quer agendar agora?</h2>
+    <p class="question-hint">Pode escolher mais de um.</p>
     <div class="options" id="options-q1"></div>
     <button class="btn btn-primary" id="btnNextQ1" disabled>Avançar</button>
   </section>
 
   <!-- Pergunta 2: hábito de consumo -->
   <section class="screen" id="screen-q2">
-    <h2 class="question-title">Você costuma fazer algum desses serviços?</h2>
+    <h2 class="question-title">Com que frequência você costuma fazer isso?</h2>
     <div class="options" id="options-q2"></div>
     <button class="btn btn-primary" id="btnNextQ2" disabled>Avançar</button>
   </section>
 
   <!-- Pergunta 3: canal atual -->
   <section class="screen" id="screen-q3">
-    <h2 class="question-title">Onde você costuma fazer esses serviços hoje?</h2>
+    <h2 class="question-title">E hoje, como você costuma resolver isso?</h2>
     <div class="options" id="options-q3"></div>
     <button class="btn btn-primary" id="btnNextQ3" disabled>Avançar</button>
   </section>
 
+  <!-- Reação personalizada (chat vendedor) -->
+  <section class="screen" id="screen-reaction">
+    <div class="chat-label">🌿 bluma</div>
+    <div class="chat-bubble" id="reactionIntro"></div>
+    <div class="chat-bubble" id="reactionMain"></div>
+    <button class="btn btn-primary" id="btnReactionContinue">Continuar</button>
+  </section>
+
   <!-- Pergunta 4: intenção de agendamento -->
   <section class="screen" id="screen-q4">
-    <h2 class="question-title">Quando você pretende agendar seu primeiro atendimento com a Bluma?</h2>
+    <h2 class="question-title">Bora marcar seu primeiro atendimento?</h2>
     <div class="options" id="options-q4"></div>
     <button class="btn btn-primary" id="btnNextQ4" disabled>Ver resultado</button>
   </section>
 
-  <!-- Resultado: Qualificado -->
-  <section class="screen" id="screen-qualified">
+  <!-- Resultado: Qualificado ou Meio-termo (com cupom) -->
+  <section class="screen" id="screen-result">
     <div class="result-card">
-      <div class="result-icon">✨</div>
-      <h2>Perfeito, temos o que você precisa!</h2>
-      <p>Baixe o app da Bluma agora e agende sua primeira experiência com uma especialista certificada, no conforto da sua casa.</p>
-      <div class="store-buttons">
-        <a href="#" class="btn store-btn" id="btnAppStoreQualified">🍎 Baixar na App Store</a>
-        <a href="#" class="btn store-btn" id="btnPlayStoreQualified">▶️ Baixar no Google Play</a>
+      <div class="result-icon" id="resultIcon"></div>
+      <h2 id="resultHeadline"></h2>
+      <p id="resultBody"></p>
+      <div class="coupon-box">
+        <div class="coupon-label">Cupom exclusivo</div>
+        <div class="coupon-code" id="couponCodeDisplay"></div>
+        <div class="coupon-timer">Válido por mais <span id="couponTimer">24:00:00</span></div>
       </div>
-    </div>
-  </section>
-
-  <!-- Resultado: Meio-termo -->
-  <section class="screen" id="screen-mid">
-    <div class="result-card">
-      <div class="result-icon">💬</div>
-      <h2>Deixa a gente te contar mais</h2>
-      <p>A Bluma conecta você a especialistas certificadas em beleza e bem-estar, direto na sua casa.</p>
-      <ul class="bullet-list">
-        <li>Profissionais avaliadas e certificadas</li>
-        <li>Você agenda no dia e horário que preferir</li>
-        <li>Respaldo e confiança Natura</li>
-      </ul>
       <div class="store-buttons">
-        <a href="#" class="btn store-btn" id="btnAppStoreMid">🍎 Explorar o app</a>
-        <a href="#" class="btn store-btn" id="btnPlayStoreMid">▶️ Explorar o app</a>
+        <button type="button" class="btn store-btn" id="btnAppStoreResult">🍎 Resgatar cupom e baixar na App Store</button>
+        <button type="button" class="btn store-btn" id="btnPlayStoreResult">▶️ Resgatar cupom e baixar no Google Play</button>
       </div>
+      <p class="coupon-disclaimer">Ao clicar, o cupom <strong id="couponInlineCode"></strong> é copiado automaticamente — é só colar no app.</p>
     </div>
   </section>
 
@@ -421,7 +467,7 @@
     <div class="result-card">
       <div class="result-icon">🌿</div>
       <h2>Sem problema!</h2>
-      <p>Quando estiver pronta, a Bluma estará aqui. Se quiser, deixe seu e-mail para receber novidades e condições especiais.</p>
+      <p>Quando você estiver pronta, a Bluma vai estar aqui. Se quiser, deixa seu e-mail que a gente te avisa quando tiver uma condição especial pra você.</p>
       <input type="email" id="emailCapture" placeholder="seu@email.com" autocomplete="email" inputmode="email">
       <button class="btn btn-primary" id="btnSubmitEmail">Quero receber novidades</button>
       <div class="email-confirm" id="emailConfirm">Combinado! Você vai receber novidades por e-mail. 💌</div>
@@ -444,15 +490,12 @@
   var APP_STORE_URL = 'https://apps.apple.com/app/bluma';
   var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.bluma';
 
-  /* ============================================================ */
+  // Cupom de desconto oferecido no resultado (qualificado ou meio-termo)
+  var DISCOUNT_CODE = 'BLUMA30';
+  var DISCOUNT_PERCENT = 30;
+  var DISCOUNT_VALID_HOURS = 24;
 
-  // Aplica os links de loja nos botões
-  ['btnAppStoreQualified', 'btnAppStoreMid'].forEach(function(id){
-    document.getElementById(id).href = APP_STORE_URL;
-  });
-  ['btnPlayStoreQualified', 'btnPlayStoreMid'].forEach(function(id){
-    document.getElementById(id).href = PLAY_STORE_URL;
-  });
+  /* ============================================================ */
 
   /* ============================================================
      CAPTURA DE UTM
@@ -494,16 +537,16 @@
     q3: {
       multi: false,
       options: [
-        { value:'A', text:'Em salão ou clínica' },
-        { value:'B', text:'Chamo profissional em casa' },
-        { value:'C', text:'Vario entre os dois' },
-        { value:'D', text:'Não faço' }
+        { value:'A', text:'Vou até um salão ou clínica' },
+        { value:'B', text:'Chamo a profissional na minha casa' },
+        { value:'C', text:'Depende, varia entre os dois' },
+        { value:'D', text:'Não costumo fazer' }
       ]
     },
     q4: {
       multi: false,
       options: [
-        { value:'A', text:'Quero agendar o quanto antes' },
+        { value:'A', text:'Quero agendar agora mesmo' },
         { value:'B', text:'Ainda estou avaliando, quero saber mais primeiro' },
         { value:'C', text:'Não estou pensando em agendar no momento' }
       ]
@@ -594,6 +637,61 @@
   }
 
   /* ============================================================
+     RESPOSTA PERSONALIZADA ("CHAT VENDEDOR")
+     Combina a frequência (q2) com o canal atual (q3) e o(s)
+     serviço(s) escolhidos em q1 pra montar uma resposta que
+     quebra a objeção específica dessa pessoa.
+     ============================================================ */
+  function getServiceLabel(){
+    var selected = answers.q1;
+    var labels = selected.map(function(value){
+      var opt = QUESTIONS.q1.options.filter(function(o){ return o.value === value; })[0];
+      return opt ? opt.text.toLowerCase() : null;
+    }).filter(Boolean);
+
+    if (labels.length === 0) { return 'seus cuidados de beleza'; }
+    if (labels.length === 1) { return labels[0]; }
+    return labels.slice(0, -1).join(', ') + ' e ' + labels[labels.length - 1];
+  }
+
+  var REACTION_INTRO = {
+    A: 'Você já é fã desse tipo de cuidado — muito bom.',
+    B: 'Muita gente também vive assim: cuida quando dá tempo.',
+    C: 'Sem julgamento — muita gente também nunca priorizou isso.'
+  };
+
+  var REACTION_MAIN = {
+    A: function(service){
+      return 'Só que ir até o salão toma tempo que você não tem: trânsito, espera, deslocamento. Na Bluma, uma profissional certificada vai até você fazer ' + service + ', no dia e horário que você escolher — sem sair de casa.';
+    },
+    B: function(service){
+      return 'E você já sabe o valor de ter isso em casa. Na Bluma isso vem com um selo a mais: profissionais certificadas, avaliadas e com o respaldo da Natura. Menos risco, mais qualidade — pra ' + service + '.';
+    },
+    C: function(service){
+      return 'Seja em casa ou fora, a Bluma simplifica: profissionais certificadas para ' + service + ', na hora que for melhor pra você, sem depender da agenda de um salão.';
+    },
+    D: function(service){
+      return 'Comece do jeito mais fácil possível: sem pesquisar salão, sem se deslocar. Uma profissional certificada vai até você fazer ' + service + ' quando você quiser.';
+    }
+  };
+
+  function renderReaction(){
+    var service = getServiceLabel();
+    var intro = REACTION_INTRO[answers.q2] || REACTION_INTRO.B;
+    var mainFn = REACTION_MAIN[answers.q3] || REACTION_MAIN.D;
+
+    document.getElementById('reactionIntro').textContent = intro;
+    document.getElementById('reactionMain').textContent = mainFn(service);
+
+    gtmPush({
+      event: 'quiz_reaction_view',
+      q1: answers.q1.join(','),
+      q2: answers.q2,
+      q3: answers.q3
+    });
+  }
+
+  /* ============================================================
      NAVEGAÇÃO ENTRE TELAS
      ============================================================ */
   function showScreen(id){
@@ -626,6 +724,12 @@
   });
 
   document.getElementById('btnNextQ3').addEventListener('click', function(){
+    document.getElementById('progressWrap').classList.remove('active');
+    renderReaction();
+    showScreen('reaction');
+  });
+
+  document.getElementById('btnReactionContinue').addEventListener('click', function(){
     updateProgress(4);
     showScreen('q4');
   });
@@ -642,16 +746,63 @@
     if (answers.q2 === 'C' && answers.q4 === 'C') {
       return 'disqualified';
     }
-    // Meio-termo: ainda avaliando, quer saber mais primeiro
+    // Meio-termo: ainda avaliando, quer saber mais primeiro — aqui é onde quebramos a objeção com o cupom
     if (answers.q4 === 'B') {
       return 'mid';
     }
-    // Qualificado: quer agendar o quanto antes (cobre q4=A em qualquer combinação de q2)
+    // Qualificado: quer agendar agora (cobre q4=A em qualquer combinação de q2)
     if (answers.q4 === 'A') {
       return 'qualified';
     }
     // Fallback (ex.: q4=C sem q2=C) tratado como desqualificado
     return 'disqualified';
+  }
+
+  var RESULT_COPY = {
+    qualified: {
+      icon: '⚡',
+      headline: 'Perfeito. Vamos resolver isso agora.',
+      body: 'Você já sabe o que quer — não deixa pra depois. Baixe o app, escolha a profissional certificada mais perto de você e agende pra já. E porque você tá pronta, separamos um desconto exclusivo pro seu primeiro agendamento:'
+    },
+    mid: {
+      icon: '⏰',
+      headline: 'Espera — isso pode te ajudar a decidir.',
+      body: 'Entendo que você ainda está avaliando, faz sentido. Mas pra facilitar sua decisão, hoje a Bluma está dando um desconto exclusivo pro seu primeiro agendamento, por tempo limitado:'
+    }
+  };
+
+  function setResultContent(profile){
+    var copy = RESULT_COPY[profile];
+    document.getElementById('resultIcon').textContent = copy.icon;
+    document.getElementById('resultHeadline').textContent = copy.headline;
+    document.getElementById('resultBody').textContent = copy.body;
+    document.getElementById('couponCodeDisplay').textContent = DISCOUNT_CODE + ' — ' + DISCOUNT_PERCENT + '% OFF no 1º agendamento';
+    document.getElementById('couponInlineCode').textContent = DISCOUNT_CODE;
+  }
+
+  var countdownInterval = null;
+  function startCountdown(){
+    if (countdownInterval) { clearInterval(countdownInterval); }
+    var deadline = Date.now() + DISCOUNT_VALID_HOURS * 3600 * 1000;
+
+    function pad(n){ return String(n).padStart(2, '0'); }
+
+    function tick(){
+      var remaining = deadline - Date.now();
+      var timerEl = document.getElementById('couponTimer');
+      if (remaining <= 0) {
+        timerEl.textContent = 'oferta expirada';
+        clearInterval(countdownInterval);
+        return;
+      }
+      var h = Math.floor(remaining / 3600000);
+      var m = Math.floor((remaining % 3600000) / 60000);
+      var s = Math.floor((remaining % 60000) / 1000);
+      timerEl.textContent = pad(h) + ':' + pad(m) + ':' + pad(s);
+    }
+
+    tick();
+    countdownInterval = setInterval(tick, 1000);
   }
 
   function finishQuiz(){
@@ -671,36 +822,48 @@
 
     document.getElementById('progressWrap').classList.remove('active');
 
-    if (profile === 'qualified') {
-      showScreen('qualified');
-    } else if (profile === 'mid') {
-      showScreen('mid');
-    } else {
+    if (profile === 'disqualified') {
       showScreen('disqualified');
+      return;
     }
+
+    setResultContent(profile);
+    startCountdown();
+    showScreen('result');
   }
 
   /* ============================================================
-     CLIQUES NOS BOTÕES DE APP (tracking)
+     CLIQUE NOS BOTÕES DE APP: copia o cupom e leva pra loja
      ============================================================ */
-  function trackAppClick(destination){
+  function handleResultCta(destination){
+    var url = destination === 'app_store' ? APP_STORE_URL : PLAY_STORE_URL;
+    var btn = document.getElementById(destination === 'app_store' ? 'btnAppStoreResult' : 'btnPlayStoreResult');
+
     gtmPush({
       event: 'cta_app_click',
-      destination: destination
+      destination: destination,
+      coupon_code: DISCOUNT_CODE
     });
+
+    function proceed(){
+      btn.textContent = 'Cupom copiado! Abrindo o app...';
+      setTimeout(function(){
+        window.location.href = url;
+      }, 500);
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(DISCOUNT_CODE).then(proceed).catch(proceed);
+    } else {
+      proceed();
+    }
   }
 
-  document.getElementById('btnAppStoreQualified').addEventListener('click', function(){
-    trackAppClick('app_store');
+  document.getElementById('btnAppStoreResult').addEventListener('click', function(){
+    handleResultCta('app_store');
   });
-  document.getElementById('btnPlayStoreQualified').addEventListener('click', function(){
-    trackAppClick('play_store');
-  });
-  document.getElementById('btnAppStoreMid').addEventListener('click', function(){
-    trackAppClick('app_store');
-  });
-  document.getElementById('btnPlayStoreMid').addEventListener('click', function(){
-    trackAppClick('play_store');
+  document.getElementById('btnPlayStoreResult').addEventListener('click', function(){
+    handleResultCta('play_store');
   });
 
   /* ============================================================
