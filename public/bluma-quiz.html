@@ -329,6 +329,15 @@
     margin-bottom:0;
   }
 
+  .soft-divider{
+    text-align:center;
+    font-size:13px;
+    color:var(--teal-dark);
+    opacity:0.7;
+    margin-top:20px;
+    margin-bottom:0;
+  }
+
   input[type="email"]{
     width:100%;
     padding:14px 16px;
@@ -423,7 +432,7 @@
 
   <!-- Pergunta 3: canal atual -->
   <section class="screen" id="screen-q3">
-    <h2 class="question-title">E hoje, como você costuma resolver isso?</h2>
+    <h2 class="question-title">Onde você costuma fazer isso hoje?</h2>
     <div class="options" id="options-q3"></div>
     <button class="btn btn-primary" id="btnNextQ3" disabled>Avançar</button>
   </section>
@@ -438,7 +447,7 @@
 
   <!-- Pergunta 4: intenção de agendamento -->
   <section class="screen" id="screen-q4">
-    <h2 class="question-title">Bora marcar seu primeiro atendimento?</h2>
+    <h2 class="question-title">Quando você pretende agendar seu primeiro atendimento com a Bluma?</h2>
     <div class="options" id="options-q4"></div>
     <button class="btn btn-primary" id="btnNextQ4" disabled>Ver resultado</button>
   </section>
@@ -466,8 +475,13 @@
   <section class="screen" id="screen-disqualified">
     <div class="result-card">
       <div class="result-icon">🌿</div>
-      <h2>Sem problema!</h2>
-      <p>Quando você estiver pronta, a Bluma vai estar aqui. Se quiser, deixa seu e-mail que a gente te avisa quando tiver uma condição especial pra você.</p>
+      <h2>Sem pressa nenhuma.</h2>
+      <p>Você não precisa agendar agora. Mas já pode conhecer a Bluma: baixe o app, veja as profissionais certificadas disponíveis perto de você e agende quando fizer sentido.</p>
+      <div class="store-buttons">
+        <a href="#" class="btn store-btn" id="btnAppStoreSoft">🍎 Conhecer o app</a>
+        <a href="#" class="btn store-btn" id="btnPlayStoreSoft">▶️ Conhecer o app</a>
+      </div>
+      <p class="soft-divider">Prefere ir com calma? Deixa seu e-mail e a gente te avisa quando tiver uma condição especial pra você.</p>
       <input type="email" id="emailCapture" placeholder="seu@email.com" autocomplete="email" inputmode="email">
       <button class="btn btn-primary" id="btnSubmitEmail">Quero receber novidades</button>
       <div class="email-confirm" id="emailConfirm">Combinado! Você vai receber novidades por e-mail. 💌</div>
@@ -529,7 +543,7 @@
     q2: {
       multi: false,
       options: [
-        { value:'A', text:'Sim, com frequência' },
+        { value:'A', text:'Com frequência' },
         { value:'B', text:'De vez em quando' },
         { value:'C', text:'Raramente ou nunca' }
       ]
@@ -539,7 +553,7 @@
       options: [
         { value:'A', text:'Vou até um salão ou clínica' },
         { value:'B', text:'Chamo a profissional na minha casa' },
-        { value:'C', text:'Depende, varia entre os dois' },
+        { value:'C', text:'Varia entre os dois' },
         { value:'D', text:'Não costumo fazer' }
       ]
     },
@@ -761,8 +775,8 @@
   var RESULT_COPY = {
     qualified: {
       icon: '⚡',
-      headline: 'Perfeito. Vamos resolver isso agora.',
-      body: 'Você já sabe o que quer — não deixa pra depois. Baixe o app, escolha a profissional certificada mais perto de você e agende pra já. E porque você tá pronta, separamos um desconto exclusivo pro seu primeiro agendamento:'
+      headline: 'Você está pronta. Vamos começar.',
+      body: 'Você já sabe o que quer — não deixa pra depois. Baixe o app, escolha a profissional certificada mais perto de você e agende pra já. E porque você já está pronta, separamos um desconto exclusivo pro seu primeiro agendamento:'
     },
     mid: {
       icon: '⏰',
@@ -864,6 +878,20 @@
   });
   document.getElementById('btnPlayStoreResult').addEventListener('click', function(){
     handleResultCta('play_store');
+  });
+
+  /* ============================================================
+     CTA SUAVE (tela desqualificado) — sem cupom, sem pressão,
+     tenta converter em "conhecer o app" em vez de perder o lead
+     ============================================================ */
+  document.getElementById('btnAppStoreSoft').href = APP_STORE_URL;
+  document.getElementById('btnPlayStoreSoft').href = PLAY_STORE_URL;
+
+  document.getElementById('btnAppStoreSoft').addEventListener('click', function(){
+    gtmPush({ event: 'cta_app_click', destination: 'app_store' });
+  });
+  document.getElementById('btnPlayStoreSoft').addEventListener('click', function(){
+    gtmPush({ event: 'cta_app_click', destination: 'play_store' });
   });
 
   /* ============================================================
