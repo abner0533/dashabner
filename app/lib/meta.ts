@@ -1,11 +1,12 @@
 import snapshotData from "@/app/data/meta-snapshot.json";
+import { metaAccounts, type Platform } from "@/app/lib/accounts";
 
-type MetaAction = {
+export type MetaAction = {
   action_type?: string;
   value?: string | number;
 };
 
-type MetaInsightRow = {
+export type MetaInsightRow = {
   date_start?: string;
   date_stop?: string;
   account_id?: string;
@@ -39,7 +40,7 @@ type MetaInsightRow = {
   video_thruplay_watched_actions?: MetaAction[];
 };
 
-type MetaAd = {
+export type MetaAd = {
   id?: string;
   name?: string;
   adset_id?: string;
@@ -71,7 +72,7 @@ type MetaAd = {
   };
 };
 
-type MetaAdset = {
+export type MetaAdset = {
   id?: string;
   name?: string;
   status?: string;
@@ -79,7 +80,8 @@ type MetaAdset = {
   targeting?: Record<string, unknown>;
 };
 
-type MetaSnapshot = {
+export type MetaSnapshot = {
+  platform?: Platform;
   generatedAt: string;
   source: string;
   apiVersion: string;
@@ -97,6 +99,10 @@ type MetaSnapshot = {
   };
   raw: {
     insights: MetaInsightRow[];
+    // Quando a plataforma reporta niveis com cobertura diferente (ex.: PMax no Google
+    // nao tem ad group), cada tabela usa seu proprio recorte.
+    adsetInsights?: MetaInsightRow[];
+    adInsights?: MetaInsightRow[];
     ads?: MetaAd[];
     adsets?: MetaAdset[];
     adsError?: string | null;
@@ -104,7 +110,7 @@ type MetaSnapshot = {
   };
 };
 
-type RequestConfig = {
+export type RequestConfig = {
   accountId: string;
   since: string;
   until: string;
@@ -400,7 +406,7 @@ function finalizeTotals(total: MetricTotals): MetricTotals {
   return total;
 }
 
-function getDefaultRange() {
+export function getDefaultRange() {
   const now = new Date();
   const until = now.toISOString().slice(0, 10);
   const since = `${until.slice(0, 8)}01`;
@@ -413,10 +419,13 @@ function cleanAccountId(value: string | null | undefined) {
 
 export function resolveRequestConfig(params: URLSearchParams): RequestConfig {
   const defaultRange = getDefaultRange();
-  const accountFromEnv = runtimeEnv("META_AD_ACCOUNT_IDS")?.split(",")[0]?.trim();
+  const configured = metaAccounts();
+  const requested = params.get("account")?.replace(/^act_/, "");
+  const accountId =
+    configured.find((account) => account.id === requested)?.id || configured[0]?.id;
 
   return {
-    accountId: cleanAccountId(params.get("account") || accountFromEnv),
+    accountId: cleanAccountId(accountId),
     since: params.get("since") || defaultRange.since,
     until: params.get("until") || defaultRange.until,
     apiVersion: runtimeEnv("META_API_VERSION") || "v25.0",
@@ -709,7 +718,12 @@ function daysInMonth(date: string) {
   return new Date(year, month, 0).getDate();
 }
 
-function buildInsights(total: MetricTotals, campaigns: MetricTotals[], adsets: MetricTotals[]) {
+function buildInsights(
+  total: MetricTotals,
+  campaigns: MetricTotals[],
+  adsets: MetricTotals[],
+  platform: Platform
+) {
   const strongestCampaign = campaigns
     .filter((item) => item.spend > 0)
     .sort((a, b) => b.roas - a.roas || b.revenue - a.revenue)[0];
@@ -740,17 +754,105 @@ function buildInsights(total: MetricTotals, campaigns: MetricTotals[], adsets: M
           bottleneck.value * 100
         ).toFixed(1)}%).`
       : "Funil sem volume suficiente para apontar gargalo.",
-    "Custo por sessao usa Landing Page View do Meta; plugar GA4/ecommerce deixa a leitura de sessao real.",
+    platform === "google"
+      ? "No Google Ads, compras e receita usam as conversoes primarias; carrinho e checkout vem das categorias de conversao (todas as conversoes)."
+      : "Custo por sessao usa Landing Page View do Meta; plugar GA4/ecommerce deixa a leitura de sessao real.",
   ];
 }
 
-function transform(snapshotInput: MetaSnapshot, mode: "live" | "snapshot", requested: RequestConfig) {
+function metaFunnel(all: MetricTotals) {
+  return [
+    { key: "impressions", label: "Impressoes", value: all.impressions, source: "Meta Ads", rateFromPrevious: 1 },
+    {
+      key: "linkClicks",
+      label: "Cliques no link",
+      value: all.linkClicks,
+      source: "Meta Ads",
+      rateFromPrevious: safeRate(all.linkClicks, all.impressions),
+    },
+    {
+      key: "landingPageViews",
+      label: "Visitas LPV",
+      value: all.landingPageViews,
+      source: "Meta Pixel",
+      rateFromPrevious: safeRate(all.landingPageViews, all.linkClicks),
+    },
+    {
+      key: "addToCart",
+      label: "Carrinhos",
+      value: all.addToCart,
+      source: "Meta Pixel/CAPI",
+      rateFromPrevious: safeRate(all.addToCart, all.landingPageViews),
+    },
+    {
+      key: "checkouts",
+      label: "Checkouts",
+      value: all.checkouts,
+      source: "Meta Pixel/CAPI",
+      rateFromPrevious: safeRate(all.checkouts, all.addToCart),
+    },
+    {
+      key: "purchases",
+      label: "Compras",
+      value: all.purchases,
+      source: "Meta Pixel/CAPI",
+      rateFromPrevious: safeRate(all.purchases, all.checkouts),
+    },
+  ];
+}
+
+function googleFunnel(all: MetricTotals) {
+  return [
+    { key: "impressions", label: "Impressoes", value: all.impressions, source: "Google Ads", rateFromPrevious: 1 },
+    {
+      key: "linkClicks",
+      label: "Cliques",
+      value: all.linkClicks,
+      source: "Google Ads",
+      rateFromPrevious: safeRate(all.linkClicks, all.impressions),
+    },
+    {
+      key: "addToCart",
+      label: "Carrinhos",
+      value: all.addToCart,
+      source: "Conversoes Google",
+      rateFromPrevious: safeRate(all.addToCart, all.linkClicks),
+    },
+    {
+      key: "checkouts",
+      label: "Checkouts",
+      value: all.checkouts,
+      source: "Conversoes Google",
+      rateFromPrevious: safeRate(all.checkouts, all.addToCart),
+    },
+    {
+      key: "purchases",
+      label: "Compras",
+      value: all.purchases,
+      source: "Conversoes Google",
+      rateFromPrevious: safeRate(all.purchases, all.checkouts || all.linkClicks),
+    },
+  ];
+}
+
+export function transform(
+  snapshotInput: MetaSnapshot,
+  mode: "live" | "snapshot",
+  requested: RequestConfig
+) {
+  const platform = snapshotInput.platform || "meta";
   const activeRange = mode === "snapshot" ? snapshotInput.dateRange : requested;
   const rows = filterRows(
     snapshotInput.raw.insights || [],
     activeRange.since,
     activeRange.until
   );
+  const adsetRows = snapshotInput.raw.adsetInsights
+    ? filterRows(snapshotInput.raw.adsetInsights, activeRange.since, activeRange.until)
+    : rows;
+  const adRows = snapshotInput.raw.adInsights
+    ? filterRows(snapshotInput.raw.adInsights, activeRange.since, activeRange.until)
+    : rows;
   const all = rows.reduce((total, row) => {
     addMetrics(total, rowMetrics(row));
     return total;
@@ -774,7 +876,7 @@ function transform(snapshotInput: MetaSnapshot, mode: "live" | "snapshot", reque
     })
     .sort((a, b) => b.spend - a.spend);
 
-  const adsets = groupRows(rows, (row) => ({
+  const adsets = groupRows(adsetRows, (row) => ({
     id: row.adset_id || row.adset_name || "publico",
     name: row.adset_name || "Publico sem nome",
     secondary: row.campaign_name,
@@ -790,7 +892,7 @@ function transform(snapshotInput: MetaSnapshot, mode: "live" | "snapshot", reque
     })
     .sort((a, b) => b.spend - a.spend);
 
-  const creatives = groupRows(rows, (row) => ({
+  const creatives = groupRows(adRows, (row) => ({
     id: row.ad_id || row.ad_name || "criativo",
     name: row.ad_name || "Criativo sem nome",
     secondary: row.adset_name,
@@ -827,6 +929,7 @@ function transform(snapshotInput: MetaSnapshot, mode: "live" | "snapshot", reque
 
   return {
     status: {
+      platform,
       mode,
       generatedAt: snapshotInput.generatedAt,
       source: snapshotInput.source,
@@ -850,55 +953,12 @@ function transform(snapshotInput: MetaSnapshot, mode: "live" | "snapshot", reque
       projectedSpend,
       remainingMonthDays: Math.max(0, monthDays - daysElapsed),
     },
-    funnel: [
-      {
-        key: "impressions",
-        label: "Impressoes",
-        value: all.impressions,
-        source: "Meta Ads",
-        rateFromPrevious: 1,
-      },
-      {
-        key: "linkClicks",
-        label: "Cliques no link",
-        value: all.linkClicks,
-        source: "Meta Ads",
-        rateFromPrevious: safeRate(all.linkClicks, all.impressions),
-      },
-      {
-        key: "landingPageViews",
-        label: "Visitas LPV",
-        value: all.landingPageViews,
-        source: "Meta Pixel",
-        rateFromPrevious: safeRate(all.landingPageViews, all.linkClicks),
-      },
-      {
-        key: "addToCart",
-        label: "Carrinhos",
-        value: all.addToCart,
-        source: "Meta Pixel/CAPI",
-        rateFromPrevious: safeRate(all.addToCart, all.landingPageViews),
-      },
-      {
-        key: "checkouts",
-        label: "Checkouts",
-        value: all.checkouts,
-        source: "Meta Pixel/CAPI",
-        rateFromPrevious: safeRate(all.checkouts, all.addToCart),
-      },
-      {
-        key: "purchases",
-        label: "Compras",
-        value: all.purchases,
-        source: "Meta Pixel/CAPI",
-        rateFromPrevious: safeRate(all.purchases, all.checkouts),
-      },
-    ],
+    funnel: platform === "google" ? googleFunnel(all) : metaFunnel(all),
     campaigns,
     adsets,
     creatives,
     timeline,
-    insights: buildInsights(all, campaigns, adsets),
+    insights: buildInsights(all, campaigns, adsets, platform),
   };
 }
 

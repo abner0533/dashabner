@@ -97,8 +97,22 @@ type FunnelStage = {
   rateFromPrevious: number;
 };
 
+type Platform = "meta" | "google";
+
+type AdAccount = {
+  platform: Platform;
+  id: string;
+  label: string;
+};
+
+const platformLabels: Record<Platform, string> = {
+  meta: "Meta Ads",
+  google: "Google Ads",
+};
+
 type DashboardData = {
   status: {
+    platform?: Platform;
     mode: "live" | "snapshot";
     generatedAt: string;
     source: string;
@@ -825,10 +839,12 @@ function CreativeCards({
 function CreativeModal({
   creative,
   currency,
+  platform,
   onClose,
 }: {
   creative: MetricTotals;
   currency?: string;
+  platform: Platform;
   onClose: () => void;
 }) {
   const [previewHtml, setPreviewHtml] = useState("");
@@ -905,10 +921,12 @@ function CreativeModal({
           </div>
 
           <div className="modal-actions">
-            <button className="text-button" onClick={loadPreview} type="button">
-              <PlayCircle size={16} />
-              {isPreviewLoading ? "Carregando..." : "Ver prévia do anúncio"}
-            </button>
+            {platform === "meta" ? (
+              <button className="text-button" onClick={loadPreview} type="button">
+                <PlayCircle size={16} />
+                {isPreviewLoading ? "Carregando..." : "Ver prévia do anúncio"}
+              </button>
+            ) : null}
             {creative.previewUrl ? (
               <a className="text-button" href={creative.previewUrl} rel="noreferrer" target="_blank">
                 <ExternalLink size={16} />
@@ -999,8 +1017,15 @@ export function DashboardClient() {
   const [selectedCreative, setSelectedCreative] = useState<MetricTotals | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
+  const [accounts, setAccounts] = useState<AdAccount[]>([]);
+  const [account, setAccount] = useState<AdAccount | null>(null);
 
-  async function loadData(range = dateRange, comparison = compareRange, useComparison = compareEnabled) {
+  async function loadData(
+    range = dateRange,
+    comparison = compareRange,
+    useComparison = compareEnabled,
+    selectedAccount = account
+  ) {
     setIsLoading(true);
     setError("");
     try {
@@ -1012,7 +1037,9 @@ export function DashboardClient() {
         params.set("compareSince", comparison.since);
         params.set("compareUntil", comparison.until);
       }
-      const response = await fetch(`/api/meta?${params.toString()}`, {
+      if (selectedAccount) params.set("account", selectedAccount.id);
+      const endpoint = selectedAccount?.platform === "google" ? "/api/google" : "/api/meta";
+      const response = await fetch(`${endpoint}?${params.toString()}`, {
         cache: "no-store",
       });
       const payload = await response.json();
@@ -1026,8 +1053,29 @@ export function DashboardClient() {
   }
 
   useEffect(() => {
-    void loadData(initialDates, previousRangeFor(initialDates), false);
+    async function init() {
+      let first: AdAccount | null = null;
+      try {
+        const response = await fetch("/api/accounts", { cache: "no-store" });
+        const payload = (await response.json()) as { accounts?: AdAccount[] };
+        const list = payload.accounts || [];
+        first = list[0] || null;
+        setAccounts(list);
+        setAccount(first);
+      } catch {
+        // Sem lista de contas: segue com a conta padrao do Meta.
+      }
+      await loadData(initialDates, previousRangeFor(initialDates), false, first);
+    }
+    void init();
   }, [initialDates]);
+
+  function selectAccount(key: string) {
+    const next = accounts.find((item) => `${item.platform}:${item.id}` === key) || null;
+    setAccount(next);
+    setSelectedCreative(null);
+    void loadData(dateRange, compareRange, compareEnabled, next);
+  }
 
   function applyPreset(type: "month" | "7d" | "30d") {
     const nextRange = type === "month" ? defaultDates() : lastDays(type === "7d" ? 7 : 30);
@@ -1051,6 +1099,7 @@ export function DashboardClient() {
   }
 
   const currency = data?.status.account.currency || "BRL";
+  const platform: Platform = data?.status.platform || account?.platform || "meta";
 
   return (
     <main className="aurea-dashboard">
@@ -1072,7 +1121,9 @@ export function DashboardClient() {
 
         <div className="hero-content">
           <div className="hero-copy">
-            <span className="eyebrow">{data?.status.account.name || "CA PRINCIPAL"} · Meta Ads</span>
+            <span className="eyebrow">
+              {data?.status.account.name || account?.label || "CA PRINCIPAL"} · {platformLabels[platform]}
+            </span>
             <h1>
               <span>Performance</span>
               <span>Ecommerce</span>
@@ -1087,7 +1138,9 @@ export function DashboardClient() {
             <div className="control-card-head">
               <div className="mode-pill">
                 <span className={data?.status.mode === "live" ? "live-dot" : "snapshot-dot"} />
-                {data?.status.mode === "live" ? "Live Meta" : "Snapshot local"}
+                {data?.status.mode === "live"
+                  ? `Live ${platform === "google" ? "Google" : "Meta"}`
+                  : "Snapshot local"}
               </div>
               <button
                 className={compareEnabled ? "compare-toggle active" : "compare-toggle"}
@@ -1098,6 +1151,24 @@ export function DashboardClient() {
                 Comparar
               </button>
             </div>
+
+            {accounts.length > 1 ? (
+              <div className="date-block">
+                <span>Conta</span>
+                <select
+                  aria-label="Conta de anúncios"
+                  className="account-select"
+                  onChange={(event) => selectAccount(event.target.value)}
+                  value={account ? `${account.platform}:${account.id}` : ""}
+                >
+                  {accounts.map((item) => (
+                    <option key={`${item.platform}:${item.id}`} value={`${item.platform}:${item.id}`}>
+                      {item.label} · {platformLabels[item.platform]}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            ) : null}
 
             <div className="date-block">
               <span>Período principal</span>
@@ -1255,6 +1326,7 @@ export function DashboardClient() {
         <CreativeModal
           creative={selectedCreative}
           currency={currency}
+          platform={platform}
           onClose={() => setSelectedCreative(null)}
         />
       ) : null}

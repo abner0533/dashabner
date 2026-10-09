@@ -318,6 +318,17 @@ h2 {
   padding: 0 11px;
 }
 
+.account-select {
+  min-height: 38px;
+  width: 100%;
+  padding: 0 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(6, 6, 6, 0.45);
+  color: var(--cream);
+  color-scheme: dark;
+}
+
 .date-controls input {
   width: 137px;
   padding: 0 9px;
