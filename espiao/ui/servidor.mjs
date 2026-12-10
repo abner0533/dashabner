@@ -408,6 +408,29 @@ const servidor = http.createServer(async (req, res) => {
   }
 });
 
+const endereco = `http://localhost:${PORTA}`;
+const abrirNavegador = process.argv.includes("--abrir");
+
+function abrirNoNavegador() {
+  const [cmd, args] =
+    process.platform === "win32" ? ["cmd", ["/c", "start", "", endereco]]
+    : process.platform === "darwin" ? ["open", [endereco]]
+    : ["xdg-open", [endereco]];
+  spawn(cmd, args, { stdio: "ignore", detached: true }).on("error", () => {}).unref();
+}
+
+servidor.on("error", (erro) => {
+  if (erro.code === "EADDRINUSE") {
+    // Já tem um espião rodando (ex.: atalho clicado duas vezes): só abre a página.
+    console.log(`\n  O espião já está rodando em ${endereco}`);
+    if (abrirNavegador) abrirNoNavegador();
+    setTimeout(() => process.exit(0), 1500);
+    return;
+  }
+  throw erro;
+});
+
 servidor.listen(PORTA, "127.0.0.1", () => {
-  console.log(`\n  Espião de anúncios · Bluma\n  Abra http://localhost:${PORTA}\n`);
+  console.log(`\n  Espião de anúncios · Bluma\n  Abra ${endereco}\n\n  Deixe esta janela aberta enquanto usa. Para encerrar, feche-a ou aperte Ctrl+C.\n`);
+  if (abrirNavegador) abrirNoNavegador();
 });

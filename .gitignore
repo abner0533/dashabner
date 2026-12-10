@@ -46,3 +46,6 @@ next-env.d.ts
 /referencias/**/*.mp4
 /referencias/**/*.jpg
 /referencias/**/*.mp3
+
+# atalho gerado por maquina (caminhos absolutos)
+/espiao/atalho/abrir-espiao.cmd

@@ -10,7 +10,19 @@ Tudo vai para uma pasta de referência.
 npm run espiao:ui
 ```
 
-Abra http://localhost:4321. A interface roda só no seu computador e tem três telas:
+Abra http://localhost:4321.
+
+**Atalho na área de trabalho:** rode uma vez, na pasta do projeto:
+
+```bash
+npm run espiao:atalho
+```
+
+Aparece o ícone **Espião Bluma** na área de trabalho (Windows, Mac ou Linux). Dois cliques abrem a
+interface no navegador; a janelinha que abre junto mantém o espião ligado (feche-a para encerrar).
+Se mover a pasta do projeto de lugar, rode o comando de novo.
+
+A interface roda só no seu computador e tem três telas:
 
 - **Referências:** galeria com todos os anúncios analisados. Tem filtro por categoria (serviço sendo
   feito, delivery, UGC, depoimento, oferta) e por anunciante, busca por gancho e ordenação por relevância
