@@ -1,0 +1,272 @@
+{
+  "resumo": "A KOMO (clínica de terapia capilar/scalp wellness de origem asiática, em SP) vende seus \"rituais\" capilares com análise de couro cabeludo por IA. O vídeo é um vlog com apresentadora (tom de crônica bem-humorada): começa listando pequenas \"derrotas\" da semana da espectadora, vira com uma pergunta absurda (\"e você fez uma análise capilar com IA?\"), mostra a máquina, o ritual deitada, o resultado e fecha com oferta de inauguração (R$530→R$288 e R$360→R$188 + kit travel) revelada em armários com etiqueta de preço.",
+  "categorias": [
+    "servico-sendo-feito",
+    "oferta",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 8,
+  "formato": "Vlog/apresentadora falando para a câmera (estilo creator nativo de Reels), com troca de locações (área externa → sala de diagnóstico → cadeira → lavatório → resultado → armários da oferta), legendas dinâmicas e letterings manuscritos de destaque. Meio-termo entre UGC e institucional produzido.",
+  "duracao": "60.9s (~1:01)",
+  "gancho": {
+    "texto": "Fala: \"Eu sei, essa semana você fez uma reunião que podia ter sido em e-mail.\" Visual: apresentadora em plano médio, ao ar livre entre plantas, braços abertos, tom cúmplice. Sem lettering de gancho visível no frame 00:00 (só legenda dinâmica a partir de 00:03).",
+    "tipo": "Identificação/empatia com humor (\"eu sei que você...\"), seguido de virada absurda em forma de pergunta (00:07–00:14)",
+    "porQueFunciona": "Fala de uma dor universal e leve da mulher urbana que trabalha (reunião inútil, doce como 'recompensa'), o que gera reconhecimento imediato sem soar como anúncio. O 'eu sei' cria intimidade. A lista de coisas que a pessoa FEZ prepara uma quebra de padrão: a terceira pergunta é algo que ela certamente NÃO fez ('ué, não?'), o que gera curiosidade e humor e entrega o produto como a peça que faltou na semana. Estrutura de 'regra de três' com a terceira quebrando a expectativa."
+  },
+  "estruturaNarrativa": "Identificação (rotina da semana) → quebra de padrão/pergunta → demonstração do diferencial (tecnologia) → benefício emocional (deitar e não decidir nada por 1h) → resultado (cabelo tratado, escovado, 'cara de férias') → oferta como 'mais uma coisa' → fecho com bordão. Essencialmente um PAS leve, narrado em formato de crônica/vlog, com callback no fim ('você já decidiu bastante coisa essa semana').",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:03",
+      "funcao": "Gancho (identificação)",
+      "visual": "Apresentadora em plano médio ao ar livre, árvore e plantas ao fundo, suéter claro, braços abertos em gesto de 'eu sei'.",
+      "fala": "Eu sei, essa semana você fez uma reunião que podia ter sido em e-mail.",
+      "textoNaTela": "Legenda dinâmica (palavra a palavra)"
+    },
+    {
+      "inicio": "00:03",
+      "fim": "00:07",
+      "funcao": "Gancho (identificação, 2º item)",
+      "visual": "Mesmo cenário, close; ela leva os dedos às têmporas, olhos fechados, como quem lembra/'medita' sobre a semana.",
+      "fala": "Comeu um doce e depois o almoço porque achava que merecia.",
+      "textoNaTela": "Legenda dinâmica (ex.: \"co...\")"
+    },
+    {
+      "inicio": "00:07",
+      "fim": "00:12",
+      "funcao": "Quebra de padrão / apresentação do diferencial",
+      "visual": "Close com dedos nas têmporas, expressão de dúvida/provocação. Entra lettering grande amarelo.",
+      "fala": "E você fez uma análise capilar com inteligência artificial com uma empresa com mais de 20 anos que vem diretamente da Ásia?",
+      "textoNaTela": "\"e você fez\" / \"+20 ANOS\""
+    },
+    {
+      "inicio": "00:12",
+      "fim": "00:15",
+      "funcao": "Transição (humor + convite)",
+      "visual": "Ela caminha em área externa segurando um frasco da KOMO (produto à mostra), olha por cima do ombro para a câmera.",
+      "fala": "Ué, não? Ah, então deixa eu te contar uma coisa.",
+      "textoNaTela": "\"te contar uma coisa\""
+    },
+    {
+      "inicio": "00:15",
+      "fim": "00:28",
+      "funcao": "Demonstração (tecnologia/autoridade)",
+      "visual": "Ambiente interno da clínica; ela atrás de um notebook/tela mostrando imagem ampliada do couro cabeludo e fios. Painel informativo da marca ao fundo.",
+      "fala": "Essa é a nossa máquina com inteligência artificial. Com ela, eu não preciso adivinhar. Eu vejo a densidade, a oleosidade e se os folículos estão entupidos ou não. O que dá pra fazer com cada uma dessas.",
+      "textoNaTela": "\"com ela eu não\" / lettering manuscrito \"Densidade\" / \"estão entupidos ou não\""
+    },
+    {
+      "inicio": "00:28",
+      "fim": "00:35",
+      "funcao": "Tour / redução de esforço",
+      "visual": "Ela passa pela porta com sinalização 'Área de tratamento / Área de diagnóstico'; em seguida sentada na cadeira de tratamento, espelho redondo iluminado com logo KOMO.",
+      "fala": "E a partir do que acontece naquela tela, você não precisa saber de nada e nem chutar.",
+      "textoNaTela": "\"acontece naquela tela\" / \"E nem chutar\""
+    },
+    {
+      "inicio": "00:35",
+      "fim": "00:42",
+      "funcao": "Benefício emocional (relaxamento) + callback do gancho",
+      "visual": "Ela deitada na maca de olhos fechados; corte para vista de cima do lavatório com o cabelo sendo lavado.",
+      "fala": "Aí você deita e não decide nada por uma hora. O que é ótimo porque você já decidiu bastante coisa essa semana.",
+      "textoNaTela": "Lettering manuscrito \"Por uma (hora)\" / \"essa semana\""
+    },
+    {
+      "inicio": "00:42",
+      "fim": "00:49",
+      "funcao": "Resultado (prova visual)",
+      "visual": "Outra mulher (cliente) com cabelo longo escovado e com movimento, na recepção com flores e logo KOMO; corte para a apresentadora puxando óculos escuros sobre a cabeça, em frente a prateleira de produtos.",
+      "fala": "Você sai com o couro tratado, o cabelo lavado, seco e escovado. E com cara de quem tirou férias uma terça de tarde.",
+      "textoNaTela": "\"seco e escovado\" / lettering manuscrito \"Férias numa terça de tarde\""
+    },
+    {
+      "inicio": "00:49",
+      "fim": "00:58",
+      "funcao": "Oferta (revelação)",
+      "visual": "Mão em primeira pessoa abrindo portinhas de armário de tecido; dentro, o kit travel KOMO; nas portas, etiquetas de preço.",
+      "fala": "Ah, deixa eu tentar mais uma coisa. Mês de setembro, os nossos rituais de 530 vai ficar por 288 e os nossos rituais de 360 vai ficar por 188.",
+      "textoNaTela": "\"DESCONTO DE INAUGURAÇÃO 46% OFF – SOMENTE EM SETEMBRO! DE: R$ 530 por R$ 288 *para terapias selecionadas\" / \"E ainda ganha um kit travel\" / \"DESCONTO DE INAUGURAÇÃO 48% OFF – SOMENTE EM SETEMBRO! De: R$ 360 por R$ 188 *para terapias selecionadas\""
+    },
+    {
+      "inicio": "00:58",
+      "fim": "01:00",
+      "funcao": "Fecho / bordão (CTA implícito)",
+      "visual": "Não há frame após 00:57; provavelmente continua no armário/oferta ou volta à apresentadora.",
+      "fala": "E essa aqui eu tenho certeza.",
+      "textoNaTela": "Não disponível (sem frame desse trecho)"
+    }
+  ],
+  "copy": {
+    "angulo": "Autocuidado como 'pausa merecida' de uma semana cansativa, com tecnologia (IA) como diferencial que elimina o 'achismo' sobre o próprio cabelo.",
+    "dorOuDesejo": "Dor: cansaço mental, excesso de decisões, semana improdutiva, não saber o que o próprio couro cabeludo precisa. Desejo: uma hora sem decidir nada e sair com cara de férias.",
+    "promessa": "Diagnóstico preciso por IA + ritual relaxante em que você não precisa decidir nada; sai com couro tratado e cabelo lavado, seco e escovado, 'com cara de quem tirou férias numa terça à tarde'.",
+    "oferta": "Desconto de inauguração em setembro, unidade Ibirapuera: rituais de R$530 por R$288 (46% off) e de R$360 por R$188 (48% off) + Kit Travel de brinde, para terapias selecionadas e enquanto durarem os estoques. Obs.: o anúncio está no ar desde 16/10 com oferta 'somente em setembro', o que sugere copy desatualizada.",
+    "cta": "Na copy escrita: \"Agende seu ritual pelo link da bio.\" No vídeo, o CTA é implícito (revelação da oferta + bordão final). Sem CTA falado explícito.",
+    "gatilhos": [
+      "Identificação/empatia: \"Eu sei, essa semana você fez uma reunião que podia ter sido em e-mail.\"",
+      "Curiosidade/quebra de padrão: \"E você fez uma análise capilar com inteligência artificial...? Ué, não?\"",
+      "Autoridade: \"empresa com mais de 20 anos que vem diretamente da Ásia\" + lettering \"+20 ANOS\"",
+      "Prova por tecnologia/demonstração: \"Essa é a nossa máquina com inteligência artificial... eu vejo a densidade, a oleosidade...\"",
+      "Alívio de carga mental: \"você deita e não decide nada por uma hora\"",
+      "Ancoragem de preço: \"DE: R$ 530 por R$ 288\" / \"De: R$ 360 por R$ 188\"",
+      "Escassez/urgência: \"SOMENTE EM SETEMBRO!\" e \"enquanto durarem os estoques\"",
+      "Bônus/reciprocidade: \"E ainda ganha um kit travel\""
+    ],
+    "tomDeVoz": "Descontraído, irônico e cúmplice, de 'amiga que entende sua semana'; sofisticado na estética (tons claros, letterings manuscritos), mas coloquial na fala.",
+    "objecoesQuebradas": [
+      "\"Não sei do que meu cabelo precisa\" → a IA analisa, você não precisa chutar",
+      "\"Não tenho cabeça para mais decisões\" → você deita e não decide nada",
+      "\"Vou sair com o cabelo molhado/desarrumado\" → sai lavado, seco e escovado",
+      "\"É caro\" → desconto de até 48% + brinde",
+      "\"É confiável?\" → +20 anos, origem asiática"
+    ],
+    "palavrasChave": [
+      "ritual",
+      "análise capilar",
+      "inteligência artificial",
+      "couro cabeludo",
+      "não precisa adivinhar/chutar",
+      "deita e não decide nada",
+      "férias numa terça de tarde",
+      "desconto de inauguração",
+      "kit travel"
+    ]
+  },
+  "publicoProvavel": "Mulheres 25–45, profissionais urbanas de SP (região Moema/Ibirapuera/Morumbi), classe A/B, com rotina corporativa (reuniões, home office), interessadas em skincare/haircare e estética asiática (K/J-beauty), dispostas a pagar ticket alto por experiência de bem-estar.",
+  "pontosFortes": [
+    "Gancho de identificação muito bem escrito: específico, engraçado e universal para a mulher que trabalha",
+    "Regra de três com quebra de padrão ('ué, não?') mantém a retenção nos primeiros 15s",
+    "Callback inteligente: 'você já decidiu bastante coisa essa semana' amarra o gancho ao benefício",
+    "Frase-imagem memorável: 'cara de quem tirou férias numa terça de tarde'",
+    "Oferta revelada de forma lúdica (abrir portinhas) em vez de cartela estática",
+    "Variedade de locações e cortes rápidos dá ritmo de Reels mesmo com 60s",
+    "Letterings manuscritos destacam só as palavras-chave, sem poluir"
+  ],
+  "pontosFracos": [
+    "60s é longo; a oferta só aparece aos 49s e muita gente não chega lá",
+    "Sem CTA falado explícito; o bordão final ('e essa aqui eu tenho certeza') fica solto/incompleto",
+    "Oferta 'somente em setembro' ainda veiculando em outubro/dezembro, o que gera incoerência e quebra a confiança",
+    "Termo 'ritual' e preço alto podem afastar quem não conhece a categoria; não explica bem o que é o ritual",
+    "Resultado mostrado em outra pessoa por poucos segundos, sem antes/depois claro",
+    "Dicção/transcrição ('olhosidade', 'situais') indica que a legenda pode ter erros, o que reduz a percepção premium"
+  ],
+  "nota": 7.5,
+  "justificativaNota": "Roteiro e gancho são excelentes como referência (identificação + quebra de padrão + callback + frase-imagem), e está há 55 dias no ar, sinal de performance. Perde pontos pela duração, pela oferta tardia, pelo CTA fraco e pela inconsistência de data da promoção.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Estrutura de gancho 'Eu sei, essa semana você...' com 2 itens cotidianos e um 3º que quebra o padrão e apresenta o serviço",
+      "Reação 'Ué, não? Então deixa eu te contar' como transição natural para a demonstração",
+      "Callback do gancho no benefício (a semana cansativa volta como motivo para relaxar)",
+      "Uma frase-imagem memorável de resultado, em lettering manuscrito",
+      "Oferta como 'ah, deixa eu tentar mais uma coisa' (soa como bônus, não como venda)",
+      "Revelação física/lúdica da oferta em vez de cartela estática",
+      "Letterings só nas palavras-chave + legenda dinâmica"
+    ],
+    "oQueEvitar": [
+      "Oferta com prazo vencido no ar: o '30% off no primeiro agendamento' é perene, então não amarrar a mês",
+      "Deixar a oferta para os últimos 10s de um vídeo de 60s; na Bluma, mencionar até ~25s ou cortar para 30–40s",
+      "Terminar sem CTA claro: sempre fechar com 'baixa o app e agenda em 3 toques'",
+      "Prometer tecnologia/diagnóstico que a Bluma não tem; o diferencial da Bluma é a conveniência e as profissionais",
+      "Ironia agressiva ou que diminua a rotina da cliente; manter acolhedor",
+      "Jargão como 'ritual' sem explicar o serviço concreto (manicure, massagem, spa dos pés)"
+    ],
+    "adaptacaoBluma": "Trocar o diferencial 'tecnologia que não adivinha' pelo diferencial da Bluma: 'você nem sai de casa'. A lista da semana fica perfeita para o público dela (reunião que podia ser e-mail, trânsito, home office caótico), e a 3ª pergunta quebra o padrão: 'E você fez a unha sem sair do sofá?' / 'E alguém veio te fazer uma massagem em casa?'. O callback vira: 'você já se deslocou demais essa semana; agora quem vem é ela'. A demonstração é a jornada: app (3 toques) → profissional tocando a campainha → manicure/spa dos pés/massagem acontecendo na sala ou ao lado do notebook → resultado. Frase-imagem de resultado: 'cara de quem foi ao spa sem tirar o pijama'. A oferta entra como 'deixa eu tentar mais uma coisa': 30% off no primeiro agendamento, revelado de forma lúdica (ex.: a profissional abre a maleta e dentro está o card de 30% off). Pode virar série com a mesma apresentadora, uma por serviço.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho (identificação)",
+        "visual": "Apresentadora em casa, plano médio, de moletom no sofá com notebook aberto ao lado, olhando para a câmera com cara de 'eu sei'.",
+        "fala": "Eu sei. Essa semana você entrou em três calls que podiam ter sido uma mensagem.",
+        "textoNaTela": "Legenda dinâmica"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:06",
+        "funcao": "Gancho (2º item)",
+        "visual": "Close, ela massageia as têmporas; corte rápido para celular mostrando trânsito/mapa vermelho (ou ela fechando a janela do app de mapa).",
+        "fala": "Pegou quarenta minutos de trânsito pra uma coisa de dez.",
+        "textoNaTela": "\"40 min\" (lettering)"
+      },
+      {
+        "inicio": "00:06",
+        "fim": "00:10",
+        "funcao": "Quebra de padrão",
+        "visual": "Ela levanta a mão mostrando as unhas lascadas, sobrancelha erguida.",
+        "fala": "E você fez a unha sem sair do sofá?",
+        "textoNaTela": "Lettering manuscrito: \"sem sair do sofá\""
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:13",
+        "funcao": "Transição",
+        "visual": "Ela pega o celular com o app da Bluma aberto e aproxima da câmera.",
+        "fala": "Não? Então deixa eu te mostrar uma coisa.",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:13",
+        "fim": "00:17",
+        "funcao": "Demonstração (conveniência)",
+        "visual": "Tela do app em close: escolhe serviço, horário, confirma (três toques marcados com animação 1-2-3).",
+        "fala": "Escolho o serviço, o horário e pronto. Três toques.",
+        "textoNaTela": "\"1 · 2 · 3\" / \"Agende em 3 toques\""
+      },
+      {
+        "inicio": "00:17",
+        "fim": "00:21",
+        "funcao": "Demonstração (chegada)",
+        "visual": "Campainha/porta abrindo; profissional Bluma sorridente com a maleta, uniforme da marca.",
+        "fala": "E quem sai de casa agora é ela, não você.",
+        "textoNaTela": "Lettering manuscrito: \"A beleza vai até você\""
+      },
+      {
+        "inicio": "00:21",
+        "fim": "00:28",
+        "funcao": "Serviço sendo feito + benefício emocional",
+        "visual": "Plano detalhe das mãos (cutícula, esmalte); corte para a cliente de olhos fechados, pés na bacia do spa dos pés, ou na maca de massagem na sala.",
+        "fala": "Você estica as pernas e não resolve nada por uma hora. Você já resolveu coisa demais essa semana.",
+        "textoNaTela": "\"por uma hora\""
+      },
+      {
+        "inicio": "00:28",
+        "fim": "00:33",
+        "funcao": "Resultado / frase-imagem",
+        "visual": "Mãos prontas em close com boa luz natural; ela de pé, ainda de pijama/moletom, fazendo pose de 'chique'.",
+        "fala": "E fica com cara de quem foi ao spa sem tirar o pijama.",
+        "textoNaTela": "Lettering manuscrito: \"spa sem tirar o pijama\""
+      },
+      {
+        "inicio": "00:33",
+        "fim": "00:39",
+        "funcao": "Oferta (revelação lúdica)",
+        "visual": "Profissional abre a maleta em POV; dentro, um card elegante com 30% OFF.",
+        "fala": "Ah, e mais uma coisa: no seu primeiro agendamento pelo app, tem 30% de desconto.",
+        "textoNaTela": "\"30% OFF no seu primeiro agendamento\""
+      },
+      {
+        "inicio": "00:39",
+        "fim": "00:43",
+        "funcao": "CTA",
+        "visual": "Ela de volta ao sofá, celular na mão mostrando o app, sorriso.",
+        "fala": "Baixa a Bluma e agenda. Essa semana pode terminar melhor.",
+        "textoNaTela": "\"Baixe o app Bluma\" + logo"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Eu sei: essa semana você respondeu 200 mensagens e não respondeu a si mesma.\"",
+      "\"Você já cancelou a manicure três vezes esse mês porque não dava tempo de ir?\"",
+      "\"Reunião às 9, reunião às 11, reunião às 15... e a sua unha às 13h, na sua sala.\"",
+      "\"Me fala uma coisa que você fez por você essa semana. Eu espero.\"",
+      "\"Spoiler: dá pra fazer massagem sem pegar trânsito na volta.\""
+    ],
+    "headlinesSugeridas": [
+      "Você já se deslocou demais essa semana. Agora a beleza vai até você.",
+      "Spa sem tirar o pijama: agende em 3 toques.",
+      "Uma hora sem decidir nada, na sua sala. 30% off no primeiro agendamento.",
+      "Unha feita entre uma call e outra. Sem sair de casa.",
+      "Sua semana foi longa. Seu autocuidado pode ser no sofá."
+    ],
+    "briefingCaptacao": "Elenco: 1 apresentadora carismática estilo creator (25–40, timing de humor, fala natural), 1 profissional Bluma real e, se possível, 1 cliente para o resultado. Locação: apartamento urbano bem iluminado (sala com sofá, mesa de home office, porta de entrada), com luz natural e tons claros/quentes para manter a sofisticação. Enquadramentos: vertical 9:16; selfie/plano médio para falas; plano detalhe das mãos/pés no serviço; POV da porta abrindo e da maleta; tela do celular gravada em close real (não só screen recording) para parecer nativo. Duração: 35–45s (versão principal) e corte de 15–20s só com gancho + chegada + oferta. Ritmo: corte a cada 2–4s, legendas dinâmicas palavra a palavra e 3–4 letterings manuscritos apenas nas frases-chave. Áudio: microfone de lapela (como no original), trilha leve baixa. Gravar 3–5 variações de gancho no mesmo dia para teste A/B, e a oferta sempre antes dos 40s."
+  }
+}

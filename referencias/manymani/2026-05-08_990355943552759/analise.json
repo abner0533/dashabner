@@ -1,0 +1,178 @@
+{
+  "resumo": "Criativo estático da ManyMani (adesivos de esmalte para unhas) que mostra só o resultado: uma mão com nail art marmorizada (lilás, azul-petróleo e folha dourada) sobre fundo rosa liso, sem nenhum texto na imagem. A venda fica toda na copy: facilidade (\"é só colar e pronto\"), variedade (+80 opções), lista de benefícios com ✅ que responde às objeções (durabilidade, secagem, cabine de gel) e cupom de desconto (USEMANY5).",
+  "categorias": [
+    "servico-sendo-feito",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 6,
+  "formato": "Estático quadrado (1:1), foto de produto/resultado: close de mão com unhas decoradas sobre fundo rosa claro chapado, sem texto na arte. Anúncio com várias versões (provavelmente outras artes/estampas).",
+  "duracao": "Não é vídeo (imagem estática)",
+  "gancho": {
+    "texto": "Visual: close da mão com unhas marmorizadas em lilás, azul-petróleo e dourado, sobre fundo rosa pastel (sem texto na imagem). Primeira linha da copy: \"É só colar o esmalte em adesivo e pronto!\"",
+    "tipo": "Prova visual do resultado + promessa de facilidade",
+    "porQueFunciona": "No feed, uma nail art bem-feita e colorida chama atenção sozinha: o público de beleza para em unha bonita. O fundo liso e a falta de texto deixam o criativo com cara de post orgânico/Pinterest, e não de anúncio. A primeira linha da copy vem logo depois e tira a principal barreira (\"isso deve ser difícil\") com \"é só colar e pronto\"."
+  },
+  "estruturaNarrativa": "Resultado + lista de benefícios/quebra de objeções + oferta (desejo visual → facilidade → variedade → prova em checklist → cupom → CTA). É uma versão estática de AIDA: a imagem gera Atenção/Desejo e a copy cuida de Interesse e Ação.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Gancho visual / desejo (peça única estática)",
+      "visual": "Close de mão feminina com os dedos levemente dobrados, mostrando cinco unhas curtas com adesivo marmorizado (base lilás/branca, veios azul-petróleo, detalhes em folha dourada). Anel de silicone azul-claro no dedo médio. Fundo rosa pastel chapado, luz suave e uniforme, enquadramento quadrado centralizado.",
+      "fala": "",
+      "textoNaTela": "(nenhum texto na imagem)"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Copy: promessa de facilidade + variedade",
+      "visual": "Texto principal acima da imagem no feed",
+      "fala": "",
+      "textoNaTela": "É só colar o esmalte em adesivo e pronto! Corre pro site pra ver as mais de +80 opções de esmalte em adesivo ✨"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Copy: prova/quebra de objeções em checklist",
+      "visual": "Lista com ✅ no texto principal",
+      "fala": "",
+      "textoNaTela": "✅ Qualidade importada (o mesmo usado na Europa!) ✅ Altíssima durabilidade (10 dias ou até mais se aplicar um top coat!) ✅ Não precisa esperar secar ✅ E não precisa de cabine de gel!"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Oferta + CTA",
+      "visual": "Fim do texto principal, título ManyMani, domínio MANYMANI.COM.BR e botão \"Shop Now\"",
+      "fala": "",
+      "textoNaTela": "Garanta as suas nail arts perfeitas com desconto usando o cupom USEMANY5 / shop now! / MANYMANI.COM.BR / botão: Shop Now"
+    }
+  ],
+  "copy": {
+    "angulo": "Nail art de salão feita em casa, sem esforço e sem habilidade: \"é só colar\".",
+    "dorOuDesejo": "Desejo de unhas decoradas e bonitas; dor de tempo e trabalho (esperar secar, ir ao salão, precisar de cabine de gel, esmalte que descasca rápido).",
+    "promessa": "Nail art perfeita em casa, que dura 10 dias ou mais, sem secagem e sem equipamento.",
+    "oferta": "Cupom de desconto USEMANY5 (o percentual não aparece; o nome sugere 5%). Sem frete grátis ou garantia explícitos.",
+    "cta": "\"Corre pro site\" / \"shop now!\" / botão Shop Now → manymani.com.br",
+    "gatilhos": [
+      "Facilidade/simplicidade: \"É só colar o esmalte em adesivo e pronto!\"",
+      "Variedade/abundância: \"mais de +80 opções de esmalte em adesivo\"",
+      "Autoridade/origem: \"Qualidade importada (o mesmo usado na Europa!)\"",
+      "Especificidade: \"10 dias ou até mais se aplicar um top coat\"",
+      "Urgência leve: \"Corre pro site\"",
+      "Benefício financeiro: \"com desconto usando o cupom USEMANY5\"",
+      "Prova visual: a foto do resultado na mão"
+    ],
+    "tomDeVoz": "Leve, animado e próximo, de amiga indicando (\"corre pro site\", emoji ✨, exclamações), com mistura informal de inglês (\"shop now!\", \"nail arts\").",
+    "objecoesQuebradas": [
+      "\"É difícil de aplicar\" → é só colar",
+      "\"Não dura\" → 10 dias ou mais",
+      "\"Demora pra secar\" → não precisa esperar secar",
+      "\"Precisa de equipamento\" → não precisa de cabine de gel",
+      "\"É produto barato/ruim\" → qualidade importada, usado na Europa",
+      "\"Não vai ter o meu estilo\" → +80 opções"
+    ],
+    "palavrasChave": [
+      "esmalte em adesivo",
+      "nail art",
+      "é só colar",
+      "durabilidade",
+      "não precisa esperar secar",
+      "cabine de gel",
+      "qualidade importada",
+      "cupom"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 18 a 40 anos, que gostam de unhas decoradas e de tendências do Instagram/Pinterest, querem economizar tempo e dinheiro de salão e topam fazer em casa (DIY).",
+  "pontosFortes": [
+    "A imagem do resultado é forte e bonita, com paleta coesa (lilás, azul e dourado sobre rosa) que se destaca no feed",
+    "Visual limpo, com cara de conteúdo orgânico, e não de anúncio",
+    "A copy em checklist ✅ responde a quatro objeções em poucos segundos de leitura",
+    "Números específicos (+80 opções, 10 dias) dão credibilidade",
+    "Cupom nomeado ajuda a medir conversão e cria sensação de vantagem",
+    "Está no ar há 216 dias com várias versões, o que indica que o formato é escalável (é fácil trocar a estampa)"
+  ],
+  "pontosFracos": [
+    "Sem texto na arte: quem não lê a legenda não entende que é adesivo nem que tem desconto",
+    "Não mostra a aplicação, então a promessa \"é só colar\" fica sem demonstração visual",
+    "O valor do cupom não aparece",
+    "Mistura de inglês e português (\"shop now!\") e \"mais de +80\" redundante deixam a copy menos cuidada",
+    "Sem prova social (avaliações, número de clientes)"
+  ],
+  "nota": 6.5,
+  "justificativaNota": "É uma boa referência de \\\"resultado como gancho\\\" e de copy em checklist que quebra objeções, e a longevidade sugere que performa. Mas é um estático simples, que depende da legenda para comunicar o produto e não demonstra o processo. Serve mais como referência de estética e estrutura de copy do que de criativo completo.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Usar o resultado como gancho: close de mão com unhas bem-feitas em fundo de cor chapada coordenada com o esmalte, com cara de Pinterest",
+      "Lista de ✅ na copy, em que cada item derruba uma objeção do serviço em domicílio (deslocamento, segurança, tempo, higiene)",
+      "Abrir a copy com uma frase de facilidade (\"é só X e pronto\") adaptada a agendar pelo app",
+      "Fazer várias versões trocando só a cor/estilo da unha, para testar estéticas mantendo a estrutura",
+      "Dar um número específico quando for verdadeiro (ex.: quantidade de profissionais ou bairros atendidos, tempo médio do serviço)",
+      "Oferta clara no fim da copy (30% off no primeiro agendamento)"
+    ],
+    "oQueEvitar": [
+      "Arte sem nenhum texto: a Bluma precisa deixar claro na imagem que é um serviço em casa, senão parece anúncio de esmalte",
+      "Atacar o DIY ou o adesivo diretamente; o tom da Bluma é acolhedor, então é melhor posicionar como \"sem esforço nenhum, nem o de colar\"",
+      "Prometer durabilidade em dias ou origem dos produtos sem dados confirmados",
+      "Misturar inglês sem necessidade e repetir expressões como \"mais de +\"",
+      "Esconder o valor da oferta: dizer \"30% off\" de forma explícita"
+    ],
+    "adaptacaoBluma": "A ManyMani vende \"nail art sem salão e sem esforço\". A Bluma pode ocupar o mesmo desejo com uma vantagem: a unha decorada feita por uma profissional, na casa da cliente, sem precisar nem aplicar sozinha. Na prática, dá para manter a estética de close da mão em fundo pastel coordenado e acrescentar o contexto de casa (sofá, xícara, notebook do home office desfocado ao fundo) e um lettering curto como \"Feita na sua sala ✨\". Na copy, a lista de ✅ responde às objeções do serviço em domicílio: profissional vai até você; agenda em 3 toques; sem trânsito e sem esperar em salão; materiais levados pela profissional (só se for verdade); 30% off no primeiro agendamento. Vale também uma versão em vídeo curto (Reels) que mostra o que o estático da ManyMani não mostra: o processo e a chegada da profissional, terminando no mesmo close-resultado.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho (resultado)",
+        "visual": "Close da mão com nail art delicada (ex.: marmorizado rosé com dourado) em fundo pastel coordenado; a mão gira devagar para mostrar o brilho",
+        "fala": "",
+        "textoNaTela": "Essa unha foi feita no meu sofá ✨"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:05",
+        "funcao": "Contexto / chegada",
+        "visual": "Corte para a porta: a profissional Bluma chega com a maleta e a cliente recebe sorrindo, de roupa de casa",
+        "fala": "",
+        "textoNaTela": "A manicure veio até mim"
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:10",
+        "funcao": "Demonstração do processo",
+        "visual": "Planos-detalhe rápidos: lixa, base, pincel fazendo o desenho e o dourado sendo aplicado; mesa da sala montada com toalhinha; cliente relaxada com xícara na outra mão",
+        "fala": "",
+        "textoNaTela": "Sem trânsito. Sem fila. Sem sair de casa."
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:13",
+        "funcao": "Facilidade (app)",
+        "visual": "Tela do celular: abrir o app Bluma, escolher o serviço e o horário em 3 toques",
+        "fala": "",
+        "textoNaTela": "Agende em 3 toques"
+      },
+      {
+        "inicio": "00:13",
+        "fim": "00:15",
+        "funcao": "Oferta + CTA",
+        "visual": "Volta ao close-resultado do início, agora com o logo Bluma",
+        "fala": "",
+        "textoNaTela": "30% off no primeiro agendamento · Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Nail art de salão sem sair do sofá.\"",
+      "\"Nem colar adesivo eu precisei: a manicure veio até mim.\"",
+      "\"Escolhi a cor, ela trouxe o resto.\"",
+      "\"Entre uma reunião e outra, fiz isso aqui 💅\" (close da unha + notebook ao fundo)",
+      "\"Qual dessas você faria hoje, sem sair de casa?\" (carrossel com estilos de unha)"
+    ],
+    "headlinesSugeridas": [
+      "Unha de salão, feita na sua sala ✨",
+      "A beleza vai até você: manicure em casa com 30% off no 1º agendamento",
+      "Escolha o estilo, a profissional vai até você",
+      "Manicure em casa em 3 toques no app",
+      "Sem esperar secar no salão: sua unha pronta no conforto de casa"
+    ],
+    "briefingCaptacao": "Versão estática (como a referência): formato 1:1 e 4:5, close de mão real (pele natural, sem excesso de retoque) com nail art feita por profissional parceira; fundo de cor chapada coordenada com o esmalte (rosé, lilás, verde-sálvia) OU fundo de casa desfocado (sofá, manta, caneca) para comunicar \"em casa\"; luz natural difusa de janela; acrescentar lettering curto na arte (até 6 palavras) + selo \"30% off 1º agendamento\". Produzir 4 a 6 variações trocando só a estética da unha. Versão vídeo (Reels/Stories 9:16, 12 a 15 s): elenco com cliente de 28 a 45 anos e uma profissional Bluma uniformizada; locação em apartamento real e aconchegante; planos de porta (chegada), planos-detalhe do processo (macro, 60 fps para câmera lenta no pincel), um take de tela do app e o close-resultado final igual ao da abertura (loop); ritmo de cortes de 1 a 2 s, trilha leve e em alta, legendas grandes na zona segura, sem locução obrigatória (funciona sem som)."
+  }
+}

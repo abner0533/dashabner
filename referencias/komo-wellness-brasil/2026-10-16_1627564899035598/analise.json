@@ -1,0 +1,162 @@
+{
+  "resumo": "Estático da KOMO (scalp & hair wellness, SP) que apresenta o \"LED capilar\" como uma ficha técnica educativa: uma pasta de arquivo verde-sálvia com a aba \"TECNOLOGIA\", título grande e uma foto da profissional aplicando o aparelho no couro cabeludo da cliente. A copy longa explica o que a tecnologia faz e em que ponto do ritual ela entra (ativação, detox, lavagem, condicionamento, secagem, LED, ativos) e fecha com \"Agende seu ritual pelo link da bio\". O título do link aproveita a inauguração da unidade Ibirapuera.",
+  "categorias": [
+    "servico-sendo-feito",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 6,
+  "formato": "Estático (imagem única 4:5) em estilo editorial: pasta de arquivo / ficha técnica com aba de categoria (\"TECNOLOGIA\"), foto do serviço sendo feito dentro de uma moldura tipo polaroide e pergunta em caixa alta no rodapé. Parece ser uma série de conteúdos educativos (a aba sugere outras pastas: técnicas, ativos etc.).",
+  "duracao": "Não é vídeo (criativo estático, sem áudio)",
+  "gancho": {
+    "texto": "Na imagem: \"LED CAPILAR\" + \"O QUE É E O QUE ELE FAZ PELO SEU COURO CABELUDO?\". No texto principal: \"Você já viu o LED capilar em algum ritual KOMO e ficou curiosa para entender o que ele faz?\"",
+    "tipo": "Curiosidade/educativo (pergunta sobre um elemento visual curioso: um aparelho de luz encostado na cabeça)",
+    "porQueFunciona": "O aparelho metálico sobre a cabeça é um objeto estranho para quem rola o feed e gera um 'o que é isso?' instantâneo. A pergunta no rodapé promete uma resposta simples e traz um benefício pessoal ('pelo SEU couro cabeludo'). O formato de pasta/ficha passa autoridade e organização, como um dossiê de especialista, e não parece anúncio de promoção."
+  },
+  "estruturaNarrativa": "Educativo / explicativo: pergunta curiosa → definição da tecnologia → benefício → contexto do processo (a sequência do ritual) → personalização (\"cada etapa é escolhida de acordo com...\") → CTA de agendamento. É um conteúdo de autoridade, não de oferta.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Gancho visual + título (peça estática única)",
+      "visual": "Fundo off-white com uma pasta de arquivo verde-sálvia levemente inclinada. Aba lateral vertical escrita 'TECNOLOGIA'. Logo KOMO em caixa branca vazada no canto superior direito. Título grande em branco, com espaçamento largo. Abaixo, uma foto em moldura cinza-clara tipo polaroide: profissional de máscara e uniforme lilás com gola preta segura um aparelho metálico de LED encostado no topo da cabeça de uma cliente de cabelo escuro (só a testa e o couro cabeludo aparecem). Ambiente clínico e claro.",
+      "fala": "",
+      "textoNaTela": "KOMO Scalp & Hair Wellness | TECNOLOGIA | LED CAPILAR | O QUE É E O QUE ELE FAZ PELO SEU COURO CABELUDO?"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Copy de apoio (texto principal): gancho → explicação → processo → personalização → CTA",
+      "visual": "Texto principal acima da imagem no feed.",
+      "fala": "",
+      "textoNaTela": "Texto principal: 'Você já viu o LED capilar em algum ritual KOMO e ficou curiosa para entender o que ele faz? Ele é uma tecnologia de luz utilizada em alguns protocolos de tratamento do couro cabeludo. Na KOMO, usamos o LED vermelho, que auxilia na microcirculação e estimula a atividade celular. [...] E existe uma sequência. Antes dessa etapa, o couro cabeludo passa pela ativação dos pontos, detox, lavagem, condicionamento e secagem. [...] Agende seu ritual pelo link da bio. Da Ásia para o Brasil. KOMO Scalp & Hair Wellness. 📍Unidade Morumbi [...] 📍Unidade Ibirapuera [...]'. Título do link: 'Inauguração Ibirapuera'."
+    }
+  ],
+  "copy": {
+    "angulo": "Autoridade técnica e educação: desmistificar uma etapa do ritual para valorizar o serviço como protocolo pensado, não um simples tratamento de cabelo.",
+    "dorOuDesejo": "Desejo de entender o que está sendo feito no próprio corpo e de cuidar da saúde do couro cabeludo com tecnologia (dor implícita: queda, falta de vitalidade, desconfiança de tratamentos genéricos).",
+    "promessa": "Um ritual sequenciado e personalizado, em que cada etapa (incluindo o LED vermelho) é escolhida conforme a necessidade do seu couro cabeludo.",
+    "oferta": "Sem oferta explícita (só o gancho de 'Inauguração Ibirapuera' no título do link)",
+    "cta": "\"Agende seu ritual pelo link da bio.\"",
+    "gatilhos": [
+      "Curiosidade: \"ficou curiosa para entender o que ele faz?\"",
+      "Autoridade/tecnologia: \"fotobioestimulação\", \"microcirculação\", \"estimula a atividade celular\"",
+      "Processo/método: \"E existe uma sequência... ativação dos pontos, detox, lavagem, condicionamento e secagem\"",
+      "Personalização: \"cada etapa é escolhida de acordo com o objetivo do ritual e com a necessidade do seu couro cabeludo\"",
+      "Exclusividade/origem: \"Da Ásia para o Brasil\"",
+      "Novidade/proximidade: \"Inauguração Ibirapuera\" + endereços das unidades"
+    ],
+    "tomDeVoz": "Educativo, calmo e premium; vocabulário técnico de estética com frases curtas; trata a leitora no feminino ('curiosa'). Sofisticado sem ser frio.",
+    "objecoesQuebradas": [
+      "\"Isso é só marketing / aparelho de enfeite?\": explica a função do LED vermelho",
+      "\"É um tratamento genérico?\": mostra a sequência e a personalização por necessidade",
+      "\"Onde fica?\": dá endereços completos de duas unidades"
+    ],
+    "palavrasChave": [
+      "ritual",
+      "LED capilar",
+      "couro cabeludo",
+      "protocolo",
+      "microcirculação",
+      "fotobioestimulação",
+      "sequência",
+      "etapa",
+      "tecnologia",
+      "Da Ásia para o Brasil"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 28 a 55 anos, classe A/B, de São Paulo (Morumbi, Moema, Ibirapuera), interessadas em skincare/scalp care, bem-estar asiático e tratamentos com tecnologia; possivelmente com preocupação com queda ou oleosidade. Inclui quem já conhece a marca (retargeting: \"já viu... em algum ritual KOMO\").",
+  "pontosFortes": [
+    "Identidade visual forte e fácil de reconhecer em série (pasta + aba de categoria), que vira franquia de conteúdo",
+    "Mostra o serviço sendo feito, com profissional e equipamento reais",
+    "Pergunta no rodapé que promete uma resposta concreta e tem gancho de curiosidade",
+    "Copy que vende o método (sequência de etapas), justificando um ticket premium",
+    "Paleta sálvia/off-white transmite calma e sofisticação, alinhada ao bem-estar",
+    "Parece conteúdo orgânico e educativo, o que reduz a rejeição de anúncio"
+  ],
+  "pontosFracos": [
+    "Sem oferta nem urgência: depende de quem já tem intenção",
+    "O CTA 'link da bio' é fraco para anúncio pago (gera atrito)",
+    "Desalinhamento: o título do link fala de 'Inauguração Ibirapuera', mas a peça não fala da inauguração",
+    "A máscara e o visual clínico deixam a cena fria e pouco humana; não se vê o rosto nem a reação da cliente",
+    "Copy longa e técnica, com pouca gente lendo até o fim; os benefícios são vagos ('vitalidade')",
+    "Não mostra o resultado nem tem prova social"
+  ],
+  "nota": 6.5,
+  "justificativaNota": "É um bom criativo de autoridade e marca: o formato de ficha é original e dá para repetir em série, e o gancho visual (aparelho na cabeça) gera curiosidade. Como criativo de performance, perde pontos por não ter oferta, por ter um CTA com atrito, pela mensagem desencontrada da inauguração e por não ter prova nem resultado. Os 55 dias no ar indicam que funciona como conteúdo de meio de funil e de retargeting, mais do que de conversão direta.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Criar uma série editorial fixa com moldura visual própria (ex.: um 'cartão de ritual' ou uma 'ficha do cuidado' com aba de categoria: PÉS, MÃOS, CORPO), fácil de reconhecer no feed",
+      "Gancho de curiosidade sobre um elemento visual do serviço ('o que é isso que a profissional usa?') com pergunta direta no rodapé da imagem",
+      "Mostrar o serviço sendo feito em close (mãos da profissional + parte do corpo da cliente)",
+      "Vender o método: listar a sequência de etapas do serviço para justificar valor e passar cuidado",
+      "Fechar com personalização ('cada etapa é ajustada para você')",
+      "Desdobrar em carrossel: capa com pergunta e slides seguintes com uma etapa cada"
+    ],
+    "oQueEvitar": [
+      "Afirmações de benefício de saúde ou estímulo celular que a Bluma não possa comprovar (manter benefícios sensoriais e de conveniência)",
+      "Visual clínico e frio (máscara, sem rosto, sem casa): a Bluma precisa mostrar o lar e o conforto",
+      "CTA 'link da bio': usar 'Baixe o app' ou 'Agende em 3 toques' com botão de instalação",
+      "Título do link desalinhado com a peça",
+      "Copy longa e técnica demais; a cliente da Bluma busca praticidade",
+      "Copiar a estética de pasta verde-sálvia da KOMO; criar uma moldura própria com as cores da Bluma"
+    ],
+    "adaptacaoBluma": "Transformar o conceito de 'ficha técnica da tecnologia' em uma série 'Por dentro do ritual Bluma', que explica as etapas do Spa dos pés em casa (e depois manicure e massagem) com a diferença de que tudo acontece na sala da cliente. Capa: 'SPA DOS PÉS EM CASA: o que acontece em cada etapa?' com foto da profissional Bluma fazendo o escalda-pés no sofá da cliente. Num carrossel, cada slide mostra uma etapa (chegada com o kit, escalda-pés, esfoliação, hidratação, massagem, finalização) e o último slide traz a oferta '30% off no primeiro agendamento' + 'Agende em 3 toques'. Isso reaproveita a força educativa da KOMO, mas resolve as falhas dela: tem oferta, CTA de app e um ambiente acolhedor. Antes de publicar, confirmar com a Bluma quais etapas fazem parte de fato de cada serviço.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho (curiosidade)",
+        "visual": "Close de cima: pés da cliente mergulhados em uma bacia com água e pétalas/sais, sobre um tapete da sala; a profissional Bluma (uniforme da marca, sorrindo) ajoelhada ao lado. Moldura gráfica da série 'Ritual Bluma' com aba 'PÉS'.",
+        "fala": "Você sabe o que acontece num spa dos pés da Bluma?",
+        "textoNaTela": "SPA DOS PÉS EM CASA: o que acontece em cada etapa?"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:05",
+        "funcao": "Chegada / conveniência",
+        "visual": "Porta se abrindo; profissional entra com a maleta/kit e monta tudo em minutos na sala.",
+        "fala": "Primeiro: a gente chega até você, com tudo o que precisa.",
+        "textoNaTela": "1. A profissional chega com o kit completo"
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:09",
+        "funcao": "Demonstração do processo (etapas)",
+        "visual": "Cortes rápidos em close: escalda-pés → esfoliação → hidratação com toalha morna → massagem nos pés.",
+        "fala": "Depois vem o escalda-pés, a esfoliação, a hidratação e uma massagem para fechar.",
+        "textoNaTela": "2. Escalda-pés · 3. Esfoliação · 4. Hidratação · 5. Massagem"
+      },
+      {
+        "inicio": "00:09",
+        "fim": "00:12",
+        "funcao": "Personalização + sensação",
+        "visual": "Plano médio: cliente recostada no sofá, de olhos fechados, com chá ao lado; profissional finalizando.",
+        "fala": "Tudo no seu ritmo, sem sair de casa.",
+        "textoNaTela": "Seu spa, na sua sala"
+      },
+      {
+        "inicio": "00:12",
+        "fim": "00:15",
+        "funcao": "Oferta + CTA",
+        "visual": "Tela do celular mostrando o app Bluma com o agendamento em 3 toques; logo da Bluma.",
+        "fala": "Agende pelo app e ganhe 30% no primeiro agendamento.",
+        "textoNaTela": "30% OFF no 1º agendamento · Agende em 3 toques · Baixe o app"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"O que acontece num spa dos pés quando ele vem até a sua sala?\"",
+      "\"Por que a profissional da Bluma chega com uma maleta? A gente te mostra.\"",
+      "\"Manicure em casa: as 5 etapas que você nem vê acontecer\"",
+      "\"Você já se perguntou o que tem na maleta de uma massagista em domicílio?\"",
+      "\"Do escalda-pés à massagem: um ritual inteiro sem sair do sofá\""
+    ],
+    "headlinesSugeridas": [
+      "Seu spa dos pés, etapa por etapa, na sua casa",
+      "Por dentro do ritual Bluma: a beleza vai até você",
+      "Cada etapa pensada para você, sem sair de casa",
+      "Spa em casa: veja tudo o que acontece em 1 hora de cuidado",
+      "30% off no primeiro ritual: agende em 3 toques"
+    ],
+    "briefingCaptacao": "Formatos: (1) estático/carrossel 4:5 com moldura própria da série 'Ritual Bluma' (aba de categoria: PÉS, MÃOS, CORPO) e capa com pergunta; (2) Reels 9:16 de 12 a 15 segundos com o roteiro acima. Elenco: uma profissional Bluma real, uniformizada, sem máscara e sorridente; uma cliente de 30 a 45 anos em roupa confortável de casa. Locação: sala ou varanda de apartamento com luz natural, sofá, plantas e uma xícara de chá, com aconchego e sofisticação (nada de cara de clínica). Enquadramentos: zenital da bacia/pés, closes de mãos e produtos, plano médio da cliente relaxando, plano de detalhe da porta abrindo e da maleta, e a tela do app. Ritmo: cortes a cada 1 a 2 segundos nas etapas, com uma pausa mais lenta na cena de relaxamento. Áudio: narração em voz feminina calma ou som ambiente ASMR (água, toalha); legendas sempre presentes. Gravar também a versão para manicure e massagem para escalar a série."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "texto": "Eu sei, essa semana você fez uma reunião que podia ter sido em e-mail. Comeu um doce e depois o almoço porque achava que merecia. E você fez uma análise capilar com inteligência artificial com uma empresa com mais de 20 anos que vem diretamente da Ásia? Ué, não? Ah, então deixa eu te contar uma coisa. Essa é a nossa máquina com inteligência artificial. Com ela, eu não preciso adivinhar. Eu vejo a densidade, a olhosidade e se os folículos estão entupidos ou não. O que dá pra fazer com cada uma dessas. E a partir do que acontece naquela tela, você não precisa saber de nada e nem chutar. Aí você deita e não decide nada por uma hora. O que é ótimo porque você já decidiu bastante coisa essa semana. Você sai com o couro tratado, o cabelo lavado, seco e escovado. E com cara de quem tirou férias uma terça de tarde. Ah, deixa eu tentar mais uma coisa. Mês de setembro, os nossos situais de 530 vai ficar por 288 e os nossos situais de 360 vai ficar por 188. E essa aqui eu tenho certeza.",
+  "trechos": [
+    {
+      "inicio": 0,
+      "fim": 3.9,
+      "texto": "Eu sei, essa semana você fez uma reunião que podia ter sido em e-mail."
+    },
+    {
+      "inicio": 3.9,
+      "fim": 7.5,
+      "texto": "Comeu um doce e depois o almoço porque achava que merecia."
+    },
+    {
+      "inicio": 7.5,
+      "fim": 12.9,
+      "texto": "E você fez uma análise capilar com inteligência artificial com uma empresa com mais de 20 anos que vem diretamente da Ásia?"
+    },
+    {
+      "inicio": 12.9,
+      "fim": 14.1,
+      "texto": "Ué, não?"
+    },
+    {
+      "inicio": 14.1,
+      "fim": 15.6,
+      "texto": "Ah, então deixa eu te contar uma coisa."
+    },
+    {
+      "inicio": 15.6,
+      "fim": 18.7,
+      "texto": "Essa é a nossa máquina com inteligência artificial."
+    },
+    {
+      "inicio": 18.7,
+      "fim": 20.9,
+      "texto": "Com ela, eu não preciso adivinhar."
+    },
+    {
+      "inicio": 20.9,
+      "fim": 26.9,
+      "texto": "Eu vejo a densidade, a olhosidade e se os folículos estão entupidos ou não."
+    },
+    {
+      "inicio": 26.9,
+      "fim": 28.9,
+      "texto": "O que dá pra fazer com cada uma dessas."
+    },
+    {
+      "inicio": 28.9,
+      "fim": 35,
+      "texto": "E a partir do que acontece naquela tela, você não precisa saber de nada e nem chutar."
+    },
+    {
+      "inicio": 35,
+      "fim": 38.8,
+      "texto": "Aí você deita e não decide nada por uma hora."
+    },
+    {
+      "inicio": 38.8,
+      "fim": 42.9,
+      "texto": "O que é ótimo porque você já decidiu bastante coisa essa semana."
+    },
+    {
+      "inicio": 42.9,
+      "fim": 47.1,
+      "texto": "Você sai com o couro tratado, o cabelo lavado, seco e escovado."
+    },
+    {
+      "inicio": 47.1,
+      "fim": 49.9,
+      "texto": "E com cara de quem tirou férias uma terça de tarde."
+    },
+    {
+      "inicio": 49.9,
+      "fim": 51.3,
+      "texto": "Ah, deixa eu tentar mais uma coisa."
+    },
+    {
+      "inicio": 51.3,
+      "fim": 58.9,
+      "texto": "Mês de setembro, os nossos situais de 530 vai ficar por 288 e os nossos situais de 360 vai ficar por 188."
+    },
+    {
+      "inicio": 58.9,
+      "fim": 60.9,
+      "texto": "E essa aqui eu tenho certeza."
+    }
+  ]
+}
