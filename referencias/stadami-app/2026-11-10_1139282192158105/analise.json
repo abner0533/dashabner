@@ -1,0 +1,181 @@
+{
+  "resumo": "Criativo estático vertical (9:16) do app Stadami voltado para o lado da oferta do marketplace: recruta personal trainers para divulgarem seus serviços no app. Uma retratada sorridente de braços cruzados numa academia, com headline \"Divulgue seu serviço de personal trainer\", e oferta de 7 dias de acesso grátis para baixar o app (CTA \"Install Now\").",
+  "categorias": [
+    "oferta",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 5,
+  "formato": "Estático vertical 9:16 (Stories/Reels), foto de pessoa em ambiente de trabalho + bloco de texto sobreposto + botão de oferta + selos das lojas de app. Sem áudio e sem movimento.",
+  "duracao": "Não é vídeo (imagem estática)",
+  "gancho": {
+    "texto": "Visual: mulher sorridente, confiante, de braços cruzados em roupa de treino verde-limão numa academia. Texto na tela: \"Divulgue seu serviço de personal trainer\" (com \"seu serviço de\" em verde-limão). Texto principal da legenda abre com: \"💪 Oferece serviços de personal trainer ou fitness?\"",
+    "tipo": "Identificação/qualificação por profissão (pergunta direta ao público-alvo) + rosto humano",
+    "porQueFunciona": "A pergunta da legenda e a headline filtram o público em menos de 1 segundo: quem é personal se reconhece imediatamente (\"isso é para mim\"). A foto mostra a profissional idealizada (confiante, bem-sucedida), funcionando como espelho aspiracional. O verde-limão da roupa repete a cor do texto de destaque e da marca, dando unidade visual e destacando no feed escuro."
+  },
+  "estruturaNarrativa": "Qualificação + benefício + oferta + CTA (estrutura direta de anúncio de instalação: \"Você é X? → Aqui você é descoberto → Baixe e ganhe 7 dias grátis\"). Não há problema/agitação explícitos.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Gancho visual (leitura 1: topo/centro)",
+      "visual": "Foto vertical de mulher de cabelo preso em rabo, sorriso aberto, top e short de academia verde-limão, braços cruzados, smartwatch no pulso, tatuagens no braço. Fundo: academia escura desfocada com luzes tubulares no teto e aparelhos de musculação. Aparência muito polida, possivelmente imagem gerada/tratada por IA.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Marca + headline de qualificação (leitura 2: terço inferior)",
+      "visual": "Logo STADAMI em amarelo/verde-limão em itálico com ícone de raio, sobre o tronco da modelo. Logo abaixo, headline em três linhas, branco e verde-limão.",
+      "fala": "",
+      "textoNaTela": "STADAMI / Divulgue / seu serviço de / personal trainer"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Posicionamento (tagline)",
+      "visual": "Linha menor em branco abaixo da headline.",
+      "fala": "",
+      "textoNaTela": "Your personal care app"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Oferta + CTA",
+      "visual": "Botão em formato de pílula rosa-claro com texto preto em caixa alta; abaixo, selos \"Download on the App Store\" e \"GET IT ON Google Play\".",
+      "fala": "",
+      "textoNaTela": "BAIXE E GANHE 7 DIAS DE ACESSO GRÁTIS / App Store / Google Play"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Copy de apoio (fora da imagem: texto principal e título do anúncio)",
+      "visual": "Legenda e título do formato de anúncio do Meta, botão nativo \"Install Now\".",
+      "fala": "",
+      "textoNaTela": "Texto principal: \"💪 Oferece serviços de personal trainer ou fitness? Entre no Stadami e seja descoberto por quem procura personal trainers, treinadores e profissionais de fitness por perto. Baixe o Stadami e ganhe 7 dias de acesso grátis 📲\" / Título: \"Ganhe 7 Dias de Acesso Grátis\" / Botão: \"Install Now\""
+    }
+  ],
+  "copy": {
+    "angulo": "Visibilidade/novos clientes para o profissional autônomo: \"seja descoberto por quem procura personal trainers por perto\".",
+    "dorOuDesejo": "Desejo de conseguir mais alunos/clientes sem depender só de indicação ou Instagram; dor implícita de ser invisível no mercado local.",
+    "promessa": "Ser encontrado por pessoas próximas que estão procurando exatamente esse serviço.",
+    "oferta": "7 dias de acesso grátis ao baixar o app (trial).",
+    "cta": "\"Baixe e ganhe 7 dias de acesso grátis\" / botão \"Install Now\"",
+    "gatilhos": [
+      "Identificação/qualificação: \"Oferece serviços de personal trainer ou fitness?\"",
+      "Gratuidade/risco zero: \"ganhe 7 dias de acesso grátis\"",
+      "Proximidade/geolocalização: \"por quem procura ... por perto\"",
+      "Aspiração/autoridade visual: profissional sorridente e confiante de braços cruzados",
+      "Facilidade: selos de App Store e Google Play reforçando que é só baixar"
+    ],
+    "tomDeVoz": "Direto, motivacional, informal com emojis (💪📲); visual esportivo e energético.",
+    "objecoesQuebradas": [
+      "\"Vou ter que pagar para testar?\" → 7 dias grátis",
+      "\"Será que tem cliente perto de mim?\" → \"por perto\"",
+      "\"Serve para o meu tipo de serviço?\" → lista personal trainers, treinadores e profissionais de fitness"
+    ],
+    "palavrasChave": [
+      "personal trainer",
+      "divulgue seu serviço",
+      "seja descoberto",
+      "por perto",
+      "7 dias grátis",
+      "baixe",
+      "personal care app"
+    ]
+  },
+  "publicoProvavel": "Profissionais autônomos de fitness (personal trainers, treinadores, instrutores), provavelmente segmentados por interesse em educação física/academia. Obs.: a Biblioteca indica veiculação nos Estados Unidos, mas a peça está em português (provável público brasileiro no exterior ou teste de mercado); a tagline em inglês reforça essa mistura.",
+  "pontosFortes": [
+    "Qualifica o público na primeira linha (pergunta direta à profissão)",
+    "Hierarquia visual clara: rosto → headline → oferta → lojas",
+    "Unidade de cor (verde-limão na roupa, logo e destaque do texto) que se destaca no fundo escuro",
+    "Oferta de risco zero simples e repetida em três lugares (imagem, título, legenda)",
+    "Formato 9:16 nativo de Stories/Reels, com área segura respeitada"
+  ],
+  "pontosFracos": [
+    "Foto com cara de banco de imagem/IA: pouca autenticidade e baixo potencial de parar o scroll para quem já viu muitas peças assim",
+    "Não mostra o app nem o resultado (perfil, agenda, alunos chegando): a promessa \"ser descoberto\" fica abstrata",
+    "Mistura de idiomas (\"Your personal care app\" / \"Install Now\") gera ruído para público brasileiro",
+    "Botão rosa-claro destoa da paleta verde/preto",
+    "Sem prova social (número de profissionais, avaliações, cidades atendidas)",
+    "Estático puro: perde a força de movimento que Reels/Stories favorecem"
+  ],
+  "nota": 5,
+  "justificativaNota": "Peça tecnicamente correta e clara (qualificação + oferta + CTA), e 30 dias no ar com várias versões sugere desempenho ao menos aceitável. Mas é genérica: imagem com cara de stock/IA, sem demonstração do produto nem prova social, e com ruído de idioma. Vale como modelo de estrutura simples de estático de instalação, não como referência criativa forte.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Qualificar o público na primeira linha com uma pergunta direta sobre a situação dela (rotina, momento), não sobre o produto",
+      "Hierarquia de estático 9:16: rosto/pessoa no topo, headline curta em 2–3 linhas com uma palavra-chave em cor de destaque, oferta em botão, selos das lojas na base",
+      "Repetir a mesma oferta em imagem, título e texto principal (consistência reforça a mensagem)",
+      "Unidade de cor entre roupa/cenário, logo e destaque do texto",
+      "Mecânica de oferta de entrada de baixo risco (para a Bluma: os 30% off no primeiro agendamento, que já existe)",
+      "Estrutura dupla de público: a mesma mecânica pode ser usada em campanha separada de recrutamento de profissionais parceiras (manicures, massoterapeutas), se a Bluma precisar de oferta de mão de obra"
+    ],
+    "oQueEvitar": [
+      "Foto de banco de imagem ou gerada por IA com aparência artificial; preferir fotos reais de atendimento em casa",
+      "Misturar inglês e português na peça e no botão",
+      "Promessa abstrata sem mostrar o serviço acontecendo ou o app em uso",
+      "Cor de botão que destoe da identidade da marca",
+      "Prometer prazos ou disponibilidade (\"profissional em 1 hora\", \"em qualquer bairro\") que a operação não garanta",
+      "Copiar o visual de pose de braços cruzados/fundo de academia: o território da Bluma é casa, conforto e cuidado"
+    ],
+    "adaptacaoBluma": "Usar a estrutura \"qualificação + benefício + oferta + lojas\" num estático 9:16 para o objetivo de instalação/primeiro agendamento, trocando a academia por um cenário doméstico real e acolhedor. Duas aplicações: (1) Cliente final: foto real de uma cliente no sofá ou na mesa do home office, com a manicure Bluma atendendo, headline qualificando a rotina corrida (\"Sem tempo pro salão?\") e o botão \"30% off no 1º agendamento\". Fazer variações por serviço (manicure, spa dos pés, massagem) mantendo a mesma grade, para testar qual serviço puxa mais instalação. (2) Opcional, campanha separada de captação de profissionais: \"Você é manicure ou massoterapeuta? Atenda clientes perto de você pela Bluma\", só se houver condição real de cadastro para comunicar. Para ganhar do original, mostrar o produto: um recorte do app com a tela de agendamento (\"3 toques\") ao lado da cena de atendimento, e incluir prova social real se houver (nota média, número de atendimentos).",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:00",
+        "funcao": "Gancho visual (estático: leitura 1, topo)",
+        "visual": "Foto real, luz natural: cliente de 30–40 anos sentada no sofá de casa, de pijama de seda ou roupa confortável, sorrindo e olhando para as próprias mãos enquanto a profissional Bluma (uniforme da marca) faz a esmaltação. Kit organizado sobre uma toalha na mesa de centro. Paleta da Bluma presente em almofada/toalha.",
+        "fala": "",
+        "textoNaTela": "Sem tempo pro salão?"
+      },
+      {
+        "inicio": "00:00",
+        "fim": "00:00",
+        "funcao": "Headline de benefício (leitura 2, terço inferior)",
+        "visual": "Logo Bluma acima da headline em 2–3 linhas, uma palavra em cor de destaque da marca.",
+        "fala": "",
+        "textoNaTela": "A manicure vai até a sua casa"
+      },
+      {
+        "inicio": "00:00",
+        "fim": "00:00",
+        "funcao": "Prova de conveniência",
+        "visual": "Mockup pequeno do celular com a tela de agendamento da Bluma, no canto inferior, sobreposto à foto.",
+        "fala": "",
+        "textoNaTela": "Agende em 3 toques"
+      },
+      {
+        "inicio": "00:00",
+        "fim": "00:00",
+        "funcao": "Oferta + CTA",
+        "visual": "Botão em pílula na cor primária da Bluma; abaixo, selos App Store e Google Play.",
+        "fala": "",
+        "textoNaTela": "30% OFF NO SEU PRIMEIRO AGENDAMENTO / App Store / Google Play"
+      },
+      {
+        "inicio": "00:00",
+        "fim": "00:00",
+        "funcao": "Copy de apoio (texto principal e título)",
+        "visual": "Botão nativo do Meta \"Instalar agora\" (em português).",
+        "fala": "",
+        "textoNaTela": "Texto principal sugerido: \"💅 Rotina corrida e unha por fazer? Com a Bluma, a manicure vai até a sua casa ou ao seu home office. Escolha o horário pelo app e ganhe 30% off no primeiro agendamento ✨\" / Título: \"30% off no seu 1º agendamento\""
+      }
+    ],
+    "ganchosAlternativos": [
+      "Sem tempo pro salão? O salão vai até você.",
+      "Sua unha feita entre uma reunião e outra.",
+      "Spa dos pés sem sair do sofá.",
+      "Hoje a massagem é na sua sala.",
+      "Trabalha de casa? Seu autocuidado também pode."
+    ],
+    "headlinesSugeridas": [
+      "A manicure vai até a sua casa",
+      "Seu spa em casa, agendado em 3 toques",
+      "Unha feita no seu home office",
+      "A beleza vai até você: 30% off no 1º agendamento",
+      "Massagem em casa, no horário que cabe na sua rotina"
+    ],
+    "briefingCaptacao": "Formato: estático 9:16 (1080x1920), com área segura livre nos 250px do topo e da base; fazer também um 4:5 para o feed. Elenco: uma cliente real ou modelo de 28–45 anos com aparência natural (não de catálogo) + uma profissional Bluma de uniforme. Locação: sala ou home office reais, bem iluminados por janela, decoração neutra e aconchegante, nada de estúdio ou academia. Enquadramentos: (a) plano médio com as duas pessoas e o rosto da cliente sorrindo, para o topo da peça; (b) close das mãos/pés durante o serviço, para variação; (c) foto do celular na mão da cliente com a tela de agendamento. Direção: expressão relaxada e satisfeita, não pose de propaganda; mostrar o kit higienizado e organizado (reforça confiança). Variações para teste: 1 peça por serviço (manicure, spa dos pés, massagem) × 2 headlines (pergunta-gancho vs. benefício direto), mantendo oferta e grade iguais. Extra: animar a mesma peça em 5–6 s (foto → headline entra → botão pulsa) para Reels/Stories."
+  }
+}

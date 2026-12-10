@@ -1,0 +1,192 @@
+{
+  "resumo": "Criativo estático (quadrado) do app Stadami, que vende acesso a massoterapeutas sob demanda. A foto de um homem relaxado, de olhos fechados, recebendo massagem nos ombros carrega a emoção; a headline \"Encontre massagistas quando precisar\" traz a promessa de conveniência, e o botão \"Baixe e ganhe 7 dias de acesso grátis\" com os selos das lojas fecha como anúncio de instalação de app. O texto principal (via página do anúncio) reforça \"massoterapeutas de confiança perto de você\".",
+  "categorias": [
+    "servico-sendo-feito",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 7,
+  "formato": "Estático 1:1 (foto de serviço sendo feito + headline sobreposta + botão de oferta + selos App Store/Google Play)",
+  "duracao": "Não é vídeo (imagem estática)",
+  "gancho": {
+    "texto": "Visual: close de homem de olhos fechados, expressão de alívio total, com as mãos da massoterapeuta nos ombros. Texto de leitura imediata: \"Encontre massagistas quando precisar\" (\"massagistas\" destacado em verde-limão).",
+    "tipo": "Visual de resultado emocional (alívio/relaxamento) + promessa direta de conveniência",
+    "porQueFunciona": "O rosto relaxado comunica o benefício em menos de 1 segundo, sem precisar ler nada; o observador 'sente' a massagem. A palavra-chave em cor de destaque ('massagistas') identifica a categoria na hora, e 'quando precisar' ataca a dor de não conseguir encaixar o autocuidado na agenda. A escolha de um homem como modelo também foge do clichê visual do nicho (mulher em spa) e para a rolagem."
+  },
+  "estruturaNarrativa": "Estático de resposta direta em 4 camadas: benefício visual (alívio) → promessa (encontre quando precisar) → posicionamento (Your personal care app) → oferta + CTA de instalação (7 dias grátis + selos das lojas). É um AIDA comprimido.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Gancho visual (1ª leitura: peça estática, ordem de leitura do olhar)",
+      "visual": "Foto em close, luz quente de spa: homem negro, barba, olhos fechados, cabeça apoiada em toalha branca; duas mãos de massoterapeuta pressionando os ombros/trapézio. Fundo desfocado com tons de madeira e luz âmbar.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Marca",
+      "visual": "Logo STADAMI em verde-limão, itálico, no canto superior esquerdo.",
+      "fala": "",
+      "textoNaTela": "STADAMI"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Promessa / headline",
+      "visual": "Texto grande no terço central-esquerdo, sobreposto ao peito/ombro do modelo; 'massagistas' em verde-limão, o resto em branco/rosa-claro.",
+      "fala": "",
+      "textoNaTela": "Encontre massagistas quando precisar"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Posicionamento",
+      "visual": "Linha menor em branco logo abaixo da headline.",
+      "fala": "",
+      "textoNaTela": "Your personal care app"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Oferta + CTA",
+      "visual": "Botão em pílula rosa-claro com texto escuro em caixa alta; abaixo, selos 'Download on the App Store' e 'Get it on Google Play'.",
+      "fala": "",
+      "textoNaTela": "BAIXE E GANHE 7 DIAS DE ACESSO GRÁTIS"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Copy de apoio (fora da imagem, no post)",
+      "visual": "Texto principal do anúncio + card de link para apps.apple.com com botão 'Instalar agora'.",
+      "fala": "",
+      "textoNaTela": "Texto principal: \"🌿 Massagem, recuperação e relaxamento — encontre massoterapeutas de confiança perto de você com o Stadami. Baixe o Stadami ✨\" | Título: \"Your personal care app\" | Botão: \"Instalar agora\""
+    }
+  ],
+  "copy": {
+    "angulo": "Acesso fácil e sob demanda a massagem confiável (conveniência + relaxamento), com teste grátis para baixar o app",
+    "dorOuDesejo": "Desejo de alívio físico e relaxamento; dor implícita de não achar um profissional confiável na hora em que precisa",
+    "promessa": "Encontrar massagistas/massoterapeutas de confiança perto de você, quando precisar",
+    "oferta": "7 dias de acesso grátis ao baixar o app (indica modelo de assinatura)",
+    "cta": "\"Baixe e ganhe 7 dias de acesso grátis\" / \"Baixe o Stadami ✨\" / botão \"Instalar agora\"",
+    "gatilhos": [
+      "Gratuidade/teste sem risco: \"ganhe 7 dias de acesso grátis\"",
+      "Conveniência/imediatismo: \"quando precisar\"",
+      "Confiança: \"massoterapeutas de confiança\"",
+      "Proximidade: \"perto de você\"",
+      "Prova visual de benefício: rosto em estado de relaxamento profundo"
+    ],
+    "tomDeVoz": "Direto, calmo e funcional; visual premium de spa com toque jovem (verde-limão). A mistura de português com inglês ('Your personal care app') deixa a marca menos acolhedora para o público brasileiro.",
+    "objecoesQuebradas": [
+      "\"Não sei onde achar alguém bom\": 'de confiança'",
+      "\"Não tenho tempo/hora marcada\": 'quando precisar'",
+      "\"E se eu não gostar do app?\": 7 dias grátis",
+      "\"Fica longe\": 'perto de você'"
+    ],
+    "palavrasChave": [
+      "massagistas",
+      "massoterapeutas",
+      "quando precisar",
+      "de confiança",
+      "perto de você",
+      "recuperação",
+      "relaxamento",
+      "7 dias grátis",
+      "personal care app"
+    ]
+  },
+  "publicoProvavel": "Adultos urbanos (homens e mulheres, cerca de 25 a 45 anos), interessados em bem-estar, recuperação muscular e fitness, que usam apps para resolver serviços do dia a dia. O modelo masculino e a palavra 'recuperação' sugerem público esportivo/ativo também.",
+  "pontosFortes": [
+    "A imagem vende o benefício sozinha: o rosto relaxado é o 'depois' da massagem",
+    "Hierarquia de leitura limpa: foto → headline → oferta → lojas",
+    "Palavra da categoria destacada em cor ('massagistas'), escaneável em 1 segundo",
+    "Oferta clara e de baixo risco no botão, que já funciona como CTA",
+    "Selos das lojas deixam óbvio que é app, o que qualifica o clique para instalação",
+    "36 dias no ar sugere desempenho estável"
+  ],
+  "pontosFracos": [
+    "Não comunica o diferencial 'em casa' ou 'vem até você': a foto parece um spa, então o app pode ser lido como diretório de clínicas",
+    "Mistura de idiomas ('Your personal care app') quebra a fluidez e a confiança",
+    "Headline genérica: 'encontre quando precisar' não diz tempo, preço nem como funciona",
+    "Texto sobre o corpo do modelo fica um pouco poluído; o botão rosa tem pouco contraste com a toalha",
+    "Nenhuma prova social (avaliações, número de profissionais, clientes)",
+    "'7 dias de acesso grátis' sugere assinatura, o que pode gerar dúvida sobre a cobrança depois"
+  ],
+  "nota": 6.5,
+  "justificativaNota": "Estático competente e de execução limpa, com imagem emocional forte e oferta explícita para instalação, e tempo no ar que indica tração. Perde pontos pela promessa genérica, pela falta de prova social e de diferencial, pela mistura de idiomas e por não explorar a conveniência do serviço em domicílio. Vale mais como referência de composição e hierarquia do que de copy.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Estrutura de 4 camadas no estático: rosto em alívio → promessa curta → assinatura de marca → botão de oferta + selos das lojas",
+      "Usar o 'depois emocional' (olhos fechados, ombros soltos) como gancho, em vez de mostrar só a técnica",
+      "Destacar em cor só a palavra do serviço (massagem, manicure, spa dos pés) para leitura instantânea e variações por serviço",
+      "Oferta de primeira compra dentro de um botão em pílula, para que ela já seja o CTA",
+      "Selos App Store/Google Play no rodapé para qualificar o público de instalação"
+    ],
+    "oQueEvitar": [
+      "Mistura de idiomas: a Bluma deve falar 100% em português",
+      "Cenário de spa/clínica que esconde o diferencial 'em casa': o fundo tem de ser claramente uma casa (sofá, sala, quarto, home office)",
+      "Promessa vaga ('quando precisar') sem prova de rapidez real; usar só o que a Bluma cumpre ('Agende em 3 toques')",
+      "Texto em cima do rosto ou das mãos da profissional",
+      "Oferta que soa como assinatura ou teste: o '30% off no primeiro agendamento' é mais claro e deve vir com a condição visível (ex.: 'no 1º agendamento pelo app')",
+      "Prometer 'disponível agora' ou tempo de chegada se a agenda não garantir isso"
+    ],
+    "adaptacaoBluma": "Transformar o 'encontre massagistas' em 'a massagem vem até você'. Mesma composição (close do rosto relaxado + mãos da profissional nos ombros), mas com cenário doméstico reconhecível: maca portátil montada na sala, plantas, sofá e luz natural de fim de tarde. Protagonista: mulher de 30 a 45 anos, sem maquiagem pesada, com cara de quem acabou de sair de um dia cheio. Headline com o serviço em destaque de cor ('Massagem na sua sala'), linha de marca 'A beleza vai até você' e botão em pílula '30% off no seu 1º agendamento'. Fazer a série com o mesmo template: manicure (mãos dela no sofá com o notebook ao lado, 'Unha feita sem sair do home office'), spa dos pés (pés na bacia com a TV ao fundo, 'Seu spa em casa'). Testar também uma versão em vídeo de 8 a 10 s (roteiro abaixo) que acrescenta o que falta ao concorrente: a chegada da profissional em casa e o '3 toques' no app.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho (benefício emocional)",
+        "visual": "Close do rosto de uma mulher de olhos fechados, soltando o ar, com as mãos da profissional nos ombros. A câmera abre devagar e revela que ela está na própria sala (sofá e plantas ao fundo, maca portátil).",
+        "fala": "",
+        "textoNaTela": "Massagem na sua sala"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:04",
+        "funcao": "Contexto / quebra de objeção (não precisa sair)",
+        "visual": "Corte rápido para a porta: a profissional da Bluma chega com a maca dobrada e uma bolsa organizada; a cliente abre de pantufa.",
+        "fala": "",
+        "textoNaTela": "Sem trânsito. Sem sair de casa."
+      },
+      {
+        "inicio": "00:04",
+        "fim": "00:06",
+        "funcao": "Demonstração (como funciona)",
+        "visual": "Plano de cima da mão segurando o celular: três toques na tela do app Bluma (serviço → horário → confirmar), sincronizados com o ritmo do corte.",
+        "fala": "",
+        "textoNaTela": "Agende em 3 toques"
+      },
+      {
+        "inicio": "00:06",
+        "fim": "00:08",
+        "funcao": "Retorno ao benefício",
+        "visual": "De volta ao close do relaxamento, agora com um meio sorriso; luz quente de fim de tarde.",
+        "fala": "",
+        "textoNaTela": "Seu spa em casa"
+      },
+      {
+        "inicio": "00:08",
+        "fim": "00:10",
+        "funcao": "Oferta + CTA",
+        "visual": "Tela final com o logo Bluma, botão em pílula com a oferta e os selos App Store/Google Play.",
+        "fala": "",
+        "textoNaTela": "30% off no seu 1º agendamento | Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Sua massagem chegou.\" (sobre a imagem da campainha/porta abrindo)",
+      "\"E se o spa viesse até a sua sala?\"",
+      "\"Hoje o seu sofá virou spa.\"",
+      "\"Dia puxado? A massagista vai até você.\"",
+      "\"Massagem marcada entre uma reunião e outra, sem sair de casa.\""
+    ],
+    "headlinesSugeridas": [
+      "Massagem na sua sala, sem pegar trânsito",
+      "A beleza vai até você: agende em 3 toques",
+      "Seu spa em casa, com 30% off no 1º agendamento",
+      "Unha feita sem sair do home office",
+      "Relaxar nunca foi tão perto: é na sua casa"
+    ],
+    "briefingCaptacao": "Peça principal: estático 1:1 e 4:5, mais variação 9:16 para Stories/Reels. Elenco: cliente mulher de 30 a 45 anos com aparência real (pouca produção) e uma profissional de uniforme Bluma (só mãos e antebraços aparecem no estático). Locação: apartamento real, sala com sofá, plantas e luz natural quente; evitar qualquer cara de clínica. Enquadramentos: (1) close do rosto em alívio com mãos nos ombros, deixando espaço negativo no terço inferior/esquerdo para o texto; (2) plano aberto revelando a sala; (3) porta abrindo com a profissional chegando; (4) mão no celular com o app (tela real ou mockup fiel). Para o vídeo: de 8 a 10 s, cortes a cada ~2 s, sem fala, só trilha suave e legendas grandes; os primeiros 2 s têm de entregar o rosto relaxado. Direção de arte: usar a cor de destaque da Bluma só na palavra do serviço; botão da oferta com alto contraste contra o fundo; selos das lojas no rodapé. Fotografar as mesmas poses para massagem, manicure e spa dos pés, para montar uma série com template único."
+  }
+}

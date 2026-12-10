@@ -1,0 +1,77 @@
+{
+  "pais": "BR",
+  "status": "ACTIVE",
+  "somenteVideo": true,
+  "anunciosPorConcorrente": 8,
+  "pastaSaida": "referencias",
+  "segundosEntreFrames": 2,
+  "maxFrames": 16,
+  "modelo": "",
+  "concorrentes": [
+    {
+      "nome": "Vibe Terapias",
+      "pageIds": [
+        "126610033880224"
+      ],
+      "porque": "Terapias/massagem: serviço sendo feito",
+      "ativo": true
+    },
+    {
+      "nome": "Komo Wellness Brasil",
+      "pageIds": [
+        "807815272414990"
+      ],
+      "porque": "Wellness premium: ofertas e pacotes",
+      "ativo": true
+    },
+    {
+      "nome": "Lavih Spa Perdizes SP",
+      "pageIds": [
+        "443425238861352"
+      ],
+      "porque": "Spa: serviço sendo feito",
+      "ativo": true
+    },
+    {
+      "nome": "ManyMani",
+      "pageIds": [
+        "107402012013904"
+      ],
+      "porque": "Unhas: produto/praticidade",
+      "ativo": true
+    },
+    {
+      "nome": "stadami.app",
+      "pageIds": [
+        "500539759801505"
+      ],
+      "porque": "App de beleza e bem-estar (concorrente direto de modelo)",
+      "ativo": true
+    },
+    {
+      "nome": "Glamm",
+      "pageIds": [
+        "551268078068898"
+      ],
+      "porque": "CRM de salão: linguagem do setor de beleza",
+      "ativo": true
+    },
+    {
+      "nome": "Bluma (benchmark interno)",
+      "pageIds": [
+        "364721450401244"
+      ],
+      "ativo": false
+    },
+    {
+      "nome": "Busca - manicure em casa",
+      "termos": "manicure em casa app",
+      "ativo": false
+    },
+    {
+      "nome": "Busca - massagem em casa",
+      "termos": "massagem em casa agende",
+      "ativo": false
+    }
+  ]
+}

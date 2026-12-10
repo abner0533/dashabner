@@ -1,0 +1,30 @@
+{
+  "texto": "A minha unha estava há muito tempo sem fazer por conta da rotina corrida, então resolvi testar o atendimento da GLAM e deu super certo. Quando a profissional chegou e começou a organizar todo o material, eu já pensei, é exatamente isso que eu estava procurando. Depois que tive um bebê e saíro de casa para qualquer compromisso, ficou bem mais difícil e tinha medo de receber qualquer tipo de atendimento em casa. Então poder escolher uma manicure pelo aplicativo e receber esse atendimento premium aqui em casa faz toda a diferença para mim. E o resultado fala por si só.",
+  "trechos": [
+    {
+      "inicio": 0,
+      "fim": 7,
+      "texto": "A minha unha estava há muito tempo sem fazer por conta da rotina corrida, então resolvi testar o atendimento da GLAM e deu super certo."
+    },
+    {
+      "inicio": 7,
+      "fim": 13,
+      "texto": "Quando a profissional chegou e começou a organizar todo o material, eu já pensei, é exatamente isso que eu estava procurando."
+    },
+    {
+      "inicio": 13,
+      "fim": 21,
+      "texto": "Depois que tive um bebê e saíro de casa para qualquer compromisso, ficou bem mais difícil e tinha medo de receber qualquer tipo de atendimento em casa."
+    },
+    {
+      "inicio": 21,
+      "fim": 28,
+      "texto": "Então poder escolher uma manicure pelo aplicativo e receber esse atendimento premium aqui em casa faz toda a diferença para mim."
+    },
+    {
+      "inicio": 28,
+      "fim": 30,
+      "texto": "E o resultado fala por si só."
+    }
+  ]
+}

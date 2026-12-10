@@ -1,0 +1,291 @@
+{
+  "resumo": "Anúncio da Vibe Terapias (clínica de terapias corporais/massoterapia na Av. Paulista, SP) no formato \"fui conhecer\": uma influenciadora/creator registra a visita em primeira pessoa, da fachada à avaliação (termografia + postura) e à sessão de liberação miofascial com massagem. Vende a experiência personalizada e o alívio de dor, usa depoimento com condições reais (artrose, fibromialgia, ATM) e fecha com a promessa de um cupom exclusivo para quem assiste.",
+  "categorias": [
+    "servico-sendo-feito",
+    "ugc",
+    "depoimento",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 8,
+  "formato": "UGC de influenciadora em formato vlog (\"fui conhecer\"), vertical 9:16, com narração em off por cima de cenas do serviço sendo feito e legendas palavra a palavra (estilo CapCut, branco com destaque rosa/lilás)",
+  "duracao": "55s",
+  "gancho": {
+    "texto": "Fala: \"Hoje eu fui conhecer o Vibe Terapias...\" | Na tela: legenda \"hoje eu fui\" sobre a fachada do Edifício Paulista nº 1337 (Av. Paulista).",
+    "tipo": "Curiosidade / vlog de experiência (\"fui conhecer\"), com localização reconhecível",
+    "porQueFunciona": "\"Hoje eu fui\" é a abertura nativa do Reels/TikTok, então o anúncio não parece anúncio e a pessoa assiste como se fosse conteúdo de criadora. A fachada da Paulista dá contexto e credibilidade na hora (é real, é em SP) e cria um pequeno loop aberto: fui onde? fazer o quê? O ponto fraco é que o gancho não traz dor nem benefício nos primeiros 3s. O motivo para ficar ('Liberte-se da dor') só aparece no título e no meio do vídeo."
+  },
+  "estruturaNarrativa": "Depoimento em jornada (\"fui conhecer\"): chegada → ambiente/estrutura → avaliação diagnóstica (prova de personalização) → serviço sendo feito → relato de dor e alívio (prova emocional) → agradecimento ao profissional → CTA de cupom. É um \"review de experiência\" com pitada de PAS no meio (dor da fibromialgia → alívio).",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:03",
+      "funcao": "Gancho / localização",
+      "visual": "Plano aberto, câmera na mão, da fachada envidraçada do 'Edifício Paulista Nº 1337', com escada de entrada e tapete 'PAULISTA' no chão.",
+      "fala": "Hoje eu fui conhecer o Vibe Terapias,",
+      "textoNaTela": "hoje eu fui"
+    },
+    {
+      "inicio": "00:03",
+      "fim": "00:06",
+      "funcao": "Apresentação da marca / variedade",
+      "visual": "Recepção com painel de madeira vazado e logo iluminado (coluna vertebral), mulher de costas apoiada no balcão.",
+      "fala": "eles têm diversos tipos de terapias para todas as necessidades de todo mundo,",
+      "textoNaTela": "tipos de terapias"
+    },
+    {
+      "inicio": "00:06",
+      "fim": "00:09",
+      "funcao": "Presença da creator / atendimento",
+      "visual": "Selfie com braço esticado: a influenciadora loira, de casaco e cachecol, sorrindo na sala de espera e acenando.",
+      "fala": "eu fui na unidade da Paulista e gente, eu fui super bem atendida",
+      "textoNaTela": "unidade da paulista"
+    },
+    {
+      "inicio": "00:09",
+      "fim": "00:12",
+      "funcao": "Prova de estrutura (ambiente)",
+      "visual": "Close na poltrona de massagem marrom e dourada, com uma maca ao fundo.",
+      "fala": "e olha essa cadeira de massagem,",
+      "textoNaTela": "cadeira de massagem"
+    },
+    {
+      "inicio": "00:12",
+      "fim": "00:15",
+      "funcao": "Diferencial: avaliação",
+      "visual": "Sala de atendimento com maca e logo 'Vibe Terapias' na parede. A creator, de top e short rosa, está de pé para a avaliação enquanto alguém segura um tablet/câmera à esquerda.",
+      "fala": "você chega fazendo uma avaliação, tanto de temperatura corporal quanto da postural,",
+      "textoNaTela": "tanto da temperatura"
+    },
+    {
+      "inicio": "00:15",
+      "fim": "00:22",
+      "funcao": "Prova técnica / personalização",
+      "visual": "O terapeuta mostra uma folha impressa 'Plano Terapêutico' com 4 imagens termográficas/posturais do corpo e aponta as áreas vermelhas. A creator olha, segurando uma toalha.",
+      "fala": "ele mostra os principais pontos de inflamação, e sim gente, eu estava com tudo isso, e da parte postural também deu pra ver bastante diferença,",
+      "textoNaTela": "principais pontos de / e da parte"
+    },
+    {
+      "inicio": "00:22",
+      "fim": "00:30",
+      "funcao": "Serviço sendo feito / personalização",
+      "visual": "Plano aberto: creator de bruços na maca e o terapeuta (uniforme preto com logo) massageando pés e panturrilhas. Uma tigela de óleo aparece sobre a maca.",
+      "fala": "e aí demos início ao meu tratamento, uma das coisas que eu mais achei legal é que ele é bem personalizado, o que torna cada atendimento único, a gente começou... (transcrição corrompida neste trecho, com repetição de 'a gente comeu a ver'; a fala exata não está disponível)",
+      "textoNaTela": "início ao meu"
+    },
+    {
+      "inicio": "00:30",
+      "fim": "00:34",
+      "funcao": "Depoimento de dor (identificação)",
+      "visual": "Mesmo plano aberto, agora com o terapeuta trabalhando a lombar/costas. A creator está de bruços, coberta por toalha, e o logo aparece em destaque na parede.",
+      "fala": "começou nos pés que eu tenho artrose, aí veio tirando toda a tensão das pernas, é uma liberação",
+      "textoNaTela": "eu tenho artrose / é uma liberação"
+    },
+    {
+      "inicio": "00:34",
+      "fim": "00:39",
+      "funcao": "Explicação da técnica + dor crônica",
+      "visual": "Ângulo lateral: o terapeuta mobiliza braço e ombro da creator, que continua de bruços.",
+      "fala": "miofascial com um pouco de massagem, e por conta da fibromialgia eu acabo sentindo um pouco mais",
+      "textoNaTela": "da fibromialgia"
+    },
+    {
+      "inicio": "00:39",
+      "fim": "00:44",
+      "funcao": "Alívio / transformação emocional",
+      "visual": "Creator de barriga para cima e o terapeuta trabalhando braço e mão, no plano aberto da sala.",
+      "fala": "de dor, mas logo depois passa, dá uma sensação de alívio incrível, nessa hora eu vi estrelas,",
+      "textoNaTela": "dá uma sensação"
+    },
+    {
+      "inicio": "00:44",
+      "fim": "00:48",
+      "funcao": "Cuidado do profissional (quebra de objeção: vai doer?)",
+      "visual": "Plano mais próximo: o terapeuta sentado atrás da cabeça trabalha a cervical e a creator está de olhos fechados, relaxada.",
+      "fala": "mas o Vi foi pegando de acordo com o que eu estava aguentando, além da minha cervical",
+      "textoNaTela": "foi pegando de"
+    },
+    {
+      "inicio": "00:48",
+      "fim": "00:52",
+      "funcao": "Resultado + agradecimento ao profissional",
+      "visual": "De pé, o terapeuta trabalha rosto e mandíbula (ATM) com luvas, e a creator relaxa com as mãos sobre a barriga.",
+      "fala": "a gente ainda soltou a minha ATM que fez toda a diferença, muito obrigada Vi e",
+      "textoNaTela": "muito obrigada vi"
+    },
+    {
+      "inicio": "00:52",
+      "fim": "00:55",
+      "funcao": "CTA / oferta (cupom)",
+      "visual": "Sem frame deste trecho final. O último frame disponível (00:51) ainda mostra a maca, então não dá para confirmar se aparece cupom ou lettering de oferta na tela.",
+      "fala": "adivinha se eu não consegui cupom pra vocês",
+      "textoNaTela": "Não disponível (sem frame do trecho)"
+    }
+  ],
+  "copy": {
+    "angulo": "Experiência personalizada com prova técnica (avaliação termográfica/postural) e alívio de dor real, contada por quem viveu",
+    "dorOuDesejo": "Dor crônica e tensão (artrose, fibromialgia, cervical, ATM), somadas ao desejo de um momento só seu de cuidado com o corpo, num ambiente acolhedor",
+    "promessa": "Atendimento individualizado que identifica seus pontos de tensão e traz \"sensação de alívio incrível\". Título: \"Liberte-se dor!\" (sic, faltou o \"da\")",
+    "oferta": "Cupom citado no final (\"consegui cupom pra vocês\"), sem valor nem código visíveis no material disponível",
+    "cta": "Implícito: \"adivinha se eu não consegui cupom pra vocês\" + legenda \"Assista e descubra como funciona nossa experiência\" + link para VIBECHAT.VIBEAPI.COM.BR (provavelmente um chat/WhatsApp)",
+    "gatilhos": [
+      "Prova social / autoridade de creator: \"Thatiane F. Quaglio foi conhecer a Vibe Terapias e compartilha suas primeiras impressões\"",
+      "Personalização / exclusividade: \"ele é bem personalizado, o que torna cada atendimento único\"",
+      "Prova técnica: \"ele mostra os principais pontos de inflamação\" + folha 'Plano Terapêutico' com termografia",
+      "Identificação pela dor: \"eu tenho artrose\" / \"por conta da fibromialgia eu acabo sentindo um pouco mais de dor\"",
+      "Transformação emocional: \"dá uma sensação de alívio incrível, nessa hora eu vi estrelas\"",
+      "Segurança / cuidado: \"o Vi foi pegando de acordo com o que eu estava aguentando\"",
+      "Reciprocidade / exclusividade de oferta: \"adivinha se eu não consegui cupom pra vocês\"",
+      "Humanização do profissional: \"muito obrigada Vi\""
+    ],
+    "tomDeVoz": "Coloquial, entusiasmado e íntimo, de amiga contando (\"gente\", \"e sim gente\", \"adivinha\"). A legenda do post é mais aspiracional e calma (\"Existem experiências que merecem ser vividas\")",
+    "objecoesQuebradas": [
+      "\"Massagem é tudo igual\": a avaliação e o plano personalizado mostram o contrário",
+      "\"Vai doer demais\": o profissional ajusta a pressão ao que a cliente aguenta",
+      "\"Será que é sério/profissional?\": ambiente com marca, estrutura, uniforme e laudo impresso",
+      "\"É caro\": o cupom no final reduz a barreira"
+    ],
+    "palavrasChave": [
+      "terapias",
+      "atendimento individualizado",
+      "avaliação",
+      "pontos de inflamação",
+      "postural",
+      "personalizado",
+      "liberação miofascial",
+      "alívio",
+      "cervical",
+      "ATM",
+      "cupom",
+      "Paulista"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 25 a 55 anos em São Paulo (região da Paulista), com dores crônicas ou tensão por trabalho/estresse (cervical, ATM, fibromialgia), que seguem creators de lifestyle e buscam terapia corporal com cara de cuidado profissional, não só relaxamento",
+  "pontosFortes": [
+    "Linguagem 100% nativa (\"hoje eu fui conhecer\"), que passa por conteúdo orgânico",
+    "A jornada completa (chegar, ser avaliada, ser atendida, sair aliviada) deixa o serviço tangível para quem nunca foi",
+    "Folha de avaliação com termografia: prova visual de personalização, um diferencial fácil de entender",
+    "O relato de dor real e específica gera identificação forte em quem sofre do mesmo",
+    "Humaniza o profissional pelo nome (\"Vi\"), o que gera confiança",
+    "Legendas palavra a palavra seguram quem assiste sem som",
+    "O cupom no fim recompensa quem assistiu até o final"
+  ],
+  "pontosFracos": [
+    "O gancho não traz benefício nem dor nos 3 primeiros segundos: a fachada de prédio é fraca visualmente",
+    "55s é longo para um único depoimento sem cortes de ritmo, e o trecho 00:22–00:30 é repetitivo",
+    "O CTA é vago: o cupom não tem valor, código nem instrução clara do próximo passo",
+    "Título com erro (\"Liberte-se dor!\") passa descuido",
+    "Menciona condições de saúde (artrose, fibromialgia) com tom de resultado terapêutico, o que é sensível nas políticas da Meta e em promessa de saúde",
+    "A copy do post (aspiracional) não conversa com a do vídeo (dor), o que dilui o ângulo",
+    "Muitos planos abertos parados na maca, com poucos closes sensoriais (mãos, óleo, expressão de alívio)"
+  ],
+  "nota": 7,
+  "justificativaNota": "Como referência de estrutura, é muito boa. O formato \\\"fui conhecer\\\" com jornada completa, prova de personalização (avaliação) e depoimento de alívio é replicável e nativo. Perde pontos pelo gancho visual fraco, duração excessiva, CTA sem oferta concreta e dependência de promessas de saúde. Está no ar há apenas 4h, então ainda não há sinal de performance.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Formato \"vlog de experiência\" em primeira pessoa com narração em off e legenda palavra a palavra",
+      "Jornada completa em sequência: chegada → avaliação/conversa → serviço → sensação → CTA. Na Bluma, a 'chegada' é da profissional na casa dela",
+      "Um momento de \"prova de personalização\" (a profissional pergunta onde a cliente sente tensão e qual a preferência de pressão), equivalente à folha de avaliação",
+      "Chamar a profissional pelo nome e agradecer no final, para humanizar o atendimento",
+      "Fala de alívio sensorial e emocional (\"nessa hora eu desliguei\"), não clínica",
+      "Fechar com a oferta como \"presente\" para quem assistiu, só que com valor claro (30% off no primeiro agendamento)"
+    ],
+    "oQueEvitar": [
+      "Prometer tratar doenças (artrose, fibromialgia, ATM) ou falar em \"inflamação\": a Bluma vende bem-estar e autocuidado, não terapia clínica",
+      "Gancho de fachada/locação sem benefício: na Bluma, o gancho tem que mostrar a conveniência logo de cara",
+      "Vídeo de 55s sem variação de ritmo: mirar 25–40s",
+      "CTA vago (\"consegui cupom\") sem dizer o valor e onde usar",
+      "Título com erro ou copy do post desalinhada com o ângulo do vídeo",
+      "Ambiente de clínica: o cenário da Bluma é a casa da cliente, e o contraste (sofá, pijama, home office) é o diferencial"
+    ],
+    "adaptacaoBluma": "Transformar o \"hoje eu fui conhecer\" em \"hoje eu NÃO saí de casa\": a creator grava a experiência de massagem (ou spa dos pés) em casa pela Bluma. Os elementos de prova da Vibe viram provas de conveniência e cuidado: agendamento em 3 toques na tela do app (no lugar da fachada), a profissional tocando a campainha com a maca portátil (no lugar da recepção), uma conversa rápida sobre onde ela sente tensão e que pressão prefere (no lugar da avaliação termográfica, mas sem diagnóstico), o serviço no ambiente da cliente com closes sensoriais e o momento de alívio (\"terminei e já estava no meu sofá\"). Fecha com o agradecimento pelo nome à profissional e o CTA objetivo de 30% off no primeiro agendamento pelo app. A mesma estrutura serve para a variação \"manicure no home office\" (entre uma call e outra) e para o \"spa dos pés em casa\".",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho (contraintuitivo + conveniência)",
+        "visual": "Creator de moletom no sofá, selfie, abrindo o app da Bluma no celular e mostrando a tela",
+        "fala": "Hoje eu fiz massagem sem sair de casa. Sério.",
+        "textoNaTela": "fiz massagem sem sair de casa"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:07",
+        "funcao": "Demonstração do agendamento",
+        "visual": "Gravação de tela/close no polegar: escolher serviço → horário → confirmar (3 toques)",
+        "fala": "Agendei pelo app da Bluma em três toques, escolhi o horário que cabia na minha tarde.",
+        "textoNaTela": "3 toques e pronto"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:11",
+        "funcao": "Chegada (delivery)",
+        "visual": "Campainha/porta abrindo e a profissional uniformizada chegando com a maca portátil e a bolsa de materiais, sorrindo",
+        "fala": "E olha quem chegou: a [nome da profissional], com maca e tudo.",
+        "textoNaTela": "a massagem veio até mim"
+      },
+      {
+        "inicio": "00:11",
+        "fim": "00:15",
+        "funcao": "Montagem do ambiente (transformação do espaço)",
+        "visual": "Timelapse rápido da maca sendo montada na sala, com lençol, toalhas, óleo e luz baixa",
+        "fala": "Em minutos minha sala virou um spa.",
+        "textoNaTela": "minha sala virou spa"
+      },
+      {
+        "inicio": "00:15",
+        "fim": "00:19",
+        "funcao": "Personalização (cuidado)",
+        "visual": "Profissional conversando com a creator e ela apontando o pescoço/ombros",
+        "fala": "Ela perguntou onde eu sentia mais tensão e qual pressão eu gostava. Achei um cuidado.",
+        "textoNaTela": "do seu jeito"
+      },
+      {
+        "inicio": "00:19",
+        "fim": "00:27",
+        "funcao": "Serviço sendo feito (sensorial)",
+        "visual": "Closes alternados de mãos com óleo nos ombros, costas e pés, e expressão relaxada da creator de olhos fechados",
+        "fala": "Ombro, costas, pé... depois de uma semana de computador, eu juro que desliguei.",
+        "textoNaTela": "desliguei"
+      },
+      {
+        "inicio": "00:27",
+        "fim": "00:32",
+        "funcao": "Benefício-chave (pós-serviço)",
+        "visual": "Creator já de roupão no sofá com chá, maca sendo desmontada ao fundo",
+        "fala": "E o melhor: acabou e eu já estava em casa. Sem trânsito, sem estacionamento.",
+        "textoNaTela": "acabou e eu já estava em casa"
+      },
+      {
+        "inicio": "00:32",
+        "fim": "00:35",
+        "funcao": "Humanização / agradecimento",
+        "visual": "Creator e profissional acenando juntas na porta",
+        "fala": "Obrigada, [nome]!",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:35",
+        "fim": "00:40",
+        "funcao": "Oferta + CTA",
+        "visual": "Selfie da creator com a tela do app ao lado e o lettering da oferta",
+        "fala": "E se for seu primeiro agendamento, tem 30% off. Baixa o app da Bluma e agenda o seu.",
+        "textoNaTela": "30% OFF no 1º agendamento · Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Hoje eu fiz massagem sem tirar o pijama.\"",
+      "\"A profissional chegou antes do meu café esfriar.\" (campainha + xícara na mão)",
+      "\"Entre uma call e outra, fiz a unha no meu home office.\"",
+      "\"Eu transformei minha sala num spa em 5 minutos.\" (timelapse da maca sendo montada)",
+      "\"POV: você agendou em 3 toques e a beleza tocou a campainha.\""
+    ],
+    "headlinesSugeridas": [
+      "A massagem vem até você. Agende em 3 toques.",
+      "Seu spa em casa, com 30% off no primeiro agendamento",
+      "Sem trânsito, sem espera: autocuidado no seu sofá",
+      "Terminou a massagem? Você já está em casa.",
+      "Beleza e bem-estar na sua porta, no seu horário"
+    ],
+    "briefingCaptacao": "Elenco: 1 creator mulher de 28 a 45 anos, natural e próxima, com estética de rotina real, mais 1 profissional real da Bluma (uniforme com marca visível e nome citado). Locação: apartamento real e bem iluminado (sala com sofá e espaço para a maca), sem cara de estúdio. Captação: vertical 9:16 no celular. Selfie para as falas de abertura e fechamento, e um segundo celular/tripé para os planos abertos do serviço. Priorizar closes sensoriais (mãos com óleo, pés, expressão de alívio, campainha, porta abrindo) em vez de planos abertos longos e parados. Gravar a tela do app em alta (agendamento em 3 toques). Áudio: narração em off gravada depois, em tom de amiga, mais som ambiente suave. Edição: cortes a cada 2–3s, legenda palavra a palavra nas cores da Bluma e lettering fixo da oferta nos últimos 5s. Duração-alvo: 30–40s, com uma versão de 15s (gancho → chegada → serviço → oferta) para teste. Compliance: não citar doenças nem prometer resultado terapêutico. Falar de relaxamento, tensão do dia a dia e autocuidado. Captar autorização de imagem da cliente e da profissional."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "texto": "Puts, preciso fazer a linha. Não me droga, esqueci de marcar o horário. Cara, mas eu lutei esperar secar. Puts, hoje a gente criou a linha, hein? E hoje a gente tá fazendo um lançamento super especial. E a gente guardou esse segredo por muito tempo. Corre pro site! Sim, cinco desenhos específicos.",
+  "trechos": [
+    {
+      "inicio": 0,
+      "fim": 2,
+      "texto": "Puts, preciso fazer a linha."
+    },
+    {
+      "inicio": 2,
+      "fim": 5,
+      "texto": "Não me droga, esqueci de marcar o horário."
+    },
+    {
+      "inicio": 5,
+      "fim": 8,
+      "texto": "Cara, mas eu lutei esperar secar."
+    },
+    {
+      "inicio": 8,
+      "fim": 10,
+      "texto": "Puts, hoje a gente criou a linha, hein?"
+    },
+    {
+      "inicio": 10,
+      "fim": 13,
+      "texto": "E hoje a gente tá fazendo um lançamento super especial."
+    },
+    {
+      "inicio": 13,
+      "fim": 16,
+      "texto": "E a gente guardou esse segredo por muito tempo."
+    },
+    {
+      "inicio": 16,
+      "fim": 18,
+      "texto": "Corre pro site!"
+    },
+    {
+      "inicio": 18,
+      "fim": 20,
+      "texto": "Sim, cinco desenhos específicos."
+    }
+  ]
+}

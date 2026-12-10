@@ -1,0 +1,194 @@
+{
+  "resumo": "A ManyMani (adesivos/películas de unha) mostra uma garota andando na calçada que deixa a bolsa cair; os cartelas de adesivos de unha se espalham no chão e a câmera \"esquece\" a garota para dar zoom nos designs. A cena termina com ela levando as mãos à cabeça (mostrando as unhas decoradas) e um lettering 'NOVOS DESIGNS / EXCLUSIVIDADE MANY' anunciando a coleção de novembro. É um teaser de lançamento de coleção apoiado em humor situacional e linguagem nativa de Reels.",
+  "categorias": [
+    "ugc",
+    "oferta",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 6,
+  "formato": "UGC encenado / 'acidente' gravado com celular (estilo street Reels), sem fala, com lettering animado no final",
+  "duracao": "15.4s",
+  "gancho": {
+    "texto": "Sem fala e sem texto na tela nos primeiros segundos: garota de óculos, camiseta estampada e saia esportiva caminha numa calçada arborizada mexendo numa bolsa preta que está aberta — a tensão de 'vai cair' é visual. A copy do post reforça: 'A bolsa caiu, mas a gente só consegue olhar para essas novidades. 👀✨'",
+    "tipo": "curiosidade / micro-acidente (pattern interrupt situacional)",
+    "porQueFunciona": "Parece um vídeo orgânico de rua, não um anúncio; a bolsa aberta cria expectativa de queda e o espectador fica para ver o 'desastre'. Quando a bolsa cai, o 'acidente' vira vitrine: o produto aparece espalhado de forma natural, sem cara de pack shot. O humor ('a bolsa caiu, mas…') é relacionável e dá vontade de comentar/compartilhar."
+  },
+  "estruturaNarrativa": "Mini-esquete de situação (setup → acidente → revelação do produto → reação → assinatura do lançamento). Equivale a um AIDA comprimido: atenção pela queda, interesse pelos designs, desejo pelas unhas da personagem, ação na legenda (site).",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:03",
+      "funcao": "gancho / setup",
+      "visual": "Plano aberto, vertical, câmera parada na calçada. Garota de óculos, franja ruiva, camiseta cinza estampada e saia longa preta com listras brancas caminha em direção à câmera mexendo numa bolsa preta aberta. Fundo com árvore grande e cerca viva.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:03",
+      "fim": "00:05",
+      "funcao": "acidente / revelação do produto",
+      "visual": "Bolsa cai no chão; corte para plano de cima (plongée) mostrando a bolsa aberta e várias cartelas de adesivos de unha espalhadas (designs coloridos, xadrez, estrelas, listras). Só se veem os tênis e a barra da saia da garota.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:05",
+      "fim": "00:09",
+      "funcao": "demonstração / desejo",
+      "visual": "Câmera na mão se aproxima e circula as cartelas no chão, enquadrando os designs; a garota segue parada, a câmera ignora ela e foca no produto (piada visual: 'só conseguimos olhar para as novidades').",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:09",
+      "fim": "00:11",
+      "funcao": "reação / prova do produto aplicado",
+      "visual": "Plano médio da garota levando as duas mãos à cabeça em gesto de 'ai não' com sorriso; as unhas aparecem decoradas com o produto (rosa/coloridas) em destaque perto do rosto.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:11",
+      "fim": "00:13",
+      "funcao": "assinatura do lançamento",
+      "visual": "Imagem da garota desfocada ao fundo; lettering grande creme em fonte arredondada entra na tela.",
+      "fala": "",
+      "textoNaTela": "NOVOS DESIGNS"
+    },
+    {
+      "inicio": "00:13",
+      "fim": "00:15",
+      "funcao": "exclusividade / fechamento",
+      "visual": "Mesmo fundo desfocado; entra uma tarja lilás inclinada sobre o título e dois brilhos (estrelinhas) animados.",
+      "fala": "",
+      "textoNaTela": "NOVOS DESIGNS — EXCLUSIVIDADE MANY"
+    }
+  ],
+  "copy": {
+    "angulo": "Lançamento de coleção com humor: o produto é tão bonito que importa mais que o 'acidente'.",
+    "dorOuDesejo": "Desejo de novidade e de unhas com a 'sua cara' (personalização, estilo próprio); não trabalha dor.",
+    "promessa": "'novos designs exclusivos para deixar sua Many ainda mais a sua cara'",
+    "oferta": "Sem oferta explícita (sem desconto, frete ou bônus); apenas novidade/coleção de novembro.",
+    "cta": "'Escolha seus favoritos e conheça a coleção em manymani.com.br 💅' (link para o site)",
+    "gatilhos": [
+      "Novidade: 'A coleção de Novembro chegou'",
+      "Exclusividade: 'novos designs exclusivos' / lettering 'EXCLUSIVIDADE MANY'",
+      "Curiosidade/humor: 'A bolsa caiu, mas a gente só consegue olhar para essas novidades. 👀✨'",
+      "Identidade/personalização: 'ainda mais a sua cara'",
+      "Escolha/coleção: 'Escolha seus favoritos'"
+    ],
+    "tomDeVoz": "Leve, bem-humorado, jovem e cúmplice ('a gente'), com emojis; linguagem de marca que fala como amiga.",
+    "objecoesQuebradas": [
+      "Nenhuma objeção é tratada diretamente; o plano das unhas aplicadas na garota mostra implicitamente que o produto fica bonito/real na mão."
+    ],
+    "palavrasChave": [
+      "novidades",
+      "coleção de Novembro",
+      "novos designs",
+      "exclusivos",
+      "a sua cara",
+      "escolha seus favoritos"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 18 a 35 anos, já clientes ou seguidoras da marca (remarketing de coleção), estilo urbano/fashion, que gostam de nail art e de trocar o visual com frequência.",
+  "pontosFortes": [
+    "Parece conteúdo orgânico de rua, não anúncio: baixa resistência e alto watch-time nos primeiros segundos",
+    "O 'acidente' transforma o produto em vitrine natural, com vários designs de uma vez",
+    "Humor simples que dispensa áudio: funciona mudo no feed",
+    "Mostra o produto aplicado (unhas no gesto de mãos na cabeça) de forma orgânica",
+    "Lettering final curto e marcado reforça lançamento + exclusividade",
+    "Produção barata: 1 pessoa, 1 locação, celular"
+  ],
+  "pontosFracos": [
+    "Sem fala nem legenda nos primeiros segundos: depende só do visual para segurar",
+    "A marca e o produto só ficam claros por volta de 00:04; nome da marca só aparece no fim",
+    "Sem oferta nem CTA na tela, por isso funciona melhor com quem já conhece a marca do que para aquisição fria",
+    "Não explica o que é o produto (adesivo de unha) para quem não conhece",
+    "Lettering final sobre fundo desfocado ocupa ~4s sem ação nova"
+  ],
+  "nota": 7,
+  "justificativaNota": "Referência forte de gancho situacional e de linguagem nativa (micro-esquete sem fala) com produção simples, e no ar há 16 dias, o que sugere desempenho razoável. Perde pontos por ser de coleção/remarketing, sem oferta, sem CTA na tela e com marca tardia, o que limita o uso direto para aquisição de instalações.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Micro-esquete de 'imprevisto do dia a dia' que vira vitrine do serviço, sem precisar de fala",
+      "Câmera que 'ignora' a pessoa para focar no que importa (o resultado/serviço), uma piada visual que comunica desejo",
+      "Plano de reação com as mãos perto do rosto para mostrar as unhas prontas de forma natural",
+      "Copy da legenda em formato 'X aconteceu, mas a gente só consegue pensar em Y'",
+      "Lettering final curto, fonte arredondada + tarja de destaque (na Bluma: oferta de 1º agendamento)",
+      "Produção enxuta: 1 atriz, 1 locação, celular, 15s"
+    ],
+    "oQueEvitar": [
+      "Deixar marca e serviço só para o final: a Bluma precisa mostrar 'app + profissional em casa' até 00:03",
+      "Fechar sem CTA e sem oferta na tela, já que o objetivo é instalação e 1º agendamento",
+      "Reproduzir a mesma cena (bolsa caindo na calçada com cartelas) ou o mesmo texto da legenda",
+      "Humor que vire constrangimento ou desleixo, fugindo do tom acolhedor e sofisticado",
+      "Prometer horário imediato ou prazo de chegada que a operação não garanta"
+    ],
+    "adaptacaoBluma": "Trocar o 'acidente que vira vitrine' por um imprevisto da rotina corrida que a Bluma resolve sem a cliente sair de casa. Exemplo: a cliente quebra/lasca a unha minutos antes de uma call ou evento, faz a cara de 'ai não' (mãos na cabeça, mesmo gesto de reação), pega o celular, agenda em 3 toques, e a câmera passa a 'ignorar' a bagunça para focar na manicure Bluma chegando e no kit sendo aberto na mesa da sala/home office. Fecha com as unhas prontas e o lettering de oferta. A piada visual da ManyMani ('só conseguimos olhar para as novidades') vira 'a unha quebrou, mas o dia não'. Serve para manicure em casa, spa dos pés (ex.: sandália nova + pé ressecado) e massagem (ex.: torcicolo depois de um dia de notebook).",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "gancho / imprevisto",
+        "visual": "Selfie/plano médio em casa, home office arrumado. Mulher de 30 e poucos digita no notebook, puxa a mão e vê a unha lascada. Close rápido na unha.",
+        "fala": "",
+        "textoNaTela": "Faltando 1h pra reunião…"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:05",
+        "funcao": "reação",
+        "visual": "Ela leva as mãos à cabeça, cara de 'ai não', com humor leve.",
+        "fala": "",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:07",
+        "funcao": "solução (app)",
+        "visual": "Close no celular: abre o app Bluma, escolhe manicure, horário, confirma (3 toques rápidos, gravação de tela real).",
+        "fala": "",
+        "textoNaTela": "Agendei em 3 toques"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:10",
+        "funcao": "delivery / chegada",
+        "visual": "Porta abrindo, profissional Bluma sorridente com maleta; corte para o kit sendo aberto na mesa de centro, câmera 'esquece' a cliente e passeia pelos esmaltes e materiais.",
+        "fala": "",
+        "textoNaTela": "A beleza vai até você"
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:12",
+        "funcao": "resultado",
+        "visual": "Unhas prontas; ela repete o gesto das mãos perto do rosto, agora sorrindo, e volta para o notebook entrando na call.",
+        "fala": "",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:12",
+        "fim": "00:15",
+        "funcao": "oferta / CTA",
+        "visual": "Fundo desfocado da cena final com lettering grande em fonte arredondada + tarja na cor da marca e logo Bluma.",
+        "fala": "",
+        "textoNaTela": "MANICURE NA SUA CASA — 30% OFF no 1º agendamento | Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "Unha lascou 1h antes do jantar. Saí de casa? Não.",
+      "Quando o pé ressecado encontra a sandália nova… (corta para spa dos pés na sala)",
+      "POV: você não tem tempo nem pra ir ao salão",
+      "A agenda lotou, mas a unha ficou pronta mesmo assim",
+      "Pescoço travado depois de 8h de notebook → massagista tocando a campainha"
+    ],
+    "headlinesSugeridas": [
+      "A unha quebrou, mas o seu dia não precisa parar. Manicure na sua casa com a Bluma.",
+      "Imprevisto resolvido em 3 toques: a profissional vai até você.",
+      "Seu salão cabe na sua sala. 30% off no primeiro agendamento.",
+      "Sem trânsito, sem espera: a beleza vai até você.",
+      "Do 'ai não' ao 'pronta' sem sair de casa."
+    ],
+    "briefingCaptacao": "Elenco: 1 cliente (25–45 anos, visual urbano e natural) + 1 profissional Bluma uniformizada/identificada. Locação: apartamento claro com home office ou sala com mesa de centro, luz natural lateral. Captação: celular na vertical 9:16, 4K/60fps para permitir zoom; mistura de plano fixo (cena do imprevisto) e câmera na mão (chegada e kit). Planos obrigatórios: close da unha lascada, reação com mãos no rosto (antes e depois), gravação de tela real do app (3 toques), porta abrindo, kit aberto em plongée, close das unhas prontas. Duração final 12–15s, cortes a cada 1,5–2s, sem depender de áudio (legendas/letterings em todas as cenas), com trilha leve em tendência opcional. Mostrar logo/app até 00:05 e oferta na tela nos últimos 3s. Gravar variações de gancho (unha, pé, pescoço) na mesma diária para testar."
+  }
+}

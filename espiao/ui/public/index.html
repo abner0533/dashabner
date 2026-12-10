@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espião de anúncios · Bluma</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23b83a64'/><text x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='Georgia'>b</text></svg>" />
+  <link rel="stylesheet" href="/estilo.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <div class="marca-simbolo">b</div>
+      <div class="marca-nome">Espião de anúncios <small>Bluma</small></div>
+    </div>
+    <nav class="nav">
+      <a href="#/referencias" data-rota="referencias">Referências</a>
+      <a href="#/rodar" data-rota="rodar">Rodar</a>
+      <a href="#/config" data-rota="config">Configurar</a>
+    </nav>
+    <div class="topo-direita">
+      <a class="pilula-execucao" id="pilula-execucao" href="#/rodar" hidden><span class="pulso"></span><span>Analisando…</span></a>
+    </div>
+  </header>
+  <main id="app"></main>
+  <div id="detalhe-raiz"></div>
+  <div class="toast" id="toast"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

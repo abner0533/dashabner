@@ -1,0 +1,202 @@
+{
+  "resumo": "A ManyMani vende esmalte em adesivo (nail wraps) que é só colar, e enfrenta a principal objeção da categoria: \"dura mesmo?\". O vídeo de 12s responde com uma prova em formato de diário: uma grade com fotos do dia 1, 3 e 5 em situações do dia a dia (café, academia) e, embaixo, um vídeo em loop da mão no \"dia 7\", girando entre o polegar xadrez e os outros dedos com carinhas, e as unhas intactas. A copy completa com lista de benefícios (importado, 10 dias, não precisa secar, dispensa cabine) e cupom USEMANY5.",
+  "categorias": [
+    "ugc",
+    "depoimento",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 6,
+  "formato": "Estático animado / UGC de produto: colagem em grade (3 fotos de \"diário\" no topo) + vídeo vertical em loop da mão embaixo, com lettering fixo e botão falso de CTA. Sem áudio falado.",
+  "duracao": "12s (12.2s), em loop: o mesmo movimento de mão se repete cerca de 3 vezes",
+  "gancho": {
+    "texto": "Lettering: \"Unhas de adesivo duram?\" + \"eu: depois de 7 dias lavando louça, tomando banho, malhando e a unha perfeita.\" + selo \"dia 7 🤫\". Visual: grade com \"dia 1 / dia 3 / dia 5\" e close da mão com nail art xadrez e carinhas.",
+    "tipo": "Pergunta-objeção + prova imediata (formato meme \"eu:\" de TikTok)",
+    "porQueFunciona": "Faz em voz alta a dúvida que a cliente já tem (\"dura?\") e responde no mesmo frame, com prova visual em sequência de dias. A linha de diário (dia 1, 3, 5, 7) passa a ideia de teste real e acompanhado, não de promessa de marca. O formato \"eu: ...\" é linguagem nativa de Reels/TikTok, parece post de usuária e não anúncio. E a nail art com contraste alto (xadrez preto e branco, carinhas) para o scroll no feed."
+  },
+  "estruturaNarrativa": "Objeção → prova (diário com linha do tempo) → convite (\"Descubra como funciona\"). É uma prova social em um único frame: toda a informação aparece ao mesmo tempo, e a parte em movimento só confirma o resultado.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:02",
+      "funcao": "Gancho + prova",
+      "visual": "Tela dividida. Topo: 3 fotos lado a lado: 'dia 1' (mão com carinhas e ondas, fundo cinza), 'dia 3' (mão sobre mesa de mármore ao lado de xícara de café verde), 'dia 5' (mão em aparelho de academia amarelo/vermelho). Embaixo: fundo de mármore escuro, close do polegar com unha xadrez preto e branco em primeiro plano.",
+      "fala": "(sem áudio falado)",
+      "textoNaTela": "dia 1 | dia 3 | dia 5 / Unhas de adesivo duram? / eu: depois de 7 dias lavando louça, tomando banho, malhando e a unha perfeita. / dia 7 🤫 / [botão] Descubra como funciona"
+    },
+    {
+      "inicio": "00:02",
+      "fim": "00:04",
+      "funcao": "Demonstração do resultado",
+      "visual": "A mão gira e mostra os quatro dedos: ondas brancas, carinha sorridente em nude, padrão de carinhas em fundo branco, ponta branca. O polegar xadrez aparece no canto. Bordas sem descascado visível.",
+      "fala": "(sem áudio falado)",
+      "textoNaTela": "(mesmos letterings fixos)"
+    },
+    {
+      "inicio": "00:04",
+      "fim": "00:06",
+      "funcao": "Detalhe / prova de durabilidade",
+      "visual": "A mão volta para o polegar xadrez em close, unha inteira e brilhante.",
+      "fala": "(sem áudio falado)",
+      "textoNaTela": "(mesmos letterings fixos)"
+    },
+    {
+      "inicio": "00:06",
+      "fim": "00:08",
+      "funcao": "Repetição do loop",
+      "visual": "A mão gira de novo para mostrar os dedos com carinhas e ondas.",
+      "fala": "(sem áudio falado)",
+      "textoNaTela": "(mesmos letterings fixos)"
+    },
+    {
+      "inicio": "00:08",
+      "fim": "00:10",
+      "funcao": "Repetição do loop",
+      "visual": "Os dedos aparecem levemente abertos, o polegar xadrez à esquerda; a imagem é praticamente igual à de 00:04.",
+      "fala": "(sem áudio falado)",
+      "textoNaTela": "(mesmos letterings fixos)"
+    },
+    {
+      "inicio": "00:10",
+      "fim": "00:12",
+      "funcao": "Fechamento / CTA visual",
+      "visual": "A mão volta ao polegar xadrez em close. O loop recomeça.",
+      "fala": "(sem áudio falado)",
+      "textoNaTela": "(mesmos letterings fixos) + botão 'Descubra como funciona'. O botão da plataforma é 'shop now!'."
+    }
+  ],
+  "copy": {
+    "angulo": "Quebra da objeção de durabilidade: 'parece frágil, mas aguenta a vida real'. Praticidade (é só colar) como apoio.",
+    "dorOuDesejo": "Desejo de ter unha decorada e bonita por vários dias sem ir ao salão, sem esperar secar e sem cabine de gel. Medo de gastar e a unha descascar em dois dias.",
+    "promessa": "Unha perfeita por 7 dias (no vídeo) e 10 dias ou mais com top coat (na legenda), mesmo lavando louça, tomando banho e malhando.",
+    "oferta": "Cupom de desconto USEMANY5 (o percentual não aparece no anúncio). Mais de 80 opções de estampa.",
+    "cta": "'Descubra como funciona' (botão na arte) + 'Corre pro site pra ver as mais de +80 opções' (legenda) + botão 'shop now!'",
+    "gatilhos": [
+      "Prova social / demonstração: 'eu: depois de 7 dias lavando louça, tomando banho, malhando e a unha perfeita'",
+      "Prova por linha do tempo: selos 'dia 1 / dia 3 / dia 5 / dia 7'",
+      "Autoridade/origem: 'Qualidade importada (o mesmo usado na Europa!)'",
+      "Variedade: 'mais de +80 opções de esmalte em adesivo'",
+      "Urgência leve: 'Corre pro site'",
+      "Desconto: 'cupom USEMANY5'",
+      "Curiosidade: 'Descubra como funciona'",
+      "Cumplicidade: emoji 🤫 no selo 'dia 7'"
+    ],
+    "tomDeVoz": "Descontraído, de amiga e com cara de TikTok ('eu: ...', emojis 💅🥂✨, 'shop now!'). A legenda muda para o tom de varejo, com checklist ✅.",
+    "objecoesQuebradas": [
+      "Não dura: '7 dias... a unha perfeita' / '10 dias ou até mais'",
+      "Estraga com água e no dia a dia: 'lavando louça, tomando banho, malhando'",
+      "Demora: 'Não precisa esperar secar'",
+      "Precisa de equipamento: 'não precisa de cabine de gel'",
+      "Qualidade duvidosa: 'Qualidade importada (o mesmo usado na Europa!)'",
+      "Pouca opção: '+80 opções'"
+    ],
+    "palavrasChave": [
+      "unhas de adesivo",
+      "esmalte em adesivo",
+      "duram",
+      "dia 7",
+      "lavando louça",
+      "malhando",
+      "unha perfeita",
+      "nail art",
+      "não precisa secar",
+      "cabine de gel",
+      "cupom"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 18 a 35 anos, que consomem nail art no TikTok/Instagram, fazem unha em casa ou acham o salão caro/demorado, e têm estilo jovem e divertido (estampas de carinha, xadrez).",
+  "pontosFortes": [
+    "O gancho é a própria objeção da categoria, escrita como pergunta, com a resposta no mesmo frame",
+    "A grade 'dia 1 / 3 / 5 / 7' é um recurso visual de prova muito claro e fácil de ler em 1 segundo",
+    "Os cenários do dia a dia (café, academia) mostram uso real sem precisar de fala",
+    "Linguagem de meme ('eu: ...') parece conteúdo orgânico",
+    "Nail art com contraste forte (xadrez preto e branco) chama atenção no feed",
+    "Produção barata: fotos de celular + um loop de mão"
+  ],
+  "pontosFracos": [
+    "Não há progressão narrativa: o vídeo é um loop de ~4s repetido, quem fica até o fim não ganha informação nova",
+    "Sem áudio nem pessoa/rosto, a conexão emocional é baixa",
+    "Há inconsistência: o vídeo diz 7 dias e a legenda 10 dias ou mais",
+    "O botão falso 'Descubra como funciona' promete explicação, mas o vídeo não mostra a aplicação",
+    "O valor do cupom não é informado",
+    "Na Biblioteca, o anúncio está com baixo volume de impressões (<100) e só 8 dias no ar: ainda não há sinal de que performa"
+  ],
+  "nota": 6.5,
+  "justificativaNota": "O gancho de objeção com prova em linha do tempo é forte e fácil de replicar, e a estética UGC está certa. Por outro lado, o vídeo é praticamente estático, não tem progressão e o anúncio ainda não mostra sinais de performance (pouca veiculação, <100 impressões). Vale como referência de estrutura de prova, não como vencedor comprovado.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Estrutura 'pergunta-objeção + prova no mesmo frame': colocar em lettering a dúvida real da cliente de app de domicílio e responder com imagem",
+      "Linha do tempo em grade ('antes / chegada / durante / depois', ou 'dia 1 / dia 3 / dia 5') como forma de mostrar resultado ou rotina de forma escaneável",
+      "Formato meme 'eu: ...' para soar como post da cliente, não da marca",
+      "Contexto do dia a dia nas fotos (café, notebook, academia, criança) para provar que o serviço cabe na rotina corrida",
+      "Close de mão com contraste alto para o scroll, e um movimento simples de mão (girar e mostrar) que passa a sensação de real",
+      "Botão falso de CTA dentro da arte com verbo de curiosidade"
+    ],
+    "oQueEvitar": [
+      "Prometer durabilidade em dias ('dura 7 dias', '10 dias ou mais') sem garantia operacional: a duração depende do serviço (esmaltação comum x gel) e da cliente",
+      "Vender a manicure da Bluma como produto 'faça você mesma': a vantagem da Bluma é ter uma profissional que vai até a casa",
+      "Loop repetido sem informação nova: a partir de 3s, cada cena precisa acrescentar algo",
+      "Afirmações vagas de origem/autoridade ('o mesmo usado na Europa') que não podem ser comprovadas",
+      "Inconsistência entre arte e legenda (números diferentes)",
+      "Tom de varejo agressivo ('Corre!', 'shop now!'): a Bluma é acolhedora e sofisticada",
+      "Copiar a estética exata (xadrez + carinhas, mármore + grade de 3 fotos com os mesmos rótulos)"
+    ],
+    "adaptacaoBluma": "Trocar a objeção 'adesivo dura?' pelas objeções reais de quem nunca usou beleza em domicílio: 'Manicure em casa é tão boa quanto no salão?', 'Dá pra fazer unha no meio do home office?', 'E a bagunça/higiene?'. Trocar o 'diário de dias' por um 'diário do agendamento' em grade: 1) agendei em 3 toques (tela do app), 2) a profissional chegou (porta/kit higienizado), 3) fiz a unha sem largar o notebook/café, 4) o resultado. Embaixo, o mesmo recurso do loop: close da mão finalizada girando sobre uma superfície bonita da casa da cliente (sofá, mesa de trabalho). Lettering no formato 'eu: ...' ('eu: fazendo a unha entre duas reuniões sem sair de casa'). Fechar com a oferta real da Bluma: 30% off no primeiro agendamento, CTA para baixar o app. A mesma estrutura serve para o spa dos pés ('dá pra relaxar de verdade em casa?') e para a massagem. Se quiserem usar a durabilidade, só com depoimento real de cliente ('a minha durou X dias') e sem transformar isso em promessa da marca.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho (objeção + prova em grade)",
+        "visual": "Tela dividida. Topo: grade com 3 mini-cenas reais da cliente: celular com o app aberto, porta abrindo com a profissional chegando com o kit, mão apoiada ao lado do notebook. Embaixo: close da mão com as unhas finalizadas sobre a mesa de trabalho.",
+        "fala": "(opcional, voz em off natural) Manicure em casa fica igual de salão?",
+        "textoNaTela": "agendei | ela chegou | entre reuniões / Manicure em casa fica bonita mesmo? / eu: fiz a unha sem sair do home office 💅"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:05",
+        "funcao": "Demonstração",
+        "visual": "A parte de baixo vira vídeo: as mãos da profissional finalizando a última unha enquanto a cliente segura o café com a outra mão. Câmera de celular, luz natural.",
+        "fala": "Ela veio até aqui, montou tudo em cinco minutos e eu nem saí da call.",
+        "textoNaTela": "a profissional vem até você"
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:08",
+        "funcao": "Resultado (loop de mão)",
+        "visual": "Close: a cliente gira a mão e mostra as unhas prontas, brilho, cutícula feita. Depois mostra a outra mão.",
+        "fala": "Olha como ficou.",
+        "textoNaTela": "resultado de salão, no seu sofá ✨"
+      },
+      {
+        "inicio": "00:08",
+        "fim": "00:10",
+        "funcao": "Facilidade / produto",
+        "visual": "Tela do app Bluma: escolhe o serviço, o horário e confirma (3 toques visíveis).",
+        "fala": "E agendar foi em três toques.",
+        "textoNaTela": "agende em 3 toques"
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:12",
+        "funcao": "Oferta + CTA",
+        "visual": "Volta para o close da mão finalizada segurando o celular com o app aberto. Logo Bluma.",
+        "fala": "Primeira vez tem 30% off.",
+        "textoNaTela": "30% off no seu primeiro agendamento / [botão] Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Manicure em casa é bom mesmo?\" / eu: [close da unha pronta sem sair do home office]",
+      "\"Dá pra fazer spa dos pés numa terça às 19h?\" / eu: de pé pro alto no meu sofá 🫶",
+      "dia de semana corrido: 9h call | 12h almoço | 18h manicure na sala de casa",
+      "\"Massagem em casa relaxa igual a spa?\" / eu: dormi antes da profissional fechar a maca",
+      "\"Quanto tempo eu perco indo ao salão?\" vs. \"Quanto tempo eu perdi hoje: zero\""
+    ],
+    "headlinesSugeridas": [
+      "Unha de salão, sem sair de casa 💅",
+      "Sua manicure chega até você, entre uma reunião e outra",
+      "Spa dos pés no seu sofá: agende em 3 toques",
+      "A beleza vai até você, com 30% off no primeiro agendamento",
+      "Eu achava que não dava tempo. Deu, e eu nem saí de casa."
+    ],
+    "briefingCaptacao": "Elenco: uma cliente real ou criadora UGC de 28 a 40 anos, com cara de rotina corrida (look de home office), e uma profissional Bluma de uniforme, com o kit à vista (passa ideia de higiene e profissionalismo). Locação: apartamento real e bem iluminado, com mesa de trabalho com notebook e café, sofá e porta de entrada. Captação: celular na vertical 9:16, luz natural de janela, sem estabilizador cinematográfico (precisa parecer orgânico). Planos obrigatórios: (1) a tela do app sendo usada, com 3 toques visíveis; (2) a porta abrindo e a profissional chegando; (3) as mãos da profissional trabalhando, em close lateral; (4) a cliente fazendo outra coisa ao mesmo tempo (digitando, segurando a caneca); (5) close da mão finalizada girando devagar, gravado 3 a 4 vezes com fundos diferentes (mesa, sofá, contra a janela). Fotos still de cada etapa para a grade do topo. Nail art: escolher uma cor com contraste com o fundo (vermelho, chocolate ou francesinha com detalhe) para segurar o scroll. Ritmo: 10 a 15s, corte a cada 2 a 3s, letterings curtos em fonte sem serifa branca com caixa escura, e o botão de CTA desenhado na arte. Gerar duas versões: uma só com lettering (assistida sem som) e outra com voz em off espontânea da cliente."
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "resumo": "Spa de bairro (Perdizes, SP) vende o \"Vale SPA\" como presente de Natal, com a promessa de um \"presente em dobro\" (um brinde extra na compra do voucher) e a conveniência de comprar sem sair de casa, via WhatsApp. O vídeo é uma montagem curta e sem áudio falado: cenas de ambiente do spa, árvore de Natal, caixa de presente e massagem, com partículas de \"neve/brilho\" e legendas curtas em sequência.",
+  "categorias": [
+    "oferta",
+    "institucional",
+    "servico-sendo-feito"
+  ],
+  "relevanciaParaBluma": 6,
+  "formato": "Montagem institucional/sazonal vertical (9:16): clipes curtos de ambiente e serviço com overlay de brilhos/neve, texto na tela em frases quebradas e assinatura de logo no final. Sem narração (a transcrição não registra fala; se houver trilha musical, ela não aparece nos dados).",
+  "duracao": "16,3s",
+  "gancho": {
+    "texto": "00:00 tela totalmente preta; por volta de 00:01–00:02 aparece \"VALE SPA\" em tipografia caligráfica/serifada sobre fundo desfocado do spa, com brilhos dourados.",
+    "tipo": "Oferta direta / nomeação do produto (sem pergunta nem dor)",
+    "porQueFunciona": "Funciona parcialmente: o lettering elegante com brilhos passa sofisticação e a ideia de presente, e \"Vale SPA\" diz na hora o que está sendo vendido para quem já está procurando presente de Natal. Mas o primeiro frame preto desperdiça o segundo mais valioso do Reels, e não existe tensão nem pergunta que segure quem não está pensando em presente. É um gancho que serve a quem já tem a intenção de comprar, não para atrair público frio."
+  },
+  "estruturaNarrativa": "Sequência de oferta em frases quebradas (uma frase da copy por cena), mais ou menos AIDA comprimido: Atenção (Vale SPA) → Interesse (garanta / surpreenda no presente) → Desejo (além de ganhar uma surpresa especial) → Facilitador (sem sair de casa) → Assinatura da marca. O CTA explícito fica na legenda do anúncio e no botão de WhatsApp, não no vídeo.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:01",
+      "funcao": "Abertura (frame morto)",
+      "visual": "Tela totalmente preta.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:01",
+      "fim": "00:03",
+      "funcao": "Gancho / nomeação da oferta",
+      "visual": "Fundo desfocado do interior do spa (tons escuros e arroxeados, um arco amarelo que parece ser de um equipamento ou luminária) coberto de partículas douradas de brilho.",
+      "fala": "",
+      "textoNaTela": "VALE SPA"
+    },
+    {
+      "inicio": "00:03",
+      "fim": "00:05",
+      "funcao": "Chamada / contexto natalino",
+      "visual": "Recepção do spa com árvore de Natal decorada (bolas vermelhas e laços brancos). Uma mão entrega um envelope/caixa azul-claro com laço dourado para outra mão, simulando a entrega do vale. TV ao fundo e neve digital caindo.",
+      "fala": "",
+      "textoNaTela": "Garanta seu Vale SPA"
+    },
+    {
+      "inicio": "00:05",
+      "fim": "00:07",
+      "funcao": "Demonstração do serviço / benefício emocional",
+      "visual": "Close de massagem nas costas: mãos de terapeuta (uniforme verde-claro) sobre as costas da cliente, luz baixa esverdeada, com partículas de brilho.",
+      "fala": "",
+      "textoNaTela": "E surpreenda no presente de fim de ano"
+    },
+    {
+      "inicio": "00:07",
+      "fim": "00:11",
+      "funcao": "Oferta / bônus (presente em dobro)",
+      "visual": "Mesa de madeira com mini árvore de Natal, envelope branco com laço dourado e logo Lavih, caixa de produto (aparentemente um kit ou difusor numa caixa verde) e sacola de presente com papel de seda dourado. Câmera quase parada, com leve movimento e neve digital. O texto vai aparecendo palavra a palavra.",
+      "fala": "",
+      "textoNaTela": "além de ganhar"
+    },
+    {
+      "inicio": "00:11",
+      "fim": "00:13",
+      "funcao": "Oferta / curiosidade sobre o bônus",
+      "visual": "Parede ripada com o logo dourado LAVIH SPA ao fundo e, em primeiro plano e desfocada, a cliente deitada na maca recebendo massagem. Luz quente e baixa.",
+      "fala": "",
+      "textoNaTela": "uma surpresa especial"
+    },
+    {
+      "inicio": "00:13",
+      "fim": "00:15",
+      "funcao": "Quebra de objeção / conveniência",
+      "visual": "Plano bem desfocado do spa (arco amarelo e uma mão em primeiro plano), com bokeh de partículas.",
+      "fala": "",
+      "textoNaTela": "Sem sair de casa"
+    },
+    {
+      "inicio": "00:15",
+      "fim": "00:16",
+      "funcao": "Assinatura da marca",
+      "visual": "Fundo preto com o logo de flor de lótus em linha branca.",
+      "fala": "",
+      "textoNaTela": "LAVIH SPA PERDIZES"
+    }
+  ],
+  "copy": {
+    "angulo": "Presente de Natal de experiência (vale-spa) com bônus em dobro e compra sem sair de casa.",
+    "dorOuDesejo": "Desejo de dar um presente marcante e afetivo no fim de ano. Dor implícita: falta de tempo e de ideia para presentear, e a correria de shopping em dezembro.",
+    "promessa": "Ao comprar o Vale SPA, você presenteia com cuidado e bem-estar e ainda ganha um presente especial em dobro, resolvendo tudo pelo WhatsApp.",
+    "oferta": "Bônus na compra do voucher: \"você ganha um presente especial em dobro\" (o brinde não é especificado, aparentemente um kit de produtos). Não há desconto nem preço explícito.",
+    "cta": "\"Chame a gente e garanta seu Vale SPA!\" e botão \"Enviar mensagem pelo WhatsApp\". No vídeo: \"Garanta seu Vale SPA\".",
+    "gatilhos": [
+      "Sazonalidade/urgência implícita: \"🎄 Neste Natal, presenteie em dobro\"",
+      "Bônus/reciprocidade: \"você ganha um presente especial em dobro\"",
+      "Curiosidade: \"além de ganhar uma surpresa especial\" (não revela o que é)",
+      "Conveniência: \"você resolve tudo sem sair de casa!\"",
+      "Emoção/afeto: \"presenteie com experiências, cuidado e bem-estar ❤️\"",
+      "Exclusividade/sofisticação visual: lettering caligráfico, dourado e brilhos"
+    ],
+    "tomDeVoz": "Afetivo, elegante e festivo, com emojis natalinos (🎄🎁❤️) e linguagem simples de comércio local. Nada agressivo.",
+    "objecoesQuebradas": [
+      "\"Não tenho tempo de ir comprar presente\" → resolve sem sair de casa",
+      "\"Não sei o que dar\" → experiência de bem-estar como presente que agrada",
+      "\"Vale a pena o preço?\" → bônus em dobro aumenta o valor percebido"
+    ],
+    "palavrasChave": [
+      "Vale SPA",
+      "Natal",
+      "presenteie em dobro",
+      "surpresa especial",
+      "sem sair de casa",
+      "voucher",
+      "experiência",
+      "cuidado e bem-estar"
+    ]
+  },
+  "publicoProvavel": "Moradores de Perdizes e arredores (zona oeste de SP), sobretudo mulheres de 25 a 55 anos e parceiros(as) procurando presente de Natal para esposa, mãe, amiga ou colaboradora, com interesse em spa, massagem e bem-estar. O público tende a ser local, porque o CTA de WhatsApp sugere segmentação por raio.",
+  "pontosFortes": [
+    "Oferta sazonal clara e oportuna (Vale SPA no Natal), que transforma serviço em produto presenteável",
+    "Bônus em dobro aumenta o valor percebido sem reduzir o preço",
+    "\"Sem sair de casa\" ataca a fricção de comprar presente em dezembro",
+    "Estética coerente (dourado, brilho, neve, luz baixa) que comunica sofisticação e clima de fim de ano",
+    "Copy curta, em frases quebradas, legível sem som",
+    "Mostra o tangível: envelope com laço e kit de produtos, ou seja, o presente que a pessoa vai entregar"
+  ],
+  "pontosFracos": [
+    "O primeiro frame é preto, o que desperdiça o gancho e pode derrubar a retenção nos 3 primeiros segundos",
+    "Imagens muito escuras, desfocadas e com excesso de partículas: o serviço quase não aparece com nitidez",
+    "A \"surpresa especial\" nunca é revelada nem mostrada com clareza, e o brinde fica vago",
+    "Não há pessoa falando, rosto, reação de quem recebe o presente nem prova social",
+    "O vídeo não mostra preço, prazo nem CTA final, só o logo; a ação depende da legenda",
+    "Pouca diferenciação: é a estrutura padrão de \"vale-presente de Natal\" de qualquer spa"
+  ],
+  "nota": 5,
+  "justificativaNota": "A oferta é certa para a época e a estrutura é simples e fácil de replicar, por isso vale como referência de ângulo sazonal. A execução é fraca: abre com frame preto, as imagens são escuras e desfocadas, o bônus fica vago e não há gente nem emoção de quem recebe o presente. Por estar há só 3 dias no ar, ainda não dá para inferir se o anúncio está performando.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Transformar o serviço num produto presenteável de fim de ano (ex.: um vale-presente ou crédito de presente na Bluma, se o app tiver ou puder criar esse recurso)",
+      "Copy em frases curtas que entram uma por cena, legível sem som",
+      "Mostrar o objeto do presente (cartão ou envelope com laço, ou a tela do app com o presente) para tornar tangível algo que é serviço",
+      "O ângulo \"resolve sem sair de casa\", que na Bluma vale em dobro: comprar e receber o serviço sem sair de casa",
+      "Clima sazonal leve (luzes, laço, tons dourados) como camada visual sobre cenas de serviço reais"
+    ],
+    "oQueEvitar": [
+      "Abrir com tela preta ou logo: o primeiro frame precisa ter gente, mãos ou a ação do serviço",
+      "Imagens escuras e desfocadas com excesso de efeito de partículas, que escondem o serviço",
+      "Prometer \"surpresa\" ou \"presente em dobro\" sem dizer o que é, ou anunciar um bônus que a Bluma não tenha estruturado",
+      "Terminar só com o logo: feche com o app na tela e um CTA claro de baixar e agendar",
+      "Prometer vale-presente, prazo de entrega ou disponibilidade em datas específicas (24/12, 31/12) sem confirmar a operação"
+    ],
+    "adaptacaoBluma": "Na Bluma, o ângulo de presente de Natal ganha uma camada que o spa físico não tem: quem recebe também não precisa sair de casa, porque a profissional vai até ela. A ideia central é \"o presente que chega na porta dela\". Caminhos: (1) se a Bluma tiver ou puder lançar vale-presente/crédito no app, a mecânica é dar de presente uma manicure, um spa dos pés ou uma massagem em casa; (2) se não tiver, adaptar para autopresente de fim de ano (\"o presente que você se dá em dezembro\", \"chegar linda nas festas sem enfrentar salão lotado\") com a oferta real em uso, 30% off no primeiro agendamento. A vantagem prática é forte: dezembro tem salão lotado, trânsito e agenda cheia, e a Bluma resolve unha e massagem em casa antes da ceia. Visual: substituir a neve digital por luz natural de casa, árvore de Natal ao fundo e a profissional tocando a campainha, mantendo o tom acolhedor e sofisticado.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho (chegada em casa)",
+        "visual": "Plano de dentro da casa: porta abrindo e a profissional Bluma chegando com a maleta. Árvore de Natal desfocada ao fundo.",
+        "fala": "",
+        "textoNaTela": "Dezembro chegou. O salão tá lotado?"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:05",
+        "funcao": "Problema / contraste",
+        "visual": "Corte rápido: celular na mão da cliente mostrando agenda cheia de confraternizações, depois ela no sofá com cara de cansada.",
+        "fala": "",
+        "textoNaTela": "Agenda cheia, zero tempo pra você"
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:09",
+        "funcao": "Solução / demonstração do serviço",
+        "visual": "Close nítido e bem iluminado: manicure fazendo a unha na sala, esmalte vermelho ou dourado. Corte para spa dos pés com bacia e toalha, e para a cliente relaxando com uma caneca na mão.",
+        "fala": "",
+        "textoNaTela": "A Bluma leva manicure, spa dos pés e massagem até a sua casa"
+      },
+      {
+        "inicio": "00:09",
+        "fim": "00:12",
+        "funcao": "Conveniência / app",
+        "visual": "Tela do app em close: 3 toques e o agendamento confirmado. A mão da cliente com a unha pronta segura o celular.",
+        "fala": "",
+        "textoNaTela": "Agende em 3 toques"
+      },
+      {
+        "inicio": "00:12",
+        "fim": "00:14",
+        "funcao": "Resultado emocional",
+        "visual": "Cliente pronta para a ceia mostrando as unhas perto da árvore, sorrindo, sem pose de estúdio.",
+        "fala": "",
+        "textoNaTela": "Pronta pras festas sem sair de casa"
+      },
+      {
+        "inicio": "00:14",
+        "fim": "00:16",
+        "funcao": "Oferta + CTA",
+        "visual": "Logo Bluma sobre a cena da casa (não em tela preta), com o botão do app ou a loja de apps.",
+        "fala": "",
+        "textoNaTela": "30% off no seu primeiro agendamento. Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"O presente que toca a campainha dela\" (profissional chegando na porta, laço na maleta)",
+      "\"Unha feita pra ceia sem pisar no shopping em dezembro\"",
+      "\"Ela vai amar e nem vai precisar sair de casa\" (mão entregando o celular com a tela do presente, se houver vale-presente)",
+      "\"POV: você riscou o salão da sua lista de dezembro\" (UGC selfie na sala com a manicure trabalhando ao fundo)",
+      "\"3 toques no app e o spa vem até você antes do Natal\""
+    ],
+    "headlinesSugeridas": [
+      "Neste fim de ano, a beleza vai até você",
+      "Seu spa em casa, pronto pras festas",
+      "Pronta pra ceia sem sair de casa: agende em 3 toques",
+      "Dezembro corrido? A Bluma vai até a sua casa",
+      "Comece o ano se cuidando: 30% off no primeiro agendamento"
+    ],
+    "briefingCaptacao": "Elenco: uma cliente de 30 a 45 anos em casa, com roupa confortável e arrumada, e uma profissional Bluma uniformizada com maleta. Locação: apartamento real com luz natural, árvore de Natal ou luzinhas discretas ao fundo, sem exagero de decoração. Enquadramentos: vertical 9:16; abrir com plano da porta e a chegada (ação no primeiro frame, nunca tela preta); closes nítidos de mãos e unhas e do spa dos pés; um plano médio da cliente relaxando; close da tela do app gravado ou em screen recording. Duração de 15 a 20s, com cortes a cada 1,5–2,5s e texto curto em cada cena (uma ideia por cena, fonte legível, no centro da área segura). Ritmo crescente até o resultado (unhas prontas perto da árvore). Áudio opcional: trilha suave e festiva, e o vídeo precisa funcionar no mudo. Gravar também uma versão UGC no celular, com a cliente falando para a câmera enquanto a manicure trabalha, para testar contra a versão produzida. Usar o efeito de brilho com moderação e nunca por cima do serviço. Confirmar antes de veicular se existe vale-presente no app e se há disponibilidade de agenda para as datas citadas."
+  }
+}

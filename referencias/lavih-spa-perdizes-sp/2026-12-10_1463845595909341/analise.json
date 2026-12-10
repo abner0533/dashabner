@@ -1,0 +1,256 @@
+{
+  "resumo": "Vídeo vertical do Lavih Spa (Perdizes, SP) que vende limpeza de pele com gancho sazonal de fim de ano. O roteiro mostra o protocolo em 6 passos numerados (limpeza, esfoliação, ozonioterapia, extração, alta frequência e LED), sempre com o logo do spa ao fundo, e fecha com uma cena de relaxamento, a frase \"Tudo isso está a um clique de você!\" e a assinatura da marca. A conversão vai para o WhatsApp com uma \"condição especial de fim de ano\" que o anúncio não detalha.",
+  "categorias": [
+    "servico-sendo-feito",
+    "oferta",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 8,
+  "formato": "Demonstração do serviço sendo feito em passos numerados, com lettering. Filmado no celular dentro do spa, em plano fechado no rosto e sem fala nem locução.",
+  "duracao": "28,4s",
+  "gancho": {
+    "texto": "00:00–00:03: cliente deitada na maca, olhos fechados, faixa no cabelo, com o logo dourado LAVIH SPA na parede. Aos ~2s entra o lettering \"Que tal renovar sua pele antes do fim de ano?\" (\"renovar sua\" em itálico). Não há fala.",
+    "tipo": "Pergunta com gatilho sazonal (data comemorativa) somada a um visual de relaxamento",
+    "porQueFunciona": "Pega um desejo concreto e com prazo: estar bonita nas festas. A imagem de alguém relaxado já entrega a sensação antes de qualquer explicação. O problema é que o frame 00:00 vem sem texto. O lettering só aparece por volta de 1,5–2s, e isso custa retenção no primeiro segundo."
+  },
+  "estruturaNarrativa": "Pergunta e desejo sazonal → demonstração em lista de passos (1 a 6) → recompensa (relaxamento) → CTA de conveniência (\"a um clique\") → assinatura da marca. É uma variação de AIDA em que o \"Interesse\" e o \"Desejo\" vêm do volume de etapas, que passa a sensação de serviço completo e de valor.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:03",
+      "funcao": "Gancho",
+      "visual": "Plano lateral da cliente deitada na maca, olhos fechados, faixa preta no cabelo e toalha no colo. Ao fundo, parede ripada de madeira com o logo dourado LAVIH SPA. Leve movimento de câmera.",
+      "fala": "",
+      "textoNaTela": "Que tal renovar sua pele antes do fim de ano?"
+    },
+    {
+      "inicio": "00:03",
+      "fim": "00:07",
+      "funcao": "Demonstração (passo 1)",
+      "visual": "Close no rosto. Mãos de luva aplicam espuma com pincéis/esponjas rosa nas bochechas.",
+      "fala": "",
+      "textoNaTela": "1° Passo: Limpeza"
+    },
+    {
+      "inicio": "00:07",
+      "fim": "00:09",
+      "funcao": "Demonstração (passo 2)",
+      "visual": "Mão de luva espalha o esfoliante no rosto enquanto a outra mão segura o produto.",
+      "fala": "",
+      "textoNaTela": "2° Passo: Esfoliação"
+    },
+    {
+      "inicio": "00:09",
+      "fim": "00:15",
+      "funcao": "Demonstração (passo 3)",
+      "visual": "Profissional coloca uma máscara de tecido no rosto, com o logo ao fundo. Depois aparece vapor/ozônio saindo sobre a máscara, em plano lateral.",
+      "fala": "",
+      "textoNaTela": "3° Passo: Ozonioterapia"
+    },
+    {
+      "inicio": "00:15",
+      "fim": "00:17",
+      "funcao": "Demonstração (passo 4)",
+      "visual": "Close bem fechado na testa e no nariz. Mãos de luva fazem extração manual. Uma luz verde de equipamento aparece no rosto.",
+      "fala": "",
+      "textoNaTela": "4° Passo: Extração Manual"
+    },
+    {
+      "inicio": "00:17",
+      "fim": "00:21",
+      "funcao": "Demonstração (passo 5)",
+      "visual": "Eletrodo de vidro de alta frequência com brilho laranja/rosa passando na testa. Plano lateral próximo.",
+      "fala": "",
+      "textoNaTela": "5° Passo: Alta Frequência"
+    },
+    {
+      "inicio": "00:21",
+      "fim": "00:23",
+      "funcao": "Demonstração (passo 6) e clímax visual",
+      "visual": "Máscara de LED branca acesa em luz vermelha/rosa sobre o rosto, com o logo LAVIH ao fundo. É o plano mais 'tecnológico' e colorido do vídeo.",
+      "fala": "",
+      "textoNaTela": "6° Passo: Hidratação com LED"
+    },
+    {
+      "inicio": "00:23",
+      "fim": "00:26",
+      "funcao": "Recompensa/ambiente e CTA",
+      "visual": "Duas clientes deitadas em macas lado a lado, cobertas com manta e de máscara facial (verde em primeiro plano, desfocada), com o logo na parede. Clima calmo de spa.",
+      "fala": "",
+      "textoNaTela": "Tudo isso está a um clique de você!"
+    },
+    {
+      "inicio": "00:26",
+      "fim": "00:28",
+      "funcao": "Assinatura de marca",
+      "visual": "Mesma cena escurecida, com o logo branco (flor de lótus) sobreposto no centro.",
+      "fala": "",
+      "textoNaTela": "LAVIH SPA PERDIZES"
+    }
+  ],
+  "copy": {
+    "angulo": "Autocuidado sazonal: chegar às festas com a pele renovada, sustentado por um protocolo completo e técnico (6 etapas).",
+    "dorOuDesejo": "Desejo de estar bonita e com a pele 'limpa, renovada e radiante' nas festas de fim de ano. Por baixo, o desejo de reservar um momento só para si.",
+    "promessa": "Pele limpa, renovada e radiante para celebrar as festas.",
+    "oferta": "\"Condição especial de fim de ano\", sem valor, percentual ou prazo informados.",
+    "cta": "Na tela: \"Tudo isso está a um clique de você!\". Na copy: \"📲 Chame no WhatsApp e garanta seu horário! ❤️\". Botão: \"Enviar mensagem pelo WhatsApp\".",
+    "gatilhos": [
+      "Sazonalidade/urgência: \"As festas de fim de ano estão chegando!\"",
+      "Pergunta de autoavaliação: \"Sua pele está pronta?\"",
+      "Autoridade/valor percebido pelo volume de etapas: \"1° Passo… 6° Passo: Hidratação com LED\"",
+      "Tecnologia como prova: \"Ozonioterapia\", \"Alta Frequência\", \"LED\"",
+      "Escassez leve: \"garanta seu horário\"",
+      "Facilidade: \"Tudo isso está a um clique de você!\"",
+      "Autocuidado/merecimento: \"reservar um momento para cuidar de você\""
+    ],
+    "tomDeVoz": "Acolhedor e convidativo, com estética premium (tipografia serifada, tons de madeira e dourado). Usa emojis afetivos (✨🧖🏻‍♀️❤️) e não é agressivo.",
+    "objecoesQuebradas": [
+      "\"É só uma limpeza básica?\": os 6 passos mostram que o serviço é completo",
+      "\"É higiênico/profissional?\": luvas, touca descartável e aparelhos à vista",
+      "\"É difícil agendar?\": \"a um clique\" e WhatsApp direto"
+    ],
+    "palavrasChave": [
+      "limpeza de pele",
+      "fim de ano",
+      "festas",
+      "renovar",
+      "pele radiante",
+      "passo a passo",
+      "ozonioterapia",
+      "alta frequência",
+      "LED",
+      "um clique",
+      "WhatsApp",
+      "condição especial"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 25 a 50 anos que moram perto de Perdizes/Zona Oeste de SP, com interesse em estética facial e skincare, e que estão se preparando para as confraternizações e festas de dezembro.",
+  "pontosFortes": [
+    "A estrutura numerada de passos prende até o fim, porque a pessoa quer ver o próximo passo, e ainda mostra valor sem precisar de locução",
+    "O gancho sazonal é oportuno e tem prazo natural (festas)",
+    "Visual ASMR/sensorial (espuma, vapor, LED aceso) que funciona sem som",
+    "Lettering serifado e consistente, coerente com o posicionamento premium",
+    "O CTA 'a um clique' amarra conveniência ao fim do vídeo",
+    "O logo aparece em quase todos os planos, o que dá reconhecimento de marca sem precisar de cartela"
+  ],
+  "pontosFracos": [
+    "O frame 00:00 não tem texto. O gancho só aparece por volta de 2s",
+    "Não tem rosto falando, depoimento nem antes/depois. Falta prova de resultado",
+    "A oferta é vaga ('condição especial') e não há preço nem benefício concreto",
+    "A extração em close extremo pode incomodar uma parte do público",
+    "Os 6 passos com cortes de ~2–5s ficam um pouco longos para quem rola rápido; os passos 1 e 3 se arrastam",
+    "O CTA 'a um clique' não bate com o destino real (conversa no WhatsApp)",
+    "Está no ar há apenas 8h, então ainda não há sinal de performance"
+  ],
+  "nota": 7,
+  "justificativaNota": "É uma estrutura simples, barata de produzir e muito replicável (passo a passo numerado + gancho sazonal + CTA de conveniência), com boa estética e que funciona sem som. Perde pontos pelo gancho que demora a aparecer, pela falta de prova social ou de resultado, pela oferta vaga e por ainda não ter tempo de veiculação que indique performance.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "A mecânica de 'protocolo em passos numerados' com lettering curto, que transforma o serviço em ritual e aumenta o valor percebido",
+      "Gancho sazonal com pergunta de autoavaliação ('você está pronta para…?') atrelado às festas",
+      "Planos fechados e sensoriais (espuma, água, toalha quente, esmalte sendo aplicado) que funcionam no mudo",
+      "Fechar com uma cena de recompensa (a cliente relaxada) antes do CTA",
+      "Um CTA de facilidade que resume todo o vídeo ('tudo isso…') e conecta com o 'Agende em 3 toques'",
+      "Tipografia serifada elegante e consistente em todos os passos, alinhada ao toque sofisticado da Bluma"
+    ],
+    "oQueEvitar": [
+      "Começar sem texto ou sem ação nos primeiros 0,5s: o lettering do gancho tem que estar no frame 1",
+      "Mostrar procedimentos invasivos ou close 'nojinho' (extração)",
+      "Prometer resultados ou serviços que a Bluma não oferece em casa (limpeza de pele, LED e ozonioterapia não constam no portfólio da Bluma)",
+      "Oferta vaga: usar a concreta e já validada ('30% off no primeiro agendamento')",
+      "Gravar tudo em ambiente de clínica: o diferencial da Bluma é a casa da cliente",
+      "Passos longos demais: manter cada etapa em no máximo 2–3s",
+      "Usar o espaço da marca como protagonista: na Bluma o protagonista é o lar e a cliente"
+    ],
+    "adaptacaoBluma": "Transformar o '6 passos no spa' em 'Seu spa dos pés em casa, passo a passo' (ou manicure em casa, passo a passo), começando por um passo que o concorrente não tem: o Passo 0, a profissional chegando na porta. A estrutura fica: gancho sazonal ('Pés prontos para as festas… sem sair de casa?') → 'Passo 1: Ela chega até você' (campainha, profissional com a maleta) → escalda-pés → esfoliação → hidratação/toalha quente → esmaltação → resultado com a cliente relaxada no sofá ou na varanda dela, taça na mão, árvore de Natal ao fundo → CTA 'Tudo isso em 3 toques no app' + '30% off no seu primeiro agendamento'. O ganho em relação à referência é trocar o ambiente de clínica pelo lar, o que reforça 'A beleza vai até você'. O mesmo molde serve para massagem em casa ('Passo 1: a maca montada na sua sala') e para a variação home office ('unha feita entre uma call e outra'). Usar só etapas que as profissionais da Bluma realmente executam.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho",
+        "visual": "Plano detalhe de pés descalços sobre um tapete da sala, com árvore de Natal desfocada ao fundo. Já em movimento no frame 1.",
+        "fala": "",
+        "textoNaTela": "Seus pés estão prontos para as festas?"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:04",
+        "funcao": "Diferencial (delivery)",
+        "visual": "Porta se abrindo por dentro. A profissional Bluma, uniformizada, sorri com a maleta na mão.",
+        "fala": "",
+        "textoNaTela": "Passo 1: a profissional chega até você"
+      },
+      {
+        "inicio": "00:04",
+        "fim": "00:07",
+        "funcao": "Demonstração",
+        "visual": "Bacia com água morna e pétalas/sais. Os pés mergulham em câmera lenta.",
+        "fala": "",
+        "textoNaTela": "Passo 2: escalda-pés"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:10",
+        "funcao": "Demonstração",
+        "visual": "Mãos de luva esfoliando o calcanhar em close, com textura do esfoliante.",
+        "fala": "",
+        "textoNaTela": "Passo 3: esfoliação"
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:13",
+        "funcao": "Demonstração sensorial",
+        "visual": "Toalha quente envolvendo os pés, seguida de massagem com creme.",
+        "fala": "",
+        "textoNaTela": "Passo 4: hidratação + massagem"
+      },
+      {
+        "inicio": "00:13",
+        "fim": "00:16",
+        "funcao": "Demonstração",
+        "visual": "Pincel aplicando esmalte vermelho ou nude em close, com acabamento brilhante.",
+        "fala": "",
+        "textoNaTela": "Passo 5: esmaltação"
+      },
+      {
+        "inicio": "00:16",
+        "fim": "00:20",
+        "funcao": "Recompensa",
+        "visual": "Plano aberto: cliente recostada no sofá de casa, de pijama ou roupão, com chá ou taça, mexendo os dedos dos pés feitos e sorrindo.",
+        "fala": "",
+        "textoNaTela": "Passo 6: relaxar sem sair do sofá"
+      },
+      {
+        "inicio": "00:20",
+        "fim": "00:24",
+        "funcao": "CTA de conveniência",
+        "visual": "Mão da cliente no celular agendando pelo app Bluma (tela real, 3 toques visíveis).",
+        "fala": "",
+        "textoNaTela": "Tudo isso em 3 toques no app"
+      },
+      {
+        "inicio": "00:24",
+        "fim": "00:28",
+        "funcao": "Oferta + assinatura",
+        "visual": "Cartela com o logo Bluma sobre a cena do sofá desfocada.",
+        "fala": "",
+        "textoNaTela": "Bluma — a beleza vai até você | 30% off no seu primeiro agendamento"
+      }
+    ],
+    "ganchosAlternativos": [
+      "Spa dos pés antes da ceia, sem sair de casa?",
+      "6 passos de spa… e nenhum deles é pegar trânsito.",
+      "Passo 1 do meu autocuidado: abrir a porta.",
+      "Fim de ano corrido? Seu spa vem até a sua sala.",
+      "Unha feita entre uma call e outra: o passo a passo."
+    ],
+    "headlinesSugeridas": [
+      "Seu spa em casa, passo a passo",
+      "Pronta para as festas sem sair de casa",
+      "A beleza vai até você: agende em 3 toques",
+      "Spa dos pés em casa com 30% off no primeiro agendamento",
+      "Fim de ano é para você também: a Bluma vai até a sua casa"
+    ],
+    "briefingCaptacao": "Elenco: uma cliente (25–45 anos, visual natural, nada de modelo produzida) e uma profissional Bluma uniformizada. Locação: apartamento real e bem iluminado, de preferência com luz natural lateral e decoração de fim de ano discreta (árvore ou pisca desfocados). Nada de ambiente de clínica. Equipamento: celular na vertical 9:16, 4K/60fps para permitir câmera lenta nas cenas de água e esmalte, e tripé ou gimbal para planos estáveis. Enquadramentos: o primeiro frame já em detalhe e em ação, close nos pés e nas mãos da profissional, um plano aberto na chegada à porta e outro na recompensa no sofá, mais um screen-record real do app (3 toques). Duração alvo de 20–28s, com cada passo durando 2–3s e cortes secos. Lettering serifado elegante, sempre na mesma posição (terço superior, fora da área do Reels), com o texto do gancho presente desde 00:00. Áudio: trilha calma/lo-fi tendendo a chill natalino e sons ASMR (água, toalha, pincel). Pensar para funcionar no mudo. Gravar também versões curtas (15s, com 3 passos) e variações para manicure em casa, massagem em casa e home office."
+  }
+}

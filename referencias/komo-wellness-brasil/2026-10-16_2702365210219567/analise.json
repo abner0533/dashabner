@@ -1,0 +1,292 @@
+{
+  "resumo": "Vídeo UGC de influenciadora (selfie, estilo Stories) vendendo o tratamento capilar de couro cabeludo da KOMO Scalp & Hair Wellness. Ela abre com uma promessa de antes/depois do cabelo, mostra o processo (análise capilar por IA, lavagem, aplicação de ativos, massagem, laser) e encaixa no meio uma oferta de preço (de R$360 por R$188) e a inauguração da unidade Ibirapuera. A legenda reforça a dor (cabelo opaco e poroso), a oferta de inauguração e o CTA 'Agende seu ritual pelo link da bio'.",
+  "categorias": [
+    "servico-sendo-feito",
+    "ugc",
+    "depoimento",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 8,
+  "formato": "UGC de influenciadora/creator em formato 'vlog de experiência' (selfie no espelho + POV deitada no lavatório + takes da profissional trabalhando), com stickers no estilo Stories (lembrete, preço, 'nova unidade'). Vertical 9:16, sem produção de estúdio.",
+  "duracao": "1:32 (92,2s). Fala termina por volta de 1:30; os últimos segundos mostram o kit de produtos.",
+  "gancho": {
+    "texto": "Fala: \"Vem saber como o meu cabelo saiu disso, poroso e completamente sem brilho, pra isso. Olha o brilho desse cabelo.\" Visual: selfie no espelho, ela passando a mão no cabelo opaco (00:00) e, logo depois, jogando o cabelo liso e brilhante no salão (00:05). Não há texto na tela no gancho.",
+    "tipo": "Antes/depois prometido + curiosidade ('vem saber como')",
+    "porQueFunciona": "Entrega o resultado nos 5 primeiros segundos em vez de guardá-lo para o fim: a pessoa vê o 'depois' e fica para entender o 'como'. O 'disso... pra isso' com corte seco é nativo de Reels/TikTok, e o 'vem' em segunda pessoa soa como convite de amiga, não como anúncio. A dor (cabelo poroso, sem brilho) é nomeada logo de cara, o que filtra o público certo."
+  },
+  "estruturaNarrativa": "Antes/depois em loop aberto + demonstração do processo (diagnóstico → tratamento → resultado), com a oferta encaixada no meio do processo e uma segunda notícia (nova unidade) antes do CTA. Na prática é um 'Get Ready With Me' de serviço: gancho de resultado → como funciona → prova técnica (IA) → oferta → experiência sensorial → resultado → novidade/escassez → indicação pessoal.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:05",
+      "funcao": "Gancho (antes)",
+      "visual": "Selfie no espelho, influenciadora de regata branca e bolsa no ombro, mão na raiz do cabelo, que aparece opaco e sem movimento. Fundo neutro bege.",
+      "fala": "Vem saber como o meu cabelo saiu disso, poroso e completamente sem brilho, pra isso.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:05",
+      "fim": "00:07",
+      "funcao": "Gancho (depois / prova visual)",
+      "visual": "Mesmo enquadramento de selfie no espelho, agora dentro do salão (ar-condicionado, relógio, carrinho de produtos). Ela joga o cabelo liso e brilhante.",
+      "fala": "Olha o brilho desse cabelo.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:07",
+      "fim": "00:11",
+      "funcao": "Apresentação / promessa do conteúdo",
+      "visual": "Transição com efeito de luz (flare vermelho/amarelo) para ela deitada no lavatório, olhos fechados, toalha com logo KOMO.",
+      "fala": "Hoje eu vou mostrar pra vocês como funciona o tratamento capilar aqui da KOMO.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:11",
+      "fim": "00:25",
+      "funcao": "Demonstração / autoridade (diagnóstico)",
+      "visual": "Monitor com imagem microscópica do couro cabeludo e fios; ao fundo, painel 'Queda capilar Feminina'. Contagem regressiva de captura ('Filming is complete'). Depois a profissional aponta a tela com o relatório de causas (Excessive Sebum, Weak Barrier Function, Diet & Lifestyle...).",
+      "fala": "Antes de qualquer coisa, cada pessoa passa por uma análise capilar individualizada, que é feita por inteligência artificial, onde através da análise conseguimos observar o que ocorre no couro cabeludo e o que os meus fios estão precisando para ficarem saudáveis.",
+      "textoNaTela": "Telas do software (em inglês) e painel 'Queda capilar Feminina'; sem legenda própria do anúncio."
+    },
+    {
+      "inicio": "00:25",
+      "fim": "00:30",
+      "funcao": "Reação pessoal / problema comprovado",
+      "visual": "Continua na tela do diagnóstico, close no couro cabeludo ressecado.",
+      "fala": "Gente, essa tecnologia é sensacional. Olha só, dá pra ver como o meu couro cabeludo estava super ressecado.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:30",
+      "fim": "00:45",
+      "funcao": "Solução / benefício do tratamento",
+      "visual": "POV selfie dela deitada no lavatório com o cabelo molhado e enrolado; em seguida, close das mãos da profissional (unhas feitas, camiseta KOMO refletida no espelho) puxando o ativo de uma ampola âmbar com o frasco KOMO.",
+      "fala": "No meu diagnóstico, saiu que o tratamento que eu precisava era o de hidratação profunda, onde ele vai repor a água que o couro cabeludo perdeu. Os ativos entram no couro ressecado e devolvem a hidratação na camada certa, sem pesar no comprimento e sem deixar o cabelo oleoso.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:45",
+      "fim": "01:02",
+      "funcao": "Oferta (quebra de padrão no meio)",
+      "visual": "Selfie de roupão; a profissional aplica o ativo com aerógrafo na raiz e depois passa um aparelho com luz vermelha (LED) no couro cabeludo. Aparecem stickers estilo Stories.",
+      "fala": "Ah, e sabe o que eu descobri? Eles estão com uma super promoção para três tratamentos. O spa essencial capilar, detox purificante do couro cabeludo e o hidratação profunda, que antes estava saindo por 360, agora está por 188. Promoção super imperdível.",
+      "textoNaTela": "Sticker 'Reminder: Spa essencial capilar / Detox purificante do couro cabeludo / Hidratação profunda / Okay' (com flor e cerejas) + sticker de caixa de pergunta 'De R$360 por R$188' com estrelas."
+    },
+    {
+      "inicio": "01:02",
+      "fim": "01:13",
+      "funcao": "Experiência sensorial / prova de cuidado",
+      "visual": "POV deitada no lavatório, olhos fechados, expressão relaxada; mãos da profissional fazem massagem no couro cabeludo.",
+      "fala": "O tratamento em si é muito relaxante. A aplicação é lenta, com trabalho manual no couro, que ajuda os ativos a penetrarem e solta a tensão da raiz. O atendimento é impecável e o local é muito acolhedor.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "01:13",
+      "fim": "01:16",
+      "funcao": "Resultado (fechamento do loop do gancho)",
+      "visual": "Selfie com cabelo solto, volumoso e brilhante; ela passa a mão na raiz e dá uma piscadinha.",
+      "fala": "E o meu cabelo que entrou assim, saiu assim.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "01:16",
+      "fim": "01:27",
+      "funcao": "Novidade / escassez + direcionamento para a legenda",
+      "visual": "Fachada da loja KOMO 'Scalp & Hair Wellness' vista da rua, carro em primeiro plano; vitrine com preço promocional.",
+      "fala": "Outra coisa, né, gente? Outra super novidade é que a KOMO está abrindo uma nova unidade lá no Ibirapuera. E um passarinho me contou que eles estão com condições super especiais. Dá uma olhadinha na legenda para saber mais.",
+      "textoNaTela": "Sticker de papel com alfinete: 'Nova unidade 📍Ibirapuera'."
+    },
+    {
+      "inicio": "01:27",
+      "fim": "01:32",
+      "funcao": "CTA / indicação pessoal",
+      "visual": "Kit de produtos KOMO em caixa (máscaras e sérum) com faixa 'Força em Cada Fio'.",
+      "fala": "Fica aqui a minha super indicação para vocês. Beijo!",
+      "textoNaTela": "'Força em Cada Fio' (impresso na embalagem)."
+    }
+  ],
+  "copy": {
+    "angulo": "Cuidado de 'raiz': o problema do cabelo não está no comprimento, está no couro cabeludo, e um diagnóstico tecnológico revela o tratamento certo, vivido como um ritual de spa.",
+    "dorOuDesejo": "Dor: cabelo opaco, poroso, sem brilho e 'a sensação de que nada resolve'. Desejo: cabelo brilhante e saudável + um momento de relaxamento e cuidado personalizado.",
+    "promessa": "Devolver água, conforto e equilíbrio ao couro cabeludo, com resultado visível de brilho ('entrou assim, saiu assim'), sem pesar nem deixar oleoso.",
+    "oferta": "Na legenda: 48% de desconto, por R$188, na Hidratação Profunda, como condição de inauguração da unidade Ibirapuera. No vídeo: três tratamentos (Spa essencial capilar, Detox purificante, Hidratação profunda) de R$360 por R$188. Observação: a legenda fala em 'durante o mês de setembro', mas o anúncio está no ar desde 16/out, o que indica copy desatualizada.",
+    "cta": "Legenda: 'Agende seu ritual pelo link da bio.' Vídeo: 'Dá uma olhadinha na legenda para saber mais' + 'Fica aqui a minha super indicação para vocês.'",
+    "gatilhos": [
+      "Prova visual / antes e depois: 'meu cabelo saiu disso... pra isso' e 'entrou assim, saiu assim'",
+      "Autoridade/tecnologia: 'análise capilar individualizada, que é feita por inteligência artificial'",
+      "Personalização: 'cada pessoa passa por uma análise'; 'no meu diagnóstico, saiu que...'",
+      "Ancoragem de preço: 'antes estava saindo por 360, agora está por 188'",
+      "Novidade/exclusividade: 'outra super novidade... nova unidade lá no Ibirapuera'",
+      "Segredo/fofoca: 'um passarinho me contou que eles estão com condições super especiais'",
+      "Descoberta: 'Ah, e sabe o que eu descobri?'",
+      "Prova social/endosso pessoal: 'Fica aqui a minha super indicação'",
+      "Origem/exotismo: 'Da Ásia para o Brasil' (legenda)",
+      "Urgência temporal: 'Condição especial de inauguração... durante o mês de setembro' (legenda)"
+    ],
+    "tomDeVoz": "Íntimo e entusiasmado, de amiga contando uma descoberta ('gente', 'olha só', 'beijo!'). No vídeo, abusa de superlativos ('super promoção', 'super novidade', 'super indicação'). Na legenda é mais sofisticado e sensorial ('ritual', 'experiência', 'cuidado KOMO').",
+    "objecoesQuebradas": [
+      "'Nada resolve meu cabelo': o diagnóstico mostra a causa real (a raiz)",
+      "'Vai pesar ou deixar oleoso': 'sem pesar no comprimento e sem deixar o cabelo oleoso'",
+      "'É caro': de R$360 por R$188",
+      "'Será que é genérico?': análise individualizada para cada pessoa",
+      "'Vai ser um procedimento chato': 'o tratamento em si é muito relaxante'",
+      "'Como é o lugar/atendimento?': 'atendimento impecável e o local é muito acolhedor'"
+    ],
+    "palavrasChave": [
+      "couro cabeludo",
+      "raiz",
+      "análise capilar",
+      "inteligência artificial",
+      "hidratação profunda",
+      "brilho",
+      "ritual",
+      "spa capilar",
+      "detox",
+      "relaxante",
+      "acolhedor",
+      "nova unidade",
+      "condição especial"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 25 a 45 anos em São Paulo (zona sul: Moema, Ibirapuera, Morumbi), classe A/B, interessadas em skincare/haircare, tendências asiáticas de bem-estar e conteúdo de influenciadoras, com queixas de cabelo opaco, ressecado ou com queda.",
+  "pontosFortes": [
+    "Gancho de antes/depois entregue nos primeiros 5 segundos, com loop aberto que só é fechado em 01:13",
+    "Linguagem 100% nativa de Stories/Reels: selfie no espelho, POV no lavatório, stickers de lembrete e caixa de pergunta",
+    "Mostra o processo inteiro: diagnóstico, aplicação, massagem e resultado, o que tira o medo do desconhecido",
+    "Momento sensorial (olhos fechados, massagem) vende a experiência de spa, não só o resultado técnico",
+    "Oferta inserida como 'descoberta' no meio do vídeo, o que reduz a sensação de anúncio",
+    "Elemento tecnológico (IA, microscópio) diferencia o serviço e gera autoridade",
+    "Mãos e uniforme da profissional aparecem: humaniza a equipe e transmite cuidado",
+    "55 dias no ar sugerem desempenho consistente"
+  ],
+  "pontosFracos": [
+    "Longo demais para mídia paga (1:32); a oferta só aparece aos 46s e boa parte do público não chega lá",
+    "Excesso de 'super' na fala ('super promoção', 'super novidade', 'super indicação') desgasta a credibilidade",
+    "Oferta confusa: o vídeo fala em três tratamentos de R$360 por R$188, a legenda fala em 48% na Hidratação Profunda, e a vitrine parece mostrar outro preço",
+    "Legenda desatualizada ('durante o mês de setembro' em anúncio que estreou em outubro) pode gerar desconfiança ou reclamação",
+    "Telas do software em inglês e informação técnica densa no trecho de 00:11 a 00:30",
+    "Sem legendas (closed caption) do áudio: perde quem assiste sem som",
+    "CTA fraco e indireto ('dá uma olhadinha na legenda'); nada na tela reforça o 'agende'",
+    "O fechamento com o kit de produtos dispersa o foco do serviço"
+  ],
+  "nota": 7.5,
+  "justificativaNota": "É uma estrutura muito sólida de UGC de serviço, com gancho de antes/depois, processo completo, momento sensorial e endosso pessoal, e está no ar há bastante tempo. Perde pontos pela duração excessiva para anúncio, pela oferta mal posicionada e contraditória entre vídeo, legenda e vitrine, pela falta de legendas e pelo CTA fraco. Como referência de formato, é excelente; como peça de conversão, é editável e melhorável.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Gancho de antes/depois com loop aberto: mostrar o 'antes' e um flash do 'depois' nos primeiros 3 a 5 segundos e só fechar o resultado completo no final",
+      "Formato 'vem comigo ver como funciona': creator narrando a própria experiência em selfie, com tom de amiga",
+      "Sequência processo → momento sensorial → resultado: mostrar a profissional trabalhando (mãos, ferramentas) e depois o rosto relaxado de olhos fechados",
+      "Oferta como 'descoberta' ('ah, e sabe o que eu descobri?') com sticker de preço estilo Stories, mas trazida bem mais cedo",
+      "Stickers nativos (lembrete, caixa de pergunta, papel com alfinete) em vez de lettering de agência",
+      "Etapa de 'avaliação personalizada' antes do serviço para gerar autoridade (sem prometer tecnologia que a Bluma não tem)",
+      "Fechamento com endosso pessoal: 'fica a minha indicação'"
+    ],
+    "oQueEvitar": [
+      "Passar de 45 a 60s na versão de mídia paga; fazer cortes de 15s, 30s e 45s",
+      "Deixar a oferta só para depois da metade do vídeo",
+      "Superlativos repetidos ('super' em toda frase); manter o tom acolhedor e sofisticado da Bluma",
+      "Divergência de oferta entre vídeo, legenda e tela: os 30% off do primeiro agendamento devem ser iguais em todos os pontos",
+      "Prometer diagnóstico por IA, resultado clínico ou benefícios terapêuticos que a Bluma não entrega",
+      "Encerrar com um elemento que tira o foco (produto/kit); o final deve ser o app e o agendamento",
+      "Publicar sem legendas da fala"
+    ],
+    "adaptacaoBluma": "Traduzir o 'vlog de tratamento no salão' em 'vlog de spa em casa'. A grande virada da Bluma é que o cenário do vídeo é a casa da cliente: em vez de fachada de loja e lavatório, mostramos o sofá, a varanda, o home office. A estrutura fica assim: (1) gancho de antes/depois dos pés ou das unhas, ou do estado de exaustão para o relaxamento; (2) agendamento em 3 toques no app, gravado na tela do celular, substituindo a 'nova unidade' como novidade; (3) a profissional chegando na porta, o momento delivery que a KOMO não tem; (4) a profissional avaliando as unhas e os pés e perguntando o que a cliente prefere, substituindo o diagnóstico por IA por um atendimento personalizado e real; (5) o momento sensorial (spa dos pés com água morna, massagem nas pernas, olhos fechados no sofá); (6) o resultado; (7) a oferta de 30% off no primeiro agendamento como 'descoberta'; (8) CTA para baixar o app. Funciona para Spa dos pés em casa e para Massagem em casa, e uma versão de Manicure no home office pode usar a mesma estrutura com o gancho 'fiz a unha entre duas reuniões'.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho (antes)",
+        "visual": "Selfie da creator no sofá, de moletom, mostrando os pés cansados/ressecados ou a unha descascada em close; expressão de cansaço.",
+        "fala": "Vem ver como eu saí disso aqui… pra isso, sem sair do sofá.",
+        "textoNaTela": "Spa em casa? Sim 🛋️"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:05",
+        "funcao": "Gancho (flash do depois)",
+        "visual": "Corte seco: mesmo sofá, pés hidratados com esmalte impecável, ela sorrindo e de taça ou chá na mão.",
+        "fala": "Olha isso.",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:10",
+        "funcao": "Conveniência / agendamento",
+        "visual": "Gravação de tela ou do celular por cima do ombro: abre o app Bluma, escolhe Spa dos pés, horário e confirma.",
+        "fala": "Agendei pelo app da Bluma, foi literalmente três toques.",
+        "textoNaTela": "1 toque · 2 toques · 3 toques ✅"
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:14",
+        "funcao": "Chegada (delivery)",
+        "visual": "Ela abre a porta; a profissional da Bluma chega com a maleta, sorri e cumprimenta.",
+        "fala": "E aí a profissional chega aqui em casa.",
+        "textoNaTela": "A beleza vai até você"
+      },
+      {
+        "inicio": "00:14",
+        "fim": "00:20",
+        "funcao": "Personalização / autoridade",
+        "visual": "Close das mãos da profissional organizando o material, avaliando os pés da cliente e mostrando opções de esmalte.",
+        "fala": "Ela olhou meus pés com calma, me perguntou o que eu queria e montou tudo aqui na sala.",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:20",
+        "fim": "00:24",
+        "funcao": "Oferta (como descoberta)",
+        "visual": "POV dos pés entrando na bacia de água morna; sticker estilo Stories aparece.",
+        "fala": "Ah, e se for seu primeiro agendamento, você ganha 30% off.",
+        "textoNaTela": "Sticker: 30% off no seu primeiro agendamento"
+      },
+      {
+        "inicio": "00:24",
+        "fim": "00:32",
+        "funcao": "Momento sensorial",
+        "visual": "Massagem nos pés e panturrilhas; corte para o rosto da cliente recostada no sofá, olhos fechados, luz suave.",
+        "fala": "Gente, isso aqui é muito relaxante. Eu, no meu sofá, de pijama…",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:32",
+        "fim": "00:38",
+        "funcao": "Demonstração / acabamento",
+        "visual": "Esmaltação em close, depois o resultado; a profissional guarda tudo e a sala fica arrumada.",
+        "fala": "E no final ela deixa tudo organizado, nem parece que teve um spa aqui.",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:38",
+        "fim": "00:42",
+        "funcao": "Resultado (fecha o loop)",
+        "visual": "Selfie de pés lado a lado: antes (foto do começo) vs. depois.",
+        "fala": "Meus pés entraram assim… e saíram assim.",
+        "textoNaTela": "Antes ➜ Depois"
+      },
+      {
+        "inicio": "00:42",
+        "fim": "00:47",
+        "funcao": "CTA / indicação pessoal",
+        "visual": "Ela de frente para a câmera, segurando o celular com o app aberto.",
+        "fala": "Fica minha indicação: baixa a Bluma e agenda o seu. Beijo!",
+        "textoNaTela": "Seu spa em casa · Baixe o app Bluma · 30% off no 1º agendamento"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Fiz spa dos pés sem tirar o pijama.\" (selfie no sofá + pés na bacia)",
+      "\"Vem ver como minha unha saiu disso pra isso entre duas reuniões.\" (home office, notebook aberto)",
+      "\"Quanto tempo você perde indo ao salão? Hoje eu perdi zero.\" (porta abrindo, profissional chegando)",
+      "\"POV: você marcou uma massagem e quem foi até lá foi ela.\" (campainha tocando)",
+      "\"Três toques no celular e meu domingo virou spa.\" (tela do app + corte para os pés na água)"
+    ],
+    "headlinesSugeridas": [
+      "Seu spa em casa, agendado em 3 toques",
+      "Entrou cansada, saiu renovada, e nem saiu de casa",
+      "A profissional vem até você. Você só escolhe o horário.",
+      "Primeiro agendamento com 30% off: seu momento de cuidado no seu sofá",
+      "Unha feita entre uma reunião e outra, no seu home office"
+    ],
+    "briefingCaptacao": "Elenco: uma creator ou cliente real de 28 a 40 anos, com perfil de rotina corrida, natural e não 'influencer de vitrine'; e uma profissional Bluma real, uniformizada, com maleta identificada (mãos bem cuidadas aparecem muito). Locação: apartamento real e bem iluminado (sala com sofá, varanda ou mesa de home office), sem cara de estúdio; luz natural de fim de tarde ou abajur quente para o momento sensorial. Enquadramentos: 70% vertical selfie/POV gravado pela própria creator no celular (incluindo pés na bacia e rosto de olhos fechados); 30% takes de apoio feitos por terceiro com celular: chegada na porta, close das mãos da profissional, gravação de tela do app (agendamento real). Grave o 'antes' de verdade, antes do atendimento, com a mesma luz e o mesmo ângulo do 'depois'. Duração: versão principal de 40 a 47s, mais cortes de 15s (gancho → chegada → resultado → oferta/CTA) e de 25s. Ritmo: cortes a cada 2 a 4s, corte seco no antes/depois e trecho sensorial um pouco mais lento (3 a 5s) com som ambiente (água, respiração). Áudio: fala espontânea da creator (sem texto decorado, mas cobrindo os pontos: 3 toques, a profissional vem até você, 30% off no 1º agendamento); legendas embutidas obrigatórias. Stickers no estilo Stories para app/oferta/CTA, na paleta da Bluma. Evitar superlativos em excesso e promessas terapêuticas; a oferta tem de estar idêntica no vídeo, no texto principal e no título."
+  }
+}

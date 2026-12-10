@@ -1,0 +1,45 @@
+{
+  "texto": "Essa é para facilitar sua vida! Cabelo, make, unhas, estética, maçagem e aquele profissional que combina com você na GLAM! Você encontra profissionais perto de você, confere perfis, preços e avaliações antes de escolher! Tá aí o que você queria! Escolha o serviço, o profissional, o horário e onde quer ser atendido! Tudo de um jeito muito mais prático! GLAM! Seu contatinho da beleza, na palma da mão! Baixe o nosso app!",
+  "trechos": [
+    {
+      "inicio": 0.02,
+      "fim": 2.02,
+      "texto": "Essa é para facilitar sua vida!"
+    },
+    {
+      "inicio": 2.02,
+      "fim": 8.02,
+      "texto": "Cabelo, make, unhas, estética, maçagem e aquele profissional que combina com você na GLAM!"
+    },
+    {
+      "inicio": 8.02,
+      "fim": 14.02,
+      "texto": "Você encontra profissionais perto de você, confere perfis, preços e avaliações antes de escolher!"
+    },
+    {
+      "inicio": 14.02,
+      "fim": 16.02,
+      "texto": "Tá aí o que você queria!"
+    },
+    {
+      "inicio": 16.02,
+      "fim": 20.02,
+      "texto": "Escolha o serviço, o profissional, o horário e onde quer ser atendido!"
+    },
+    {
+      "inicio": 20.02,
+      "fim": 22.02,
+      "texto": "Tudo de um jeito muito mais prático!"
+    },
+    {
+      "inicio": 22.02,
+      "fim": 26.02,
+      "texto": "GLAM! Seu contatinho da beleza, na palma da mão!"
+    },
+    {
+      "inicio": 26.02,
+      "fim": 28.02,
+      "texto": "Baixe o nosso app!"
+    }
+  ]
+}

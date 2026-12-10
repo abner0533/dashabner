@@ -1,0 +1,276 @@
+{
+  "resumo": "Vídeo UGC/influenciadora de 2min21s em que uma profissional do mercado financeiro (gancho: \"trabalho no maior banco da América Latina\") conta que não consegue desacelerar até encontrar a KOMO, um espaço de tratamento capilar de inspiração asiática. Ela mostra a jornada completa: diagnóstico do couro cabeludo com câmera/IA, lavatório, massagem, aplicação de produtos, finalização e resultado no espelho. No meio entra a oferta de inauguração (voucher de R$360 por R$188). A copy escrita reforça o ângulo \"rotina cheia, tempo bem aproveitado\" e o diagnóstico personalizado.",
+  "categorias": [
+    "servico-sendo-feito",
+    "ugc",
+    "depoimento",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 8,
+  "formato": "UGC de influenciadora em formato vlog/\"vem comigo\" (POV de experiência), gravado no celular em vertical 9:16, com narração em off conversacional, legendas automáticas em branco, sobreposição pontual do logo \"KOMO Scalp & Hair Wellness\" e selfie no espelho no final.",
+  "duracao": "2:21 (140,8s)",
+  "gancho": {
+    "texto": "Fala: \"Eu trabalho no maior banco da América Latina. Mas eu acho que isso vocês meio que já sabem, né?\" Visual: câmera em movimento por um corredor corporativo, passando pelo logo \"itaú BBA\" na parede. Logo em seguida (00:06-00:12): \"O que vocês não sabem é que eu tenho uma leve dificuldade em desacelerar, sabe?\", com ela digitando no notebook em ambiente de escritório.",
+    "tipo": "Identidade/autoridade + confissão (curiosidade). Abre com um status reconhecível e vira para uma vulnerabilidade com a qual a pessoa se identifica.",
+    "porQueFunciona": "O logo de um banco famoso e a frase \"maior banco da América Latina\" fazem a pessoa parar de rolar por reconhecimento e status. A virada \"o que vocês não sabem...\" abre um loop de curiosidade e já entrega a dor (não conseguir desacelerar) para a persona certa: a mulher de rotina corporativa corrida. Não parece anúncio nos primeiros segundos, parece story de criadora, e isso reduz a rejeição."
+  },
+  "estruturaNarrativa": "Storytelling de transformação em formato \"vem comigo\" (problema pessoal → descoberta → diferencial/mecanismo → oferta no meio → demonstração passo a passo → sensação/resultado → recomendação). É um PAS leve: a dor é rápida (\"dificuldade em desacelerar\"), a solução vira jornada sensorial e a oferta entra como \"ah, e...\" no meio do vídeo, sem quebrar a narrativa.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:06",
+      "funcao": "Gancho (autoridade/identidade)",
+      "visual": "Câmera em movimento por corredor corporativo de madeira clara, passando pelo logo metálico \"itaú BBA\" na parede.",
+      "fala": "Eu trabalho no maior banco da América Latina. Mas eu acho que isso vocês meio que já sabem, né?",
+      "textoNaTela": "Não visível no frame (provavelmente legenda automática)"
+    },
+    {
+      "inicio": "00:06",
+      "fim": "00:12",
+      "funcao": "Problema / dor",
+      "visual": "A criadora (óculos, camiseta preta) digitando no notebook em escritório com janelas de vidro; câmera baixa, apoiada na mesa.",
+      "fala": "O que vocês não sabem é que eu tenho uma leve dificuldade em desacelerar, sabe?",
+      "textoNaTela": "Não visível no frame"
+    },
+    {
+      "inicio": "00:12",
+      "fim": "00:18",
+      "funcao": "Virada / descoberta",
+      "visual": "Corte para ela deitada no lavatório, olhos fechados, coberta com manta; mãos da terapeuta massageando a cabeça.",
+      "fala": "Até que eu encontrei um lugar que me obrigou a fazer isso. Ei, amiga, eu acho que eu encontrei o paraíso.",
+      "textoNaTela": "eu acho que eu encontrei o paraíso"
+    },
+    {
+      "inicio": "00:18",
+      "fim": "00:33",
+      "funcao": "Apresentação da marca + posicionamento",
+      "visual": "Sala de atendimento com TV mostrando material da KOMO; criadora conversando com a especialista; logo grande \"KOMO Scalp & Hair Wellness\" sobreposto.",
+      "fala": "Eu acabei de fazer um tratamento incrível no meu cabelo com direito a tudo que você imaginar. E essa é a KOMO, uma marca com uma proposta inspirada nos cuidados capilares asiáticos, com tecnologia, diagnóstico e técnicas de cuidado com o couro cabeludo.",
+      "textoNaTela": "KOMO Scalp & Hair Wellness / inspirada nos cuidados"
+    },
+    {
+      "inicio": "00:33",
+      "fim": "00:52",
+      "funcao": "Diferencial / mecanismo (diagnóstico com IA)",
+      "visual": "Especialista de máscara examinando o cabelo da criadora sentada; em seguida, monitor mostrando o couro cabeludo ampliado em alta definição, com painel \"Queda de cabelo\" ao fundo.",
+      "fala": "E antes de começar qualquer tratamento, eles fazem um diagnóstico do couro cabeludo por inteligência artificial, amiga. Olha isso, a câmera consegue ampliar e mostrar o meu couro cabeludo em alta definição pra entender exatamente o que ele precisa. Ou seja, aqui o tratamento não é escolhido no chute não, viu? Primeiro eles analisam e só depois definem o protocolo e os produtos.",
+      "textoNaTela": "ampliar e mostrar o meu / primeiro"
+    },
+    {
+      "inicio": "00:52",
+      "fim": "01:08",
+      "funcao": "Oferta (inserida no meio)",
+      "visual": "Ela se deitando no lavatório; massagem facial/cabeça com manta, em ambiente com bancada de produtos.",
+      "fala": "Ah, e como a unidade do shopping Ibirapuera está em inauguração, eles estão com uma mega promoção de lançamento. O voucher de R$360 está saindo por 188,00, amiga.",
+      "textoNaTela": "eles estão com uma mega"
+    },
+    {
+      "inicio": "01:08",
+      "fim": "01:29",
+      "funcao": "Demonstração (tratamento escolhido) + educação",
+      "visual": "Close no rosto relaxado de olhos fechados; aparelho metálico de massagem no couro cabeludo; escova nos cabelos molhados; plano aberto da cabine com espelho iluminado e a terapeuta ao lado.",
+      "fala": "Mas voltando ao foco, no meu caso, o tratamento escolhido foi a hidratação profunda do couro cabeludo. A proposta é fazer uma reposição intensa de hidratação do couro, principalmente pra quando ele está mais ressecadinho, sabe? E uma coisa que eu achei muito interessante é que o cuidado não fica só na aparência do cabelo, né? O foco começa na saúde do couro, que é a base pra um cabelo bonito e saudável.",
+      "textoNaTela": "o tratamento / principalmente pra quando ele tá mais ressecadinho / que é a base pra"
+    },
+    {
+      "inicio": "01:29",
+      "fim": "01:48",
+      "funcao": "Demonstração (etapas do ritual)",
+      "visual": "Aplicação de produto com pincel nas mechas divididas; reflexo no espelho redondo iluminado mostrando a terapeuta e a criadora com o logo KOMO.",
+      "fala": "Primeiro o couro cabeludo é preparado pra receber o tratamento com a higienização e os produtos específicos indicados pro meu diagnóstico. Depois vem uma das minhas partes favoritas, a massagem no couro cabeludo. Além de ser muito relaxante, a KOMO utiliza técnicas manuais inspiradas na medicina tradicional chinesa.",
+      "textoNaTela": "indicados pro meu diagnóstico / a KOMO utiliza técnicas manuais"
+    },
+    {
+      "inicio": "01:48",
+      "fim": "02:05",
+      "funcao": "Emoção / benefício além do serviço",
+      "visual": "Massagem no pescoço e ombros com a criadora sentada, olhos fechados, toalha com bordado KOMO; logo sobreposto.",
+      "fala": "Gente, é muito chique, fala sério. Eu achei muito diferente porque você realmente sente que existe uma personalização do tratamento. E eu desliguei totalmente do mundo aqui de fora, tá? É aquele tipo de tratamento que você vai pensando que veio cuidar do cabelo e percebe que também está cuidando de você.",
+      "textoNaTela": "KOMO Scalp & Hair Wellness / sente que existe uma"
+    },
+    {
+      "inicio": "02:05",
+      "fim": "02:14",
+      "funcao": "Resultado (prova visual)",
+      "visual": "Selfie no espelho redondo iluminado: cabelo escovado, liso e brilhante; ela mexe nos fios para mostrar o movimento. Logo KOMO sobreposto.",
+      "fala": "Depois do tratamento, a sensação foi de um couro cabeludo muito mais leve e confortável, sabe? E meu cabelo ficou com uma sensação diferente, mais solta e com mais movimento.",
+      "textoNaTela": "e percebe / meu cabelo ficou com uma sensação diferente"
+    },
+    {
+      "inicio": "02:14",
+      "fim": "02:21",
+      "funcao": "CTA (recomendação)",
+      "visual": "Continuação da selfie no espelho (frame final não capturado).",
+      "fala": "Então, se você também sente que seu couro cabeludo precisa de mais atenção, eu super recomendo conhecer a KOMO.",
+      "textoNaTela": "Não disponível nos frames"
+    }
+  ],
+  "copy": {
+    "angulo": "Pausa obrigatória para quem não desacelera: o autocuidado como tempo bem aproveitado por mulheres de rotina corporativa, com diagnóstico (\"não é no chute\") como diferencial.",
+    "dorOuDesejo": "Dor: rotina cheia, dificuldade em desacelerar, medo de perder tempo e dinheiro testando tratamentos \"no achismo\". Desejo: um momento de desligar do mundo que também entregue resultado visível no cabelo.",
+    "promessa": "Um ritual personalizado a partir de diagnóstico que deixa o couro cabeludo mais leve e o cabelo com mais movimento, e que de quebra faz você desligar e cuidar de si.",
+    "oferta": "Inauguração da unidade Ibirapuera Shopping: no vídeo, \"voucher de R$360 por R$188\"; no texto, rituais de R$530 por R$288 e de R$360 por R$188 + Kit Travel de brinde, enquanto durarem os estoques.",
+    "cta": "Vídeo: \"Eu super recomendo conhecer a KOMO\". Texto: \"Agende seu ritual pelo link da bio\".",
+    "gatilhos": [
+      "Autoridade/status: \"Eu trabalho no maior banco da América Latina\" + logo Itaú BBA",
+      "Identificação: \"eu tenho uma leve dificuldade em desacelerar, sabe?\"",
+      "Curiosidade: \"O que vocês não sabem é que...\"",
+      "Prova social/indicação de amiga: \"Ei, amiga, eu acho que eu encontrei o paraíso\"",
+      "Autoridade técnica/novidade: \"diagnóstico do couro cabeludo por inteligência artificial\"",
+      "Ancoragem de preço: \"O voucher de R$360 está saindo por 188,00\"",
+      "Escassez/urgência: \"unidade em inauguração\", \"enquanto durarem os estoques\" (texto)",
+      "Exclusividade/sofisticação: \"Gente, é muito chique, fala sério\", \"Da Ásia para o Brasil\"",
+      "Personalização: \"você realmente sente que existe uma personalização do tratamento\"",
+      "Benefício emocional: \"vai pensando que veio cuidar do cabelo e percebe que também está cuidando de você\""
+    ],
+    "tomDeVoz": "Conversa de amiga, íntimo e entusiasmado (\"amiga\", \"gente\", \"fala sério\", \"tá?\"), com vocabulário levemente técnico (protocolo, couro cabeludo, diagnóstico) e aura premium. A copy escrita é mais sóbria e institucional.",
+    "objecoesQuebradas": [
+      "\"Não tenho tempo\": posiciona como tempo bem aproveitado e pausa necessária",
+      "\"Já testei muita coisa e não funcionou\": \"não é escolhido no chute\", diagnóstico antes do protocolo",
+      "\"É caro\": preço riscado com desconto de inauguração + brinde",
+      "\"É só estética\": foco na saúde do couro cabeludo e no relaxamento",
+      "\"Será que vale a experiência?\": mostra o ambiente, as etapas e o resultado no espelho"
+    ],
+    "palavrasChave": [
+      "desacelerar",
+      "paraíso",
+      "ritual",
+      "diagnóstico",
+      "inteligência artificial",
+      "couro cabeludo",
+      "personalização",
+      "hidratação profunda",
+      "massagem",
+      "medicina tradicional chinesa",
+      "chique",
+      "desliguei do mundo",
+      "cuidando de você",
+      "inauguração",
+      "voucher"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 25 a 45 anos, classe A/B, profissionais corporativas de São Paulo (região Moema/Ibirapuera/Morumbi), com rotina intensa, que consomem conteúdo de influenciadoras de lifestyle e valorizam experiências premium de bem-estar com algum lastro técnico.",
+  "pontosFortes": [
+    "O gancho combina status reconhecível (logo de banco) com uma confissão vulnerável e faz a persona se reconhecer em menos de 10 segundos",
+    "Linguagem nativa de criadora (\"amiga\", selfie no espelho, legenda automática): não parece anúncio",
+    "Mostra o serviço sendo feito em várias etapas e com ASMR visual (lavatório, manta, olhos fechados), o que dá vontade de estar ali",
+    "Um mecanismo claro e fácil de repetir (\"não é no chute\": primeiro analisa, depois trata) justifica o preço",
+    "A oferta é inserida de forma natural no meio (\"Ah, e...\" / \"Mas voltando ao foco\"), sem quebrar a confiança",
+    "Fecha com benefício emocional (\"cuidando de você\") e resultado visual (cabelo brilhante no espelho)",
+    "Já está no ar há 55 dias, sinal de que está performando"
+  ],
+  "pontosFracos": [
+    "Longo demais para tráfego frio (2:21): a oferta só aparece aos 56s e a maior parte do público não chega lá",
+    "O CTA final é fraco e genérico (\"super recomendo conhecer\"), sem link, sem prazo nem instrução de agendamento no vídeo",
+    "O preço do vídeo (R$360 por R$188) é diferente da copy (que também cita R$530 por R$288), o que pode confundir",
+    "O nome da marca aparece pouco na fala nos primeiros 20s; o logo grande só entra aos ~26s",
+    "Faltam letterings de oferta na tela: o preço fica dependente do áudio",
+    "O uso do logo de terceiro (banco) é arriscado do ponto de vista de marca/jurídico",
+    "Promessa técnica (\"IA\") sem prova de resultado mensurável; o resultado mostrado é de escova, não necessariamente do tratamento"
+  ],
+  "nota": 8,
+  "justificativaNota": "Ótima referência de estrutura: gancho de identidade + dor, jornada sensorial do serviço, oferta inserida no meio e resultado no espelho, tudo com linguagem UGC autêntica e 55 dias no ar. Perde pontos pela duração excessiva, pela oferta tardia e sem lettering, pelo CTA fraco e pela inconsistência de preços entre vídeo e copy.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Gancho de identidade + confissão: mostrar rapidamente quem ela é (rotina corrida reconhecível) e virar para \"o que vocês não sabem é que...\" com uma dor de autocuidado",
+      "Contraste de cenário: abrir no caos do trabalho (notebook, calls) e cortar para a pausa (relaxamento, olhos fechados)",
+      "Narração de amiga em off sobre o serviço sendo feito, com legenda automática estilo Reels",
+      "Um mecanismo/diferencial simples e repetível em uma frase (no caso da Bluma: \"eu não saí de casa\" / \"agendei em 3 toques\")",
+      "Oferta inserida no meio com transição natural (\"ah, e...\" → \"mas voltando...\"), reforçada também com lettering",
+      "Mostrar as etapas do serviço como ritual (preparação, cuidado, finalização), não só o resultado",
+      "Final com selfie de resultado no espelho + frase emocional (\"vim fazer a unha e acabei cuidando de mim\")",
+      "Detalhes sensoriais que transmitem sofisticação: manta, toalha, iluminação quente, close de mãos"
+    ],
+    "oQueEvitar": [
+      "Vídeo de 2min+ para tráfego frio: mirar em 35-60s e testar cortes de 15-20s",
+      "Oferta só depois dos 50s: a Bluma deve citar os 30% off até ~20s e repetir no final",
+      "Usar logos ou nomes de empresas de terceiros (ex.: empregador da criadora) sem autorização",
+      "Promessas técnicas que a Bluma não entrega (diagnóstico com IA, resultado clínico, \"medicina\")",
+      "CTA vago: sempre dizer \"baixa o app da Bluma e agenda\" e mostrar a tela do app",
+      "Divergência entre o preço falado e o da copy: usar um único número (30% off no primeiro agendamento)",
+      "Mostrar a profissional de forma impessoal (máscara, sem rosto): na Bluma, a chegada e a simpatia da profissional são parte da prova de confiança"
+    ],
+    "adaptacaoBluma": "Transformar o \"lugar que me obrigou a desacelerar\" em \"a pausa que veio até mim\". A mesma persona (mulher corporativa que não desacelera) é mostrada em reunião/home office; a virada é a campainha tocando e a profissional Bluma chegando com o kit. A Bluma não pode contar com o \"ambiente paraíso\" do salão, então transforma a própria casa da cliente em spa: manta no sofá, vela, bacia do spa dos pés, toalha. O diferencial que substitui o \"diagnóstico com IA\" é conveniência + confiança: agendou em 3 toques, a profissional chegou no horário e ela nem precisou trocar de roupa ou pegar trânsito. A oferta de 30% off no primeiro agendamento entra no meio com o mesmo \"ah, e...\" e reaparece no CTA final com a tela do app. Versões possíveis: (1) unha no home office entre duas calls; (2) spa dos pés no fim do dia; (3) massagem em casa no domingo, \"desliguei do mundo sem sair do sofá\". A frase emocional de fechamento é adaptada: \"achei que tinha agendado uma manicure e acabei ganhando uma hora pra mim\".",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:04",
+        "funcao": "Gancho (identidade)",
+        "visual": "Selfie em movimento: mulher de blazer/fone de ouvido andando pela casa com o notebook aberto e o celular vibrando com notificações.",
+        "fala": "Eu passo umas 9 horas por dia em reunião. Isso vocês já sabem, né?",
+        "textoNaTela": "9h de reunião por dia"
+      },
+      {
+        "inicio": "00:04",
+        "fim": "00:09",
+        "funcao": "Problema / confissão",
+        "visual": "Close das mãos digitando no notebook, unhas por fazer/descascadas; ela esconde as mãos da câmera, meio sem graça.",
+        "fala": "O que vocês não sabem é que faz um mês que eu não tenho tempo nem pra fazer a unha.",
+        "textoNaTela": "faz 1 mês que eu não faço a unha 🙈"
+      },
+      {
+        "inicio": "00:09",
+        "fim": "00:15",
+        "funcao": "Virada / solução (delivery)",
+        "visual": "Tela do celular abrindo o app Bluma e agendando em 3 toques; corte para a campainha e a porta abrindo com a profissional Bluma sorrindo, com o kit.",
+        "fala": "Até que eu descobri que dava pra trazer o salão pra cá. Agendei pelo app da Bluma em três toques e olha quem chegou.",
+        "textoNaTela": "agendei em 3 toques ✨"
+      },
+      {
+        "inicio": "00:15",
+        "fim": "00:22",
+        "funcao": "Oferta (inserida cedo)",
+        "visual": "Profissional montando a estação na mesa do home office: toalha, kit higienizado, esmaltes enfileirados.",
+        "fala": "Ah, e se for seu primeiro agendamento, tem 30% off, amiga. Depois eu falo mais.",
+        "textoNaTela": "30% OFF no 1º agendamento"
+      },
+      {
+        "inicio": "00:22",
+        "fim": "00:35",
+        "funcao": "Demonstração (ritual)",
+        "visual": "Sequência de closes: lixa, cutícula, esmalte sendo aplicado; mão esquerda sendo feita enquanto a direita mexe no mouse ou ela está em call com a câmera desligada.",
+        "fala": "Ela faz tudo aqui do meu lado enquanto eu termino essa call. Sem trânsito, sem esperar, sem trocar de roupa.",
+        "textoNaTela": "sem trânsito • sem espera • sem sair de casa"
+      },
+      {
+        "inicio": "00:35",
+        "fim": "00:45",
+        "funcao": "Upsell sensorial / emoção",
+        "visual": "Ela fecha o notebook; pés numa bacia com água morna e espuma (spa dos pés); ela de olhos fechados no sofá com manta.",
+        "fala": "E aí eu adicionei o spa dos pés, e gente… eu desliguei. É muito chique ter isso dentro de casa, fala sério.",
+        "textoNaTela": "seu spa em casa"
+      },
+      {
+        "inicio": "00:45",
+        "fim": "00:52",
+        "funcao": "Resultado + benefício emocional",
+        "visual": "Selfie no espelho de casa mostrando as unhas prontas e brilhantes; ela sorri.",
+        "fala": "Eu achei que tinha agendado uma manicure e acabei ganhando uma hora só pra mim.",
+        "textoNaTela": "uma hora só pra mim 💅"
+      },
+      {
+        "inicio": "00:52",
+        "fim": "00:58",
+        "funcao": "CTA",
+        "visual": "Tela do app Bluma com o botão de agendar; logo Bluma e selo de 30% off no fim.",
+        "fala": "Então, se você também não tem tempo nem pra si mesma, baixa o app da Bluma e usa os 30% off no primeiro agendamento.",
+        "textoNaTela": "A beleza vai até você • Baixe a Bluma • 30% OFF no 1º agendamento"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Eu tenho 4 reuniões hoje e mesmo assim fiz a unha. Vou te contar como.\"",
+      "\"O que ninguém sabe sobre a minha rotina: eu não saio de casa pra fazer as unhas há três meses.\"",
+      "\"Amiga, eu acabei de ganhar um spa dos pés sem sair do sofá.\"",
+      "\"Se você também empurra seu autocuidado pro 'fim de semana que vem', esse vídeo é pra você.\"",
+      "\"POV: entre uma call e outra, a manicure tocou a campainha.\""
+    ],
+    "headlinesSugeridas": [
+      "Sua pausa chega até você: agende em 3 toques",
+      "Entre uma reunião e outra, sua unha pronta em casa",
+      "Seu spa em casa, sem trânsito e sem espera: 30% off no 1º agendamento",
+      "Você não tem tempo de ir ao salão? A Bluma vai até você",
+      "Uma hora só sua, sem sair de casa"
+    ],
+    "briefingCaptacao": "Elenco: criadora real (micro-influenciadora ou cliente), mulher de 28 a 40 anos com cara de rotina corporativa e fala natural; profissional Bluma com uniforme da marca, sem máscara, sorridente (o rosto dela é prova de confiança). Locação: apartamento bem iluminado com luz natural, mesa de home office, sofá com manta, espelho para a selfie final; cuidar da organização para transmitir sofisticação (vela, planta, toalha clara). Captação 100% no celular, vertical 9:16, mistura de selfie (narração) e terceira pessoa apoiada (demonstração). Planos obrigatórios: notificações/notebook (caos), close das unhas por fazer, tela do app agendando, campainha + porta abrindo (momento de delivery), montagem do kit, closes de processo (lixa, esmalte, bacia do spa dos pés com espuma), rosto relaxado de olhos fechados, selfie de resultado no espelho, tela final do app. Áudio: narração em off gravada depois, tom de amiga contando novidade, e som ambiente ASMR (água, lixa, abrir do esmalte). Edição: cortes a cada 2-4s, legenda automática estilo Reels em branco, lettering da oferta em destaque quando citada (até ~20s) e no final. Duração: versão principal de 45-60s, mais cortes de 15s (gancho + chegada + oferta + resultado) e de 30s para teste. Não mostrar logos de empresas reais nem prometer resultados técnicos."
+  }
+}

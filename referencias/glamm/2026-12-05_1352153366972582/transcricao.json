@@ -1,0 +1,40 @@
+{
+  "texto": "Sabe o que eu percebi na minha rotina? É que eu consigo organizar tudo pra todo mundo. Mas as minhas coisas acabam ficando pra depois. Mas agora, não mais porque eu conheci o app da GAM. Por ele, eu consigo escolher o serviço que eu quero e agendar o meu atendimento ao domicílio direto pelo celular. E sem precisar sair de casa, eu consegui tirar um tempinho pra cuidar de mim. Às vezes, é só disso que a gente precisa encontrar uma forma de cuidar da gente, mesmo na rotina.",
+  "trechos": [
+    {
+      "inicio": 0.02,
+      "fim": 2.02,
+      "texto": "Sabe o que eu percebi na minha rotina?"
+    },
+    {
+      "inicio": 2.02,
+      "fim": 4.02,
+      "texto": "É que eu consigo organizar tudo pra todo mundo."
+    },
+    {
+      "inicio": 4.02,
+      "fim": 7.02,
+      "texto": "Mas as minhas coisas acabam ficando pra depois."
+    },
+    {
+      "inicio": 7.02,
+      "fim": 10.02,
+      "texto": "Mas agora, não mais porque eu conheci o app da GAM."
+    },
+    {
+      "inicio": 10.02,
+      "fim": 16.02,
+      "texto": "Por ele, eu consigo escolher o serviço que eu quero e agendar o meu atendimento ao domicílio direto pelo celular."
+    },
+    {
+      "inicio": 16.02,
+      "fim": 20.02,
+      "texto": "E sem precisar sair de casa, eu consegui tirar um tempinho pra cuidar de mim."
+    },
+    {
+      "inicio": 20.02,
+      "fim": 26.02,
+      "texto": "Às vezes, é só disso que a gente precisa encontrar uma forma de cuidar da gente, mesmo na rotina."
+    }
+  ]
+}

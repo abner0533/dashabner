@@ -1,0 +1,265 @@
+{
+  "resumo": "O Lavih Spa vende um pacote premium, o \"Harmonia Hydro Experience\" (Head Spa + imersão na banheira de hidromassagem). O vídeo é vertical, de clima sensorial e sem narração: mostra head spa, massagem nos pés, banheira com espuma, espumante, vela e toalhas bordadas. A venda é aspiracional (\"uma experiência que você nunca viveu\"), com a promessa de se permitir ser cuidada, e o CTA leva direto para o WhatsApp.",
+  "categorias": [
+    "servico-sendo-feito",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 7,
+  "formato": "Vídeo vertical 9:16 com cara de bastidor (celular na mão, luz ambiente rosada/lilás), montado como um mood sensorial do serviço sendo feito. Não tem narração nem depoimento. O único lettering é o nome do pacote; o resto é imagem e, provavelmente, trilha musical (a transcrição não registrou fala).",
+  "duracao": "49s (49,2s)",
+  "gancho": {
+    "texto": "00:00–00:03: sem fala e sem texto na tela. Abre em close de head spa: a cliente deitada com o cabelo solto sob o arco dourado, a mão da terapeuta massageando o couro cabeludo e a água caindo de um pente com várias saídas. O logo LAVIH aparece ao fundo. Na legenda do post, a primeira linha é \"✨ Uma experiência que você nunca viveu...\"",
+    "tipo": "Curiosidade visual / ASMR + promessa de novidade na legenda",
+    "porQueFunciona": "O head spa ainda é pouco conhecido e visualmente estranho (arco, pente com água), o que gera um 'o que é isso?' que segura o scroll. A imagem de água e mãos no cabelo tem apelo ASMR e transmite relaxamento na hora. A legenda reforça com uma promessa de experiência inédita, e o logo já aparece no primeiro frame."
+  },
+  "estruturaNarrativa": "Montagem sensorial/aspiracional (mood film), sem arco problema-solução. A sequência é: gancho curioso (head spa) → nome do pacote → chegada/porta de atendimento → micro-rituais (pés, mesa com vela e espumante, massagem, banheira) → retorno ao head spa → clímax de prazer (espumante na banheira) → fecho no ambiente vazio, como um convite. A persuasão fica toda na legenda e no CTA de WhatsApp.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:03",
+      "funcao": "Gancho",
+      "visual": "Close do head spa: cliente de costas/deitada, cabelo escuro sobre o arco dourado, pente com saídas de água, mão da terapeuta no couro cabeludo; logo LAVIH na parede ripada ao fundo.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:03",
+      "fim": "00:06",
+      "funcao": "Nome da oferta / branding",
+      "visual": "Banheira com espuma e luz rosada; a perna da cliente entra desfocada em primeiro plano.",
+      "fala": "",
+      "textoNaTela": "Harmonia Hydro experience"
+    },
+    {
+      "inicio": "00:06",
+      "fim": "00:09",
+      "funcao": "Chegada / bastidor",
+      "visual": "Mulher espiando por trás de uma porta branca com a palavra 'atendimento' e uma placa vermelha 'OCUPADO' pendurada, como quem entra na sala reservada.",
+      "fala": "",
+      "textoNaTela": "(placa física na porta: \"atendimento\" / \"OCUPADO\")"
+    },
+    {
+      "inicio": "00:09",
+      "fim": "00:12",
+      "funcao": "Demonstração (pés)",
+      "visual": "Close de pés sendo massageados sobre toalha; ao fundo, mesinha com taças, garrafa e luz âmbar.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:12",
+      "fim": "00:15",
+      "funcao": "Ambientação / mimos",
+      "visual": "Mesa com vela acesa, taça, espumante no balde de gelo e caixa vermelha em formato de coração, com transição em fusão.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:15",
+      "fim": "00:18",
+      "funcao": "Demonstração (massagem nos pés)",
+      "visual": "Terapeuta de uniforme verde com logo LAVIH massageando o pé da cliente na maca; 'SPA' na parede ao fundo.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:18",
+      "fim": "00:21",
+      "funcao": "Imersão",
+      "visual": "Plongée (de cima) da cliente deitada na banheira cheia de espuma, com toalha no rosto/cabeça.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:21",
+      "fim": "00:24",
+      "funcao": "Detalhe de marca / luxo",
+      "visual": "Toalha bordada 'LAVIH Spa Perdizes' na borda da banheira; mão da cliente erguendo taça de espumante ao fundo.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:24",
+      "fim": "00:30",
+      "funcao": "Demonstração (head spa)",
+      "visual": "Plano lateral da cliente de olhos fechados no head spa, depois close das mãos massageando nuca e pescoço; logo LAVIH sempre ao fundo.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:30",
+      "fim": "00:36",
+      "funcao": "Clímax / desejo",
+      "visual": "Cliente na banheira com touca de toalha, segurando e bebendo espumante; luz rosa e logo LAVIH SPA atrás.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:36",
+      "fim": "00:39",
+      "funcao": "Reforço do serviço",
+      "visual": "Cliente relaxada no head spa, de lado, com arco dourado e toalha enrolada sob a nuca; tudo banhado em luz rosa.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:39",
+      "fim": "00:49",
+      "funcao": "Fechamento / convite",
+      "visual": "Banheira de hidromassagem vazia, borbulhando, com a câmera passeando lentamente. A luz muda de rosa para lilás e o logo LAVIH SPA fica na parede, como se o espaço estivesse esperando a próxima cliente.",
+      "fala": "",
+      "textoNaTela": ""
+    }
+  ],
+  "copy": {
+    "angulo": "Experiência sensorial exclusiva e inédita: ritual completo para desacelerar e se permitir ser cuidada.",
+    "dorOuDesejo": "Desejo de pausa, de se sentir mimada e de viver algo diferente da rotina. A dor implícita é o cansaço e a falta de tempo para si.",
+    "promessa": "\"Um ritual mais completo criado para desacelerar, relaxar e se permitir ser cuidada de uma forma única.\"",
+    "oferta": "Sem oferta explícita (sem preço, desconto ou bônus). O que se vende é o pacote nomeado 'Harmonia Hydro Experience'.",
+    "cta": "\"Você está pronta para viver essa experiência? ✨\" + botão 'Enviar mensagem pelo WhatsApp'",
+    "gatilhos": [
+      "Novidade/curiosidade: \"Uma experiência que você nunca viveu...\"",
+      "Exclusividade: \"Exclusiva. Sensorial. Inesquecível.\"",
+      "Permissão/autocuidado: \"se permitir ser cuidada\"",
+      "Escassez sutil e privacidade: placa 'OCUPADO' na porta de atendimento",
+      "Luxo/recompensa: espumante, vela, coração e toalha bordada",
+      "Desafio/convite: \"Você está pronta para viver essa experiência?\""
+    ],
+    "tomDeVoz": "Sofisticado, sensorial e acolhedor, com frases curtas em tríade e emojis delicados (✨🛁🤍). Fala no feminino, de forma íntima.",
+    "objecoesQuebradas": [
+      "'Já fiz spa, é tudo igual' → apresentado como um ritual 'mais completo' e 'único'",
+      "'Será que vale?' → as imagens de luxo (espumante, banheira, ambiente) justificam o valor sem mostrar preço"
+    ],
+    "palavrasChave": [
+      "experiência",
+      "ritual",
+      "Head Spa",
+      "imersão",
+      "desacelerar",
+      "relaxar",
+      "se permitir ser cuidada",
+      "exclusiva",
+      "sensorial",
+      "inesquecível"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 25 a 45 anos, classe A/B, da Zona Oeste de São Paulo (Perdizes e arredores), que buscam autocuidado premium, presente para si ou datas especiais (aniversário, Dia das Mães, casal/amigas).",
+  "pontosFortes": [
+    "O head spa no gancho é visualmente inusitado e tem apelo ASMR, o que segura o scroll",
+    "O pacote ganhou nome próprio ('Harmonia Hydro Experience'), o que vira produto desejável e fácil de pedir no WhatsApp",
+    "Mostra o serviço sendo feito de verdade, com mãos, água e espuma, de forma tátil e crível",
+    "A marca aparece em quase todos os frames (parede, uniforme, toalha) sem precisar de lettering",
+    "A estética nativa de celular parece Stories orgânico, não propaganda",
+    "A legenda curta em tríade ('Exclusiva. Sensorial. Inesquecível.') é fácil de lembrar",
+    "Está no ar há cerca de 90 dias, um sinal de performance"
+  ],
+  "pontosFracos": [
+    "49s é longo para um vídeo sem narrativa; os últimos 10s (banheira vazia) repetem informação",
+    "Sem texto na tela além do nome, quem assiste sem ler a legenda não sabe o que é, quanto custa nem onde fica",
+    "Sem oferta e sem prova social (nenhum depoimento ou reação falada)",
+    "Imagens tremidas e desfocadas em vários trechos",
+    "O CTA existe só na legenda; não aparece no vídeo"
+  ],
+  "nota": 7,
+  "justificativaNota": "É uma referência forte de 'serviço sendo feito' com estética sensorial e de marca, e está validada pelo tempo no ar. Perde pontos pela duração excessiva, pela falta de texto na tela e de oferta, e pela ausência de prova social. Funciona melhor como referência de clima, gancho visual e 'produto nomeado' do que como modelo de conversão.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Abrir com o plano mais tátil e inusitado do serviço (ex.: espuma no escalda-pés, mãos massageando, esmalte escorrendo no pincel), sem fala, antes de qualquer marca",
+      "Batizar um combo como 'ritual/experiência' com nome próprio, para o serviço virar produto desejável",
+      "Montagem de micro-rituais em cortes de 2 a 3s: preparação → cuidado → mimo → resultado",
+      "Branding passivo: logo da Bluma em toalha, avental/uniforme e maleta da profissional, aparecendo de forma natural",
+      "Ter um momento de 'recompensa' (taça, chá, vela, livro) que transforma o serviço em pausa para si",
+      "Legenda em tríade de adjetivos + pergunta-convite no fim"
+    ],
+    "oQueEvitar": [
+      "Repetir imagens de banheira de hidromassagem ou estrutura de spa físico: a Bluma acontece na casa da cliente e não deve prometer equipamentos que não leva",
+      "Prometer head spa, hidromassagem ou espumante se não fazem parte do serviço da Bluma",
+      "Vídeo de 49s sem texto na tela: para instalação de app, o benefício ('em casa', 'em 3 toques') precisa aparecer na tela",
+      "Fechar sem CTA visual e sem a oferta de 30% off",
+      "Imagens tremidas e desfocadas demais; dá para manter o celular e o estilo nativo com estabilização",
+      "Usar bebida alcoólica como protagonista (restrições de anúncio e de posicionamento)"
+    ],
+    "adaptacaoBluma": "Transformar o 'ritual de spa' em 'ritual de spa em casa'. A virada que a Lavih não tem é a chegada: a profissional da Bluma toca a campainha com a maleta, e a sala da cliente vira o spa (toalha bordada Bluma no sofá, bacia de escalda-pés com espuma, vela acesa que a própria cliente tem). Criar um combo nomeado, por exemplo 'Ritual Bluma: spa dos pés + massagem', e mostrá-lo em micro-rituais sensoriais, como a Lavih faz. A diferença é colocar texto na tela com o benefício (sem trânsito, sem sair de casa, agendado em 3 toques), terminar na tela do app e apresentar a oferta de 30% off no primeiro agendamento. O tom sofisticado e acolhedor da Lavih combina com o da Bluma; o vídeo deve ter de 20 a 30s.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho",
+        "visual": "Close em câmera lenta de pés entrando numa bacia com água e espuma, no tapete da sala; ao fundo, sofá e luz de fim de tarde.",
+        "fala": "",
+        "textoNaTela": "Seu spa hoje é aqui. Na sua sala."
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:06",
+        "funcao": "Chegada / delivery",
+        "visual": "POV da porta: a campainha toca, a cliente abre e a profissional Bluma sorri com a maleta e o avental com logo.",
+        "fala": "",
+        "textoNaTela": "A beleza vai até você"
+      },
+      {
+        "inicio": "00:06",
+        "fim": "00:09",
+        "funcao": "Preparação",
+        "visual": "A profissional abre a maleta organizada, estende a toalha Bluma no sofá e acende uma vela da cliente na mesinha.",
+        "fala": "",
+        "textoNaTela": "Ritual Bluma ✨"
+      },
+      {
+        "inicio": "00:09",
+        "fim": "00:15",
+        "funcao": "Demonstração (spa dos pés)",
+        "visual": "Cortes de 2s: esfoliação, mãos massageando a sola, creme espalhado, close do rosto relaxado da cliente.",
+        "fala": "",
+        "textoNaTela": "Spa dos pés + massagem"
+      },
+      {
+        "inicio": "00:15",
+        "fim": "00:18",
+        "funcao": "Mimo / recompensa",
+        "visual": "A cliente de roupão no sofá com uma xícara de chá, o celular virado para baixo e os olhos fechados.",
+        "fala": "",
+        "textoNaTela": "Sem trânsito. Sem pressa. Só você."
+      },
+      {
+        "inicio": "00:18",
+        "fim": "00:22",
+        "funcao": "Resultado",
+        "visual": "Close dos pés finalizados (unhas feitas, pele hidratada) sobre a toalha Bluma.",
+        "fala": "",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:22",
+        "fim": "00:26",
+        "funcao": "Facilidade / app",
+        "visual": "Mão da cliente no celular agendando o próximo horário no app Bluma em 3 toques (tela gravada limpa).",
+        "fala": "",
+        "textoNaTela": "Agende em 3 toques"
+      },
+      {
+        "inicio": "00:26",
+        "fim": "00:30",
+        "funcao": "Oferta + CTA",
+        "visual": "Plano aberto da sala tranquila, vela acesa e logo Bluma no centro.",
+        "fala": "",
+        "textoNaTela": "30% off no seu primeiro agendamento • Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "Close de espuma na bacia + texto: 'Esse spa não tem endereço. É a sua casa.'",
+      "Porta abrindo para a profissional com a maleta + texto: 'Hoje o spa veio até mim.'",
+      "Mãos massageando os pés em ASMR + texto: 'Uma pausa que você não precisa sair de casa pra ter.'",
+      "Cliente de roupão no sofá, de olhos fechados + texto: 'Quando foi a última vez que você foi cuidada?'",
+      "Split: trânsito parado × cliente no escalda-pés em casa + texto: 'Você poderia estar aqui agora.'"
+    ],
+    "headlinesSugeridas": [
+      "Seu spa em casa: um ritual para desacelerar sem sair do sofá ✨",
+      "A beleza vai até você. Spa dos pés + massagem no conforto da sua casa.",
+      "Acolhedor. Sensorial. Na sua sala. Agende em 3 toques.",
+      "Você merece uma pausa. A gente leva até você, com 30% off no primeiro agendamento.",
+      "Está pronta para ser cuidada sem sair de casa?"
+    ],
+    "briefingCaptacao": "Elenco: uma cliente de 30 a 40 anos, natural, e uma profissional Bluma real, com uniforme/avental e maleta com logo visíveis. Locação: apartamento real com sala aconchegante e luz quente de fim de tarde (abajur, vela); evitar cenário de estúdio. Enquadramentos: 9:16, muitos closes táteis (água, espuma, mãos, creme), um POV de porta, um plongée dos pés na bacia e um insert de tela do app. Câmera: celular com estabilização, movimentos lentos e até 60fps nos closes de água para a câmera lenta. Som: trilha calma e lo-fi, com sons ambiente ASMR (água, campainha). Duração final: 20 a 30s (versão de 15s para Stories), cortes de 2 a 3s. Texto na tela em fonte serifada elegante nos tons da marca, dentro da área segura. Produzir também uma variação só com o gancho trocado para teste A/B."
+  }
+}

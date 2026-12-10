@@ -1,0 +1,239 @@
+{
+  "resumo": "Vídeo institucional da Glamm, um marketplace de profissionais de beleza (cabelo, make, unhas, estética, massagem, depilação etc.), apresentado por um garoto-propaganda masculino com cara de apresentador de TV, em estúdio com o fundo roxo da marca. Ele explica o app em três passos: variedade de serviços, busca por perfis/avaliações/preços e agendamento com escolha do local (\"em casa ou no espaço da profissional\"). Fecha com o CTA de download. É um anúncio de explicação do produto, com muito mockup de tela e banco de imagens, e pouca demonstração real do serviço.",
+  "categorias": [
+    "institucional",
+    "outro"
+  ],
+  "relevanciaParaBluma": 6,
+  "formato": "Explicativo de app com garoto-propaganda em estúdio (fundo infinito roxo da marca), intercalado com B-roll de banco de imagens (salão, cílios, mulher no celular, selfie) e mockups 3D de telas do app. Vertical 9:16, com motion graphics.",
+  "duracao": "28s",
+  "gancho": {
+    "texto": "Fala: \"Essa é para facilitar sua vida!\" | Tela: o frame 00:00 já mostra o card final (logo glamm + \"Baixe o nosso app!\" + botão \"BAIXE AGORA\" + selos App Store/Google Play), que logo vira \"PRECISANDO DE UM HELP NA BELEZA\" com o apresentador apontando para a câmera.",
+    "tipo": "Promessa genérica de conveniência + autoridade do rosto conhecido (celebridade/apresentador)",
+    "porQueFunciona": "Funciona menos pelo texto e mais pelo rosto: um apresentador conhecido e simpático segura o polegar por reconhecimento. A frase \"facilitar sua vida\" conversa com a dor de rotina corrida. Mas o gancho é fraco para quem não reconhece o rosto: não tem dor específica, não tem imagem de serviço sendo feito e abre com o card de download, que tem cara de anúncio logo no primeiro segundo."
+  },
+  "estruturaNarrativa": "Explicação de produto em lista/passo a passo: gancho de conveniência → catálogo de serviços → diferencial (perfis, preços e avaliações) → reforço emocional (\"Tá aí o que você queria!\") → como funciona (serviço, profissional, horário, local) → slogan → CTA de download. Na prática é AIDA simplificado e sem prova social real.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:02",
+      "funcao": "Gancho",
+      "visual": "Abre com o card da marca: logo glamm, \"Baixe o nosso app!\", botão \"BAIXE AGORA\" e selos das lojas, com o apresentador (suéter azul-marinho) sorrindo e de mãos juntas à direita. Logo depois corta para ele apontando para a câmera em plano americano, com fundo roxo de formas orgânicas.",
+      "fala": "Essa é para facilitar sua vida!",
+      "textoNaTela": "glamm / Baixe o nosso app! / BAIXE AGORA / App Store / Google Play → PRECISANDO DE UM HELP NA BELEZA"
+    },
+    {
+      "inicio": "00:02",
+      "fim": "00:08",
+      "funcao": "Solução / catálogo de serviços",
+      "visual": "B-roll de banco de imagens: close desfocado de mão com unha e, em seguida, cena de lavatório de salão (profissional lavando o cabelo de cliente sorridente). Cards brancos de categorias com ícones roxos vão empilhando um por um na lateral direita. Termina com transição em fade rosado.",
+      "fala": "Cabelo, make, unhas, estética, maçagem e aquele profissional que combina com você na GLAM!",
+      "textoNaTela": "Cabelo / Maquiagem / Depilação / Manicure / Massagem / Sobrancelha / Limpeza de pele / Design de unhas"
+    },
+    {
+      "inicio": "00:08",
+      "fim": "00:10",
+      "funcao": "Identificação (persona usando o app)",
+      "visual": "Mulher sorrindo, sentada à mesa em ambiente de casa/escritório claro, mexendo no celular (banco de imagens).",
+      "fala": "Você encontra profissionais perto de você,",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:10",
+      "fim": "00:14",
+      "funcao": "Demonstração / diferencial",
+      "visual": "Mockup 3D de iPhone inclinado sobre o fundo roxo, com a tela \"Localização\": mapa com pin, lista de perfis com foto e nota (Juliana S. 4,9; Mariana L. 4,8; Renata M. 4,9), bloco de avaliações (4,9★, 1.245 avaliações, comentários) e tabela de preços (R$ 120 / R$ 150 / R$ 180). Leve movimento de câmera.",
+      "fala": "confere perfis, preços e avaliações antes de escolher!",
+      "textoNaTela": "Localização / Perfis / Avaliações 4,9★ / Preços"
+    },
+    {
+      "inicio": "00:14",
+      "fim": "00:16",
+      "funcao": "Reforço emocional / virada",
+      "visual": "Volta para o apresentador em estúdio, sorrindo e gesticulando. Entra lettering grande ao lado do rosto. Transição em fade rosado.",
+      "fala": "Tá aí o que você queria!",
+      "textoNaTela": "Ta aí o que você queria!"
+    },
+    {
+      "inicio": "00:16",
+      "fim": "00:20",
+      "funcao": "Como funciona (passo a passo)",
+      "visual": "Mockup de celular de frente com uma linha do tempo vertical de ícones: serviço → profissional → horário → local → solicitação. Um círculo de toque simula o clique na tela, com botão roxo brilhante embaixo.",
+      "fala": "Escolha o serviço, o profissional, o horário e onde quer ser atendido!",
+      "textoNaTela": "Selecionar serviço / Profissional / Horário / Local / Solicitação de agendamento"
+    },
+    {
+      "inicio": "00:20",
+      "fim": "00:22",
+      "funcao": "Benefício / serviço sendo feito",
+      "visual": "Close de profissional penteando os cílios de uma cliente deitada com escovinha (banco de imagens, luz suave).",
+      "fala": "Tudo de um jeito muito mais prático!",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:22",
+      "fim": "00:26",
+      "funcao": "Slogan / resultado emocional",
+      "visual": "Selfie de mulher ruiva sorrindo ao ar livre, com o celular na mão estendida (estética de UGC, mas visivelmente banco de imagens).",
+      "fala": "GLAM! Seu contatinho da beleza, na palma da mão!",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:26",
+      "fim": "00:28",
+      "funcao": "CTA",
+      "visual": "Volta o card final de abertura: logo, \"Baixe o nosso app!\", botão \"BAIXE AGORA\" e selos App Store/Google Play, com o apresentador sorrindo de mãos juntas.",
+      "fala": "Baixe o nosso app!",
+      "textoNaTela": "glamm / Baixe o nosso app! / BAIXE AGORA / App Store / Google Play"
+    }
+  ],
+  "copy": {
+    "angulo": "Conveniência e controle: um só app para achar, comparar e agendar qualquer profissional de beleza, escolhendo inclusive onde ser atendida (em casa ou no espaço da profissional).",
+    "dorOuDesejo": "Desejo de praticidade (\"facilitar sua vida\", \"mais praticidade para cuidar de você\") e a dor implícita de não saber se a profissional é boa ou quanto vai custar antes de marcar.",
+    "promessa": "Encontrar perto de você a profissional que combina com você, com perfis, preços e avaliações à vista, e agendar tudo pelo app.",
+    "oferta": "Sem oferta explícita: nenhum desconto, cupom ou bônus de primeiro agendamento no vídeo nem na copy.",
+    "cta": "\"Baixe o nosso app!\" / botão \"BAIXE AGORA\"; na copy: \"📲 Baixe o aplicativo e encontre seu contatinho da beleza.\" Botão do anúncio: \"Enviar mensagem pelo WhatsApp\" (o CTA do botão é incoerente com a fala, que pede download).",
+    "gatilhos": [
+      "Autoridade/familiaridade: apresentador com cara de celebridade de TV como garoto-propaganda",
+      "Prova social: tela com \"4,9★\", \"1.245 avaliações\" e comentários de clientes (mockup ilustrativo)",
+      "Controle/transparência: \"confere perfis, preços e avaliações antes de escolher\"",
+      "Proximidade: \"profissionais perto de você\"",
+      "Abundância/variedade: lista de 8 categorias empilhando na tela",
+      "Pertencimento/intimidade: \"seu contatinho da beleza\" (gíria afetiva brasileira)",
+      "Facilidade: \"Tudo de um jeito muito mais prático!\""
+    ],
+    "tomDeVoz": "Leve, animado e próximo, com gírias (\"um help\", \"contatinho\", \"Tá aí o que você queria\"). Linguagem de propaganda de TV mais do que nativa de Reels.",
+    "objecoesQuebradas": [
+      "\"Não sei se a profissional é boa\": avaliações e perfis antes de escolher",
+      "\"Não sei quanto vai custar\": preços visíveis no app",
+      "\"Não tem ninguém perto de mim\": busca por localização",
+      "\"Não posso sair de casa\" / \"prefiro ir ao salão\": \"Em casa ou no espaço da profissional. Você escolhe.\" (na copy)"
+    ],
+    "palavrasChave": [
+      "facilitar sua vida",
+      "help na beleza",
+      "profissionais perto de você",
+      "perfis, preços e avaliações",
+      "tá aí o que você queria",
+      "muito mais prático",
+      "contatinho da beleza",
+      "na palma da mão",
+      "baixe o app",
+      "beleza em casa"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 20 a 45 anos, urbanas e de classe B/C, que já consomem serviços de beleza com frequência e são atraídas por um rosto conhecido da TV aberta. O público é amplo (topo de funil), focado em awareness e instalação.",
+  "pontosFortes": [
+    "Explica o produto inteiro em 28s com um fluxo claro: o que tem, por que confiar e como agendar",
+    "A tela de perfis com nota, avaliações e preços é um ótimo argumento visual contra a insegurança de chamar uma desconhecida",
+    "O passo a passo animado (serviço → profissional → horário → local) mostra que agendar é fácil sem precisar dizer \"é fácil\"",
+    "\"Seu contatinho da beleza\" é um slogan memorável, coloquial e afetivo",
+    "Os cards de categoria empilhando dão sensação de variedade num instante",
+    "Está no ar há 87 dias, o que indica que provavelmente tem desempenho aceitável, puxado pelo rosto famoso"
+  ],
+  "pontosFracos": [
+    "O gancho depende da celebridade: sem reconhecer o rosto, \"Essa é para facilitar sua vida!\" é genérico",
+    "Abre com o card \"Baixe o nosso app\", que tem cara de anúncio no primeiro segundo",
+    "B-roll de banco de imagens fácil de reconhecer (selfie ruiva, mulher no celular), sem autenticidade nem UGC real",
+    "Não mostra a profissional chegando nem um atendimento em casa, embora a copy prometa \"em casa\"",
+    "Sem oferta nem urgência para converter a instalação em primeiro agendamento",
+    "Um homem apresentando para um público feminino em ambiente de estúdio cria distância da experiência real",
+    "O CTA do botão (WhatsApp) é incoerente com o pedido de download",
+    "Erro de digitação/transcrição perceptível (\"Ta ai\" sem acento no lettering)"
+  ],
+  "nota": 5.5,
+  "justificativaNota": "É uma peça institucional bem produzida e clara na explicação do produto, com bons recursos de interface (avaliações, preços, passo a passo). Como criativo de performance, porém, depende quase só do rosto famoso, usa banco de imagens genérico, não tem oferta e não mostra o momento-chave do delivery de beleza (a profissional chegando e o serviço em casa). Vale como referência de estrutura explicativa e de recursos de UI, não de gancho nem de linguagem nativa.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Estrutura de explicação em 3 blocos (o que tem → por que confiar → como agendar) em menos de 30s",
+      "Mostrar a tela real do app com nota, avaliações e perfil da profissional como prova de segurança (na Bluma, com dados reais do app)",
+      "Passo a passo visual do agendamento com simulação de toque na tela, que combina perfeitamente com \"Agende em 3 toques\" (contar os 3 toques na tela, um por um)",
+      "Cards de serviço empilhando sobre o vídeo para mostrar variedade rapidamente (manicure, pedicure, spa dos pés, massagem)",
+      "Uma frase de virada emocional no meio do vídeo (aqui, \"Tá aí o que você queria!\") para quebrar o ritmo explicativo",
+      "Um apelido afetivo e coloquial para a marca, que vire assinatura memorável (criar um próprio da Bluma, nunca reaproveitar \"contatinho\")"
+    ],
+    "oQueEvitar": [
+      "Depender de celebridade como único gancho: se usar parceira conhecida (ex.: Renata França), ela precisa estar fazendo ou explicando o serviço, não só apresentando",
+      "Abrir com o card de \"baixe o app\": o primeiro segundo deve mostrar serviço sendo feito ou a profissional chegando",
+      "Banco de imagens genérico e reconhecível: gravar clientes e profissionais reais em casas reais",
+      "Prometer \"em casa\" sem mostrar a casa: a Bluma tem que mostrar a campainha, a porta e o sofá",
+      "Terminar sem oferta: sempre fechar com os 30% off no primeiro agendamento",
+      "Mostrar números de avaliação ou preços ilustrativos que não sejam reais no app da Bluma",
+      "Um CTA de botão que contradiz a fala (usar \"Instalar agora\" coerente com o objetivo)"
+    ],
+    "adaptacaoBluma": "A Glamm é um marketplace (\"em casa OU no espaço da profissional\"); a Bluma é 100% em domicílio, e esse é o diferencial a explorar. Usar a mesma espinha explicativa (variedade → confiança → 3 toques → oferta), mas trocando estúdio e banco de imagens por cenas reais: a cliente no sofá ou no home office, o toque no app, a campainha, a profissional entrando com o kit e o serviço sendo feito (unha, spa dos pés, massagem). A apresentadora deve ser uma mulher do público (25-50, rotina corrida) falando em selfie, em UGC, ou a parceira conhecida demonstrando o serviço. A tela de avaliações vira prova de segurança para receber alguém em casa, que é a principal objeção da Bluma. Fechar com \"30% off no seu primeiro agendamento\" e uma assinatura afetiva própria, num tom acolhedor e sofisticado em vez de propaganda de TV.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho (serviço sendo feito em casa)",
+        "visual": "Close de pés num spa dos pés na sala de casa, com a cliente de pijama no sofá, caneca na mão e notebook ao lado. Câmera abre até mostrar que é a casa dela.",
+        "fala": "Hoje o salão veio até o meu sofá.",
+        "textoNaTela": "Spa dos pés… no meu sofá 🛋️"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:07",
+        "funcao": "Problema / identificação",
+        "visual": "Flashback rápido em cortes secos: a mesma mulher correndo com a bolsa, olhando o relógio, trânsito pela janela do carro.",
+        "fala": "Entre reunião, filho e trânsito, eu nunca conseguia encaixar a unha.",
+        "textoNaTela": "Sem tempo nem pra marcar a unha?"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:12",
+        "funcao": "Solução / variedade",
+        "visual": "Ela pega o celular no sofá. Cards de serviço da Bluma entram empilhando sobre o vídeo: Manicure, Pedicure, Spa dos pés, Massagem.",
+        "fala": "Aí eu baixei a Bluma: manicure, pedicure, spa dos pés, massagem… tudo em casa.",
+        "textoNaTela": "Manicure • Pedicure • Spa dos pés • Massagem"
+      },
+      {
+        "inicio": "00:12",
+        "fim": "00:16",
+        "funcao": "Demonstração (3 toques)",
+        "visual": "Gravação de tela real do app, com o dedo marcando cada toque e um contador grande 1, 2, 3 aparecendo a cada clique: serviço, horário, confirmar.",
+        "fala": "Escolho o serviço, o horário e pronto. Três toques.",
+        "textoNaTela": "1 toque… 2 toques… 3 toques ✔️"
+      },
+      {
+        "inicio": "00:16",
+        "fim": "00:20",
+        "funcao": "Quebra de objeção (confiança)",
+        "visual": "Tela real do perfil da profissional com avaliações (dados reais do app), seguida de corte para a campainha tocando e a porta abrindo: a profissional sorri, de uniforme e com o kit.",
+        "fala": "Vejo quem vem, as avaliações… e ela chega na minha porta.",
+        "textoNaTela": "Você sabe quem está chegando 💜"
+      },
+      {
+        "inicio": "00:20",
+        "fim": "00:24",
+        "funcao": "Resultado / emoção",
+        "visual": "Close das unhas prontas no home office, com a mão digitando no notebook. A cliente sorri para a câmera.",
+        "fala": "E eu nem precisei sair de casa.",
+        "textoNaTela": "A beleza vai até você"
+      },
+      {
+        "inicio": "00:24",
+        "fim": "00:28",
+        "funcao": "Oferta + CTA",
+        "visual": "Card final com a cliente ao fundo desfocado, logo Bluma, selo \"30% OFF\" e selos das lojas.",
+        "fala": "Baixa a Bluma e ganha 30% off no primeiro agendamento.",
+        "textoNaTela": "30% off no seu primeiro agendamento • Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Eu fiz o pé no intervalo de uma reunião… sem sair de casa.\" (cena: spa dos pés embaixo da mesa do home office)",
+      "Close da campainha tocando + texto: \"Pedi uma manicure. Chegou em 40 minutos.\" (só usar se o prazo for real e garantido)",
+      "\"Três toques. Contei.\" (dedo tocando a tela 3 vezes, com corte para a profissional na porta)",
+      "\"Spa em casa num sábado chuvoso? Sim.\" (janela com chuva, pés na bacia, manta no sofá)",
+      "\"Você ainda atravessa a cidade pra fazer a unha?\" (cena de trânsito cortando para a cliente no sofá sendo atendida)"
+    ],
+    "headlinesSugeridas": [
+      "A beleza vai até você: agende em 3 toques",
+      "Manicure, spa dos pés e massagem sem sair do sofá",
+      "Seu spa em casa, com 30% off no primeiro agendamento",
+      "Veja quem vem, escolha o horário e receba em casa",
+      "Sem trânsito, sem fila: o autocuidado chega na sua porta"
+    ],
+    "briefingCaptacao": "Elenco: uma protagonista mulher de 28 a 42 anos com aparência real, não de modelo, e uma profissional Bluma real, de uniforme e com o kit da marca. Opcional: a parceira conhecida em variação, fazendo o serviço. Locação: apartamento real, bem iluminado com luz natural, sala com sofá e um canto de home office. Evitar estúdio e fundo infinito. Enquadramentos: vertical 9:16; abrir em close de detalhe (pés na bacia, unha sendo lixada) e abrir para o plano médio; selfie da protagonista falando para a câmera; plano da porta abrindo de dentro de casa; gravação de tela real do app com o dedo visível (ou screen recording com marcador de toque); close do resultado. Áudio: fala direta para a câmera com som ambiente, legendas grandes e fala natural, sem locução de TV. Ritmo: cortes a cada 1,5 a 3s, gancho resolvido até 3s, oferta falada e escrita nos últimos 4s. Duração: 25 a 30s para a versão principal, mais um corte de 15s (gancho → 3 toques → porta → oferta). Gravar também 5 aberturas alternativas (os ganchos acima) para testar sobre o mesmo miolo. Não usar números de avaliação, prazos ou preços que não sejam reais no app."
+  }
+}

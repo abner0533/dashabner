@@ -1,0 +1,259 @@
+{
+  "resumo": "A Vibe Terapias (clínica especializada em dor, atendimento na própria clínica) vende uma sessão de liberação miofascial para pernas e pés. O vídeo é uma montagem de cortes curtos da terapia sendo feita, com narração em off e legendas que seguem uma estrutura problema → solução → benefício → CTA. A copy do post usa identificação (\"Quem passa o dia em pé sabe. Quem passa o dia sentado também.\").",
+  "categorias": [
+    "servico-sendo-feito",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 7,
+  "formato": "Vídeo vertical 9:16 de demonstração do serviço: b-roll da massagem em cabine de clínica, com narração em off, legendas centralizadas, logo fixo no topo, URL fixa no rodapé e cartela final preta com o logo",
+  "duracao": "25s",
+  "gancho": {
+    "texto": "00:00–00:02: close de mãos da terapeuta segurando e massageando os dedos do pé, sem lettering. A narração abre com \"Liberação miofascial para pernas e pés.\" e o texto entra em 00:02 (\"liberação miofascial / para pernas é pés\"). A dor de verdade (\"pés cansados e pernas pesadas ao final do dia?\") só aparece em 00:04.",
+    "tipo": "Nome do serviço (técnico/descritivo), com a pergunta de dor atrasada para o 2º bloco",
+    "porQueFunciona": "Funciona só em parte. O close tátil de mãos no pé é visualmente satisfatório e para o scroll de quem já se interessa por massagem, e o nome do serviço filtra o público. Só que o gancho mais forte (a pergunta de identificação sobre pernas pesadas no fim do dia) chega aos 4s, quando boa parte das pessoas já passou. Inverter a ordem (dor primeiro, nome do serviço depois) deixaria o gancho bem mais forte."
+  },
+  "estruturaNarrativa": "PAS curto + CTA: nome do serviço → problema em forma de pergunta (pés cansados/pernas pesadas) → solução (terapia focada) → benefícios (circulação, dor, mobilidade) → promessa-síntese (relaxados e livres de dor) → CTA (agende/clique em saiba mais) → assinatura de marca (\"Liberte-se da dor\")",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:02",
+      "funcao": "Gancho visual",
+      "visual": "Close de mãos da terapeuta envolvendo e massageando os dedos do pé da cliente, toalha branca, luz quente. Logo 'Vibe Terapias – Clínica Especializada em Dor' no topo e URL no rodapé.",
+      "fala": "Liberação miofascial para pernas e pés.",
+      "textoNaTela": "vibeterapias.com.br"
+    },
+    {
+      "inicio": "00:02",
+      "fim": "00:04",
+      "funcao": "Apresentação do serviço",
+      "visual": "Close de mãos deslizando pela panturrilha tatuada, apoiada sobre uma bacia (escalda-pés). Aparece um tênis vermelho ao fundo, pouco cuidado como cenário.",
+      "fala": "",
+      "textoNaTela": "liberação miofascial / para pernas é pés"
+    },
+    {
+      "inicio": "00:04",
+      "fim": "00:06",
+      "funcao": "Problema (identificação)",
+      "visual": "Plano de cima: cliente deitada na maca de toalha, pernas esticadas, terapeuta segurando o tornozelo e a panturrilha. Brilho laranja no canto (efeito light leak).",
+      "fala": "Pés cansados e pernas pesadas ao final do dia,",
+      "textoNaTela": "pés cansados e pernas pesadas ao final do dia?"
+    },
+    {
+      "inicio": "00:06",
+      "fim": "00:08",
+      "funcao": "Autoridade / ambiente",
+      "visual": "Plano aberto: terapeuta uniformizada massageando a panturrilha da cliente em cabine decorada (espelho redondo, plantas, luminária). Mostra o profissional e a estrutura.",
+      "fala": "nossa terapia focada em pernas e pés",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:08",
+      "fim": "00:10",
+      "funcao": "Solução",
+      "visual": "Close de mãos amassando a panturrilha, câmera em movimento, toalha branca.",
+      "fala": "",
+      "textoNaTela": "nossa terapia focada em pernas e pés"
+    },
+    {
+      "inicio": "00:10",
+      "fim": "00:12",
+      "funcao": "Benefício 1",
+      "visual": "Terapeuta flexiona o pé e o joelho da cliente deitada (alongamento passivo). Logo da clínica na parede ao fundo.",
+      "fala": "aumenta a circulação e elimina as dores na região,",
+      "textoNaTela": "aumenta a circulação e elimina as dores na região"
+    },
+    {
+      "inicio": "00:12",
+      "fim": "00:14",
+      "funcao": "Benefício 1 (continuação) / variedade de profissionais",
+      "visual": "Plano médio: terapeuta homem massageando a panturrilha, cliente coberta com roupão, luz baixa.",
+      "fala": "",
+      "textoNaTela": "aumenta a circulação e elimina as dores na região"
+    },
+    {
+      "inicio": "00:14",
+      "fim": "00:16",
+      "funcao": "Benefício 2",
+      "visual": "Close escuro com luz roxa/vermelha: antebraço pressionando a panturrilha.",
+      "fala": "melhorando sua performance e mobilidade no dia a dia.",
+      "textoNaTela": "melhorando sua performance e mobilidade no dia a dia."
+    },
+    {
+      "inicio": "00:16",
+      "fim": "00:20",
+      "funcao": "Promessa-síntese",
+      "visual": "Sequência de closes: antebraço deslizando na perna, depois o pé sendo flexionado. Luz colorida e câmera tremida.",
+      "fala": "Para pernas e pés relaxados e livres de dor.",
+      "textoNaTela": "Para pernas e pés relaxados e livres de dor"
+    },
+    {
+      "inicio": "00:20",
+      "fim": "00:22",
+      "funcao": "CTA",
+      "visual": "Terapeuta de frente, uniforme com logo bordado, massageando a sola do pé da cliente.",
+      "fala": "Agende já a sua sessão na Vibe Terapias.",
+      "textoNaTela": "AGENDE JÁ SUA SESSÃO NA VIBE TERAPIAS! / [botão] CLIQUE EM \"SAIBA MAIS\""
+    },
+    {
+      "inicio": "00:22",
+      "fim": "00:23",
+      "funcao": "Transição",
+      "visual": "Desfoque/zoom escuro com o logo surgindo.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:23",
+      "fim": "00:25",
+      "funcao": "Assinatura de marca",
+      "visual": "Cartela preta com o logo Vibe Terapias e 'Clínica Especializada em Dor'.",
+      "fala": "",
+      "textoNaTela": "Clínica Especializada em Dor / Liberte-se da dor"
+    }
+  ],
+  "copy": {
+    "angulo": "Alívio de pernas e pés cansados por rotina (em pé ou sentado), com uma técnica específica (liberação miofascial) num ambiente de clínica especializada",
+    "dorOuDesejo": "Dor: pernas pesadas e pés cansados no fim do dia, para quem passa muito tempo em pé ou sentado. Desejo: leveza, relaxamento, sair da dor e se mexer melhor.",
+    "promessa": "\"Para pernas e pés relaxados e livres de dor\": aumentar a circulação, eliminar as dores e melhorar performance e mobilidade",
+    "oferta": "sem oferta explícita (sem preço, desconto ou bônus)",
+    "cta": "\"Agende já sua sessão na Vibe Terapias!\" + \"Clique em 'Saiba mais'\" (botão Saiba mais, título 'Alívio para pernas e pés')",
+    "gatilhos": [
+      "Identificação: \"Quem passa o dia em pé sabe. Quem passa o dia sentado também.\" e \"pés cansados e pernas pesadas ao final do dia?\"",
+      "Autoridade/especialização: \"Clínica Especializada em Dor\" no logo e \"liberação miofascial\" (termo técnico)",
+      "Benefício tangível: \"aumenta a circulação e elimina as dores na região\"",
+      "Prova visual: o serviço sendo feito em ambiente profissional, com terapeutas uniformizados",
+      "Urgência leve: \"Agende já\""
+    ],
+    "tomDeVoz": "Informativo e institucional, com narração em off neutra; o visual é sensorial, mas o texto é mais clínico que acolhedor",
+    "objecoesQuebradas": [
+      "\"Isso serve pra mim?\": abrange quem fica em pé e quem fica sentado",
+      "\"É só uma massagem qualquer?\": técnica nomeada e foco específico em pernas e pés",
+      "\"É profissional?\": cabine estruturada, uniforme e mais de um terapeuta"
+    ],
+    "palavrasChave": [
+      "liberação miofascial",
+      "pernas e pés",
+      "pés cansados",
+      "pernas pesadas",
+      "final do dia",
+      "circulação",
+      "livres de dor",
+      "mobilidade",
+      "agende já",
+      "liberte-se da dor"
+    ]
+  },
+  "publicoProvavel": "Adultos (principalmente mulheres de 25 a 55 anos) da região da clínica, com rotina de muito tempo em pé (comércio, saúde, salão) ou sentados (escritório), queixas de pernas pesadas e pés doloridos, buscando alívio terapêutico",
+  "pontosFortes": [
+    "Mostra o serviço sendo feito o tempo todo: muito close tátil de mãos, que é sensorial e satisfatório",
+    "Dor específica e reconhecível (pernas pesadas no fim do dia), bem amarrada pela copy do post (em pé / sentado)",
+    "Cortes a cada ~2s e variação de planos (close, plano de cima, plano aberto) mantêm o ritmo",
+    "Legenda acompanhando a narração: funciona sem som",
+    "Plano aberto da cabine e terapeutas uniformizados passam estrutura e confiança",
+    "CTA visual em formato de botão ('Clique em Saiba mais'), que reforça a ação"
+  ],
+  "pontosFracos": [
+    "Gancho fraco: abre com o nome técnico do serviço, e a pergunta de dor só chega aos 4s",
+    "Erro de digitação na primeira legenda ('pernas é pés'), que passa descuido",
+    "Promessas médicas absolutas ('elimina as dores', 'livres de dor'), com risco de reprovação na Meta e de baixa credibilidade",
+    "Sem oferta, sem preço e sem motivo para agendar agora",
+    "Imagens de qualidade irregular: escuras, tremidas, com efeitos de luz colorida e elementos que distraem (tênis, tatuagens, bacia suja)",
+    "Sem rosto da cliente nem reação/depoimento, ou seja, nenhuma prova social do resultado",
+    "Cartela final de 2–3s em tela preta desperdiça tempo de retenção",
+    "No ar há apenas 1h, com <100 impressões: não há sinal de performance ainda"
+  ],
+  "nota": 5.5,
+  "justificativaNota": "A estrutura é sólida e replicável (dor → serviço → benefícios → CTA sobre b-roll tátil, com legenda para assistir sem som), e o tema \"pernas cansadas no fim do dia\" é ótimo. A execução, porém, é mediana: gancho atrasado, typo, imagens escuras/tremidas, promessas médicas arriscadas e nenhuma oferta. Também não há dados de performance (anúncio novo, baixo volume). Vale como referência de estrutura e de tema, não de acabamento.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Abrir com uma dor física e cotidiana bem específica (pernas pesadas / pés cansados no fim do dia), mas logo no 1º segundo e não aos 4s",
+      "Montagem de b-roll do serviço sendo feito, com cortes de ~2s alternando close tátil de mãos, plano de cima e plano aberto",
+      "Narração em off + legenda sincronizada para funcionar sem som",
+      "Copy de identificação em pares no texto principal (\"Quem passa o dia em pé sabe. Quem passa o dia sentado também.\"), adaptável para rotinas da cliente Bluma",
+      "Elemento gráfico de botão no CTA, indicando exatamente onde tocar",
+      "Um plano aberto mostrando a profissional uniformizada para gerar confiança"
+    ],
+    "oQueEvitar": [
+      "Promessas terapêuticas ou médicas ('elimina dores', 'livre de dor', 'aumenta a circulação'): a Bluma deve falar de sensação (leveza, relaxar, descansar), não de tratamento",
+      "Abrir com nome técnico do serviço antes da dor",
+      "Erros de digitação e imagens escuras, tremidas ou com luz colorida exagerada que escondem o serviço",
+      "Fundo com objetos que distraem ou passam falta de higiene",
+      "Cartela final preta longa: troque por app/oferta na tela",
+      "Terminar sem oferta: a Bluma tem os 30% off no primeiro agendamento e deve usar"
+    ],
+    "adaptacaoBluma": "Transformar o 'alívio para pernas e pés na clínica' em 'spa dos pés e massagem nas pernas sem sair de casa'. A vantagem da Bluma é justamente o que o anúncio da Vibe não resolve: depois de um dia em pé ou sentado, a última coisa que a cliente quer é se deslocar até uma clínica. A estrutura fica: dor do fim do dia (1s) → contraste 'e ainda ter que sair de casa?' → profissional Bluma chegando → spa dos pés/massagem nas pernas no sofá ou na sala dela → sensação de leveza (pés pra cima, rosto relaxado) → 'Agende em 3 toques' com tela do app + 30% off no primeiro agendamento. Tom acolhedor e sofisticado, com luz natural e ambiente de casa bonito e real. Funciona para o Spa dos pés em casa e para a Massagem em casa, e pode virar série ('quem passa o dia em pé', 'quem passa o dia no home office', 'quem passou o dia de salto').",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho (dor + identificação)",
+        "visual": "Close POV: a cliente chega em casa e tira o sapato/salto, com os pés visivelmente cansados, e se joga no sofá",
+        "fala": "Passou o dia em pé... ou sentada o dia inteiro?",
+        "textoNaTela": "Fim do dia e as pernas pesando?"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:05",
+        "funcao": "Agitação (contraste com sair de casa)",
+        "visual": "Cliente no sofá olha o celular, faz cara de 'nem pensar' para chave/casaco na porta",
+        "fala": "E a última coisa que você quer agora é sair de casa.",
+        "textoNaTela": "Sair de casa de novo? Não."
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:08",
+        "funcao": "Solução / delivery",
+        "visual": "Campainha; a porta abre e a profissional Bluma uniformizada entra sorrindo com a maleta/kit de spa",
+        "fala": "Então a Bluma vai até você.",
+        "textoNaTela": "A beleza vai até você"
+      },
+      {
+        "inicio": "00:08",
+        "fim": "00:15",
+        "funcao": "Demonstração (serviço sendo feito)",
+        "visual": "Cortes de 2s: bacia de escalda-pés montada na sala, close de mãos massageando a sola do pé, plano de cima das pernas sobre a toalha, plano aberto da profissional com a cliente no sofá",
+        "fala": "Spa dos pés e massagem nas pernas, no seu sofá, no seu horário.",
+        "textoNaTela": "Spa dos pés em casa"
+      },
+      {
+        "inicio": "00:15",
+        "fim": "00:19",
+        "funcao": "Benefício sensorial / resultado",
+        "visual": "Rosto da cliente relaxado, olhos fechados; depois os pés na manta, leves, com uma xícara de chá ao lado",
+        "fala": "Pernas leves, pé pra cima e zero trânsito.",
+        "textoNaTela": "Leveza sem sair de casa"
+      },
+      {
+        "inicio": "00:19",
+        "fim": "00:23",
+        "funcao": "Oferta + como funciona",
+        "visual": "Tela do app Bluma: 3 toques para agendar spa dos pés (gravação de tela ou mão segurando o celular)",
+        "fala": "Agende em 3 toques e ganhe 30% off no seu primeiro agendamento.",
+        "textoNaTela": "Agende em 3 toques | 30% OFF no 1º agendamento"
+      },
+      {
+        "inicio": "00:23",
+        "fim": "00:25",
+        "funcao": "CTA",
+        "visual": "Cliente relaxada no sofá com o celular; logo Bluma + botão gráfico",
+        "fala": "Baixe a Bluma.",
+        "textoNaTela": "Baixe o app Bluma ↓ | Seu spa em casa"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Suas pernas também pesam mais que a sua bolsa no fim do dia?\"",
+      "\"Passei 9 horas em pé hoje. Não, eu não vou sair de casa pra fazer massagem.\" (UGC selfie)",
+      "\"Home office = 8h sentada. Meus pés pediram isso aqui.\" (corte para o spa dos pés em casa)",
+      "\"Tirou o salto? Agora coloca o pé aqui.\" (POV com bacia de escalda-pés)",
+      "\"O spa veio até a minha sala.\" (abre com a campainha e a profissional chegando)"
+    ],
+    "headlinesSugeridas": [
+      "Pernas cansadas? O spa dos pés vai até você",
+      "Fim do dia pede pé pra cima, não trânsito",
+      "Spa dos pés no seu sofá: agende em 3 toques",
+      "Passou o dia em pé? Relaxe sem sair de casa",
+      "30% off no seu primeiro spa em casa"
+    ],
+    "briefingCaptacao": "Elenco: 1 cliente (mulher de 28 a 45 anos, aparência real, roupa de casa confortável) + 1 profissional Bluma com uniforme limpo e identificado. Locação: sala ou apartamento real, bonito e organizado, com luz natural de fim de tarde ou luz quente suave; nada de luz colorida ou efeito. Kit visível e limpo: bacia de escalda-pés, toalhas brancas, óleos, manta. Enquadramentos: (1) POV tirando o sapato; (2) porta abrindo, câmera de dentro; (3) close macro de mãos na sola do pé e na panturrilha, com estabilizador ou tripé; (4) plano de cima das pernas sobre a toalha; (5) plano aberto da profissional e da cliente no sofá, para dar contexto de casa; (6) rosto relaxado em close; (7) tela do app gravada nativamente. Vertical 9:16, 20–25s, cortes de 1,5–2s, legenda sincronizada com revisão ortográfica, logo discreto e área segura livre para a UI do Reels. Gravar também uma versão UGC selfie com a própria cliente narrando para testar contra a versão b-roll + off. Captar 3 aberturas diferentes para teste A/B do gancho. Na copy, só linguagem de sensação (leveza, relaxar, descansar), sem promessa terapêutica."
+  }
+}

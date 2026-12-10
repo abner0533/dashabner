@@ -41,3 +41,11 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# espiao de anuncios: videos e frames ficam so na maquina (pesados demais para o git)
+/referencias/**/*.mp4
+/referencias/**/*.jpg
+/referencias/**/*.mp3
+
+# atalho gerado por maquina (caminhos absolutos)
+/espiao/atalho/abrir-espiao.cmd
