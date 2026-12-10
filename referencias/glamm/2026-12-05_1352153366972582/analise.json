@@ -1,0 +1,248 @@
+{
+  "resumo": "UGC-depoimento da Glamm, marketplace de profissionais de beleza com atendimento em domicílio. Uma mulher comum fala em selfie sobre a rotina em que cuida de todo mundo e deixa a si mesma para depois. Em seguida aparece a solução: logo, navegação real no app (categoria, perfil da manicure, calendário), a profissional chegando com a maleta da marca e a manicure sendo feita na mesa de casa. Fecha com ela relaxada no sofá, com as unhas feitas, e uma mensagem de autocuidado.",
+  "categorias": [
+    "ugc",
+    "depoimento",
+    "servico-sendo-feito",
+    "delivery"
+  ],
+  "relevanciaParaBluma": 9.5,
+  "formato": "UGC selfie vertical (9:16) com depoimento em primeira pessoa, intercalado com gravação de tela do app (screen recording) e B-roll do serviço em casa. Legendas dinâmicas palavra a palavra em caixa roxa da marca.",
+  "duracao": "26s",
+  "gancho": {
+    "texto": "Fala (00:00-00:02): \"Sabe o que eu percebi na minha rotina?\". Visual: selfie de perto, mulher de óculos e camiseta branca, estante de livros ao fundo, sorrindo. Legenda roxa entra logo depois (\"minha rotina? É que eu\").",
+    "tipo": "Pergunta / confissão pessoal (curiosidade + identificação)",
+    "porQueFunciona": "A pergunta abre uma conversa de amiga e promete uma descoberta, o que gera um pequeno loop de curiosidade. Logo em seguida vem uma dor quase universal do público (\"organizo tudo pra todo mundo, mas as minhas coisas ficam pra depois\"), que a mulher de 30 a 50 anos reconhece na hora. A estética nativa de story (sem cara de anúncio, pessoa real, casa real) reduz a rejeição dos primeiros segundos."
+  },
+  "estruturaNarrativa": "PAS leve em formato de depoimento: Problema (deixo meus cuidados pra depois) → Virada (\\\"mas agora não mais\\\" + logo) → Solução/demonstração (app: escolher serviço, perfil, agendar) → Prova visual (profissional chega com maleta, serviço sendo feito em casa) → Resolução emocional (relaxada no sofá, unhas feitas) → moral/assinatura de marca. Não tem CTA falado: o CTA fica no botão \\\"Baixar\\\" do anúncio.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:02",
+      "funcao": "Gancho",
+      "visual": "Selfie de perto, mulher de óculos dourados, cabelo cacheado e camiseta branca. Estante de livros ao fundo, luz natural de casa, sorrindo para a câmera.",
+      "fala": "Sabe o que eu percebi na minha rotina?",
+      "textoNaTela": "Legenda dinâmica em caixa roxa: \"minha rotina? É que eu\""
+    },
+    {
+      "inicio": "00:02",
+      "fim": "00:04",
+      "funcao": "Problema (identificação)",
+      "visual": "Mesma selfie, a câmera se mexe levemente enquanto ela caminha pela casa. Plantas e estante ao fundo.",
+      "fala": "É que eu consigo organizar tudo pra todo mundo.",
+      "textoNaTela": "\"todo mundo, mas as\""
+    },
+    {
+      "inicio": "00:04",
+      "fim": "00:07",
+      "funcao": "Agitação (dor)",
+      "visual": "Selfie em ângulo mais baixo, um gesto de mão que reforça o \"deixar pra depois\", expressão de quem confessa algo.",
+      "fala": "Mas as minhas coisas acabam ficando pra depois.",
+      "textoNaTela": "\"ficando para depois..\""
+    },
+    {
+      "inicio": "00:07",
+      "fim": "00:09",
+      "funcao": "Virada / apresentação da marca",
+      "visual": "Tela cheia roxo-escura com o logo \"glamm\" em lilás no centro.",
+      "fala": "Mas agora, não mais, porque eu conheci o app da Glamm.",
+      "textoNaTela": "Logo \"glamm\" + legenda \"Mas agora não mais,\""
+    },
+    {
+      "inicio": "00:09",
+      "fim": "00:12",
+      "funcao": "Demonstração do app (escolha do serviço)",
+      "visual": "Gravação de tela da home do app: stories de profissionais, categorias (Estética, Cílio, Depilações, Cabelos, Maquiagem, Unhas) e o card \"Recomendados para você\" com foto de unhas e a tag \"Manicure e Pedicure\" (Lu Nails Mobile).",
+      "fala": "Por ele, eu consigo escolher o serviço que eu quero",
+      "textoNaTela": "\"Por ele, eu consigo\""
+    },
+    {
+      "inicio": "00:12",
+      "fim": "00:14",
+      "funcao": "Demonstração (perfil da profissional, prova de confiança)",
+      "visual": "Perfil da profissional: foto de unhas, selo \"Verificado\", \"Manicure e Pedicure\", \"Visto por último 29s atrás\", botões \"Conversar\" e \"Agendar\", cidade Curitiba-PR e a lista de bairros atendidos.",
+      "fala": "e agendar o meu atendimento",
+      "textoNaTela": "\"eu quero\""
+    },
+    {
+      "inicio": "00:14",
+      "fim": "00:16",
+      "funcao": "Demonstração (agendamento)",
+      "visual": "Tela de agendamento: serviços \"Plástica dos pés, Manicure Clássica\", calendário de outubro de 2026 com o dia 20 selecionado, \"Selecione um horário\".",
+      "fala": "ao domicílio direto pelo celular.",
+      "textoNaTela": "\"atendimento à domicílio,\""
+    },
+    {
+      "inicio": "00:16",
+      "fim": "00:18",
+      "funcao": "Chegada / delivery (prova tangível)",
+      "visual": "Profissional de camiseta preta, sem o rosto aparecendo, apoia na mesa da casa uma maleta creme com detalhes marrons e o logo \"glamm\" em roxo, sobre uma toalha de renda floral.",
+      "fala": "E sem precisar sair de casa,",
+      "textoNaTela": "\"E sem precisar sair de\""
+    },
+    {
+      "inicio": "00:18",
+      "fim": "00:20",
+      "funcao": "Serviço sendo feito (prova social/visual)",
+      "visual": "Plano aberto: a mesma mulher, sentada à mesa da sala, sorri enquanto a manicure de luvas rosa cuida das unhas dela. Depois, plano lateral e baixo, com a estante ao fundo e foco nas mãos.",
+      "fala": "eu consegui tirar um tempinho pra cuidar de mim.",
+      "textoNaTela": "\"eu consegui tirar um\" / \"mim!\""
+    },
+    {
+      "inicio": "00:20",
+      "fim": "00:26",
+      "funcao": "Resolução emocional / moral da marca (fechamento)",
+      "visual": "Volta para a selfie: a mulher recostada no sofá, relaxada, mão no cabelo e depois no rosto, mostrando de leve as unhas escuras recém-feitas. Tom íntimo e tranquilo.",
+      "fala": "Às vezes, é só disso que a gente precisa: encontrar uma forma de cuidar da gente, mesmo na rotina.",
+      "textoNaTela": "\"a gente precisa\" / \"cuidar da gente, mesmo\" / \"na rotina\""
+    }
+  ],
+  "copy": {
+    "angulo": "Autocuidado da mulher que cuida de todo mundo: a profissional vai até você e você finalmente encaixa um tempo para si na rotina.",
+    "dorOuDesejo": "Dor: a sobrecarga mental de quem organiza a vida de todos e sempre deixa os próprios cuidados para depois. Desejo: um tempo para si sem precisar de deslocamento nem logística.",
+    "promessa": "Escolher o serviço e agendar o atendimento em domicílio pelo celular, para cuidar de si sem sair de casa.",
+    "oferta": "Sem oferta explícita (sem desconto, cupom ou frete). O único CTA é o botão \"Baixar\" e o link glamm.com.br.",
+    "cta": "Não tem CTA falado. CTA no botão do anúncio: \"Baixar\" (instalação do app). A legenda reforça o propósito da marca (\"aproximar você de quem cuida de você\").",
+    "gatilhos": [
+      "Identificação: \"eu consigo organizar tudo pra todo mundo. Mas as minhas coisas acabam ficando pra depois\"",
+      "Curiosidade: \"Sabe o que eu percebi na minha rotina?\"",
+      "Contraste antes/depois emocional: \"Mas agora, não mais\"",
+      "Prova social/autenticidade (UGC): pessoa comum, casa real, gravação de celular",
+      "Facilidade/conveniência: \"direto pelo celular\", \"sem precisar sair de casa\"",
+      "Autoridade/segurança: selo \"Verificado\" e \"Visto por último 29s atrás\" no perfil da profissional",
+      "Permissão/autocuidado: \"Às vezes, é só disso que a gente precisa\""
+    ],
+    "tomDeVoz": "Íntimo, confessional, acolhedor, de amiga para amiga. Ritmo calmo, sem urgência nem tom de venda. Legenda da marca com emojis 💜✨.",
+    "objecoesQuebradas": [
+      "\"Não tenho tempo pra ir ao salão\": o atendimento é em casa",
+      "\"Agendar é complicado\": mostra o fluxo real no app (categoria → perfil → calendário)",
+      "\"Será que a profissional é confiável?\": selo Verificado, chat (\"Conversar\") e profissional uniformizada com maleta da marca",
+      "\"Vai ser improvisado em casa\": maleta organizada, luvas e toalha passam ideia de profissionalismo"
+    ],
+    "palavrasChave": [
+      "rotina",
+      "pra depois",
+      "cuidar de mim",
+      "app",
+      "agendar",
+      "atendimento em domicílio",
+      "pelo celular",
+      "sem precisar sair de casa",
+      "tempinho",
+      "cuidar da gente"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 30 a 50 anos, mães ou profissionais com rotina de cuidado com os outros (casa, família, trabalho em home office), de classe média urbana. O anúncio mostra Curitiba-PR no perfil, o que sugere segmentação regional. Também atinge profissionais de beleza, porque o app é um marketplace.",
+  "pontosFortes": [
+    "Gancho conversacional nativo de story, sem cara de anúncio nos primeiros 7s",
+    "Dor muito específica e verdadeira para o público (a carga mental de cuidar de todos)",
+    "Mostra o produto de verdade: o screen recording do app tira a dúvida de como funciona e combina com o objetivo de instalação",
+    "Momento de chegada com a maleta da marca: branding físico e sensação de serviço profissional e seguro",
+    "A mesma protagonista do início ao fim fecha o arco (dor → serviço → relaxada com unhas feitas), o que dá credibilidade",
+    "Legendas dinâmicas na cor da marca garantem a leitura sem som e reforçam o branding o tempo todo",
+    "Duração enxuta (26s) com troca de plano a cada 2 a 3s na parte do meio"
+  ],
+  "pontosFracos": [
+    "Não tem oferta nem CTA falado: perde a chance de converter quem ficou interessado (por exemplo, o desconto da primeira vez)",
+    "O resultado (unhas feitas) quase não aparece; falta um close bonito das mãos no fim",
+    "Os 2s de tela roxa com o logo cortam o ritmo UGC e podem fazer a pessoa pular o vídeo",
+    "As telas do app passam rápido e trazem informação demais (lista de bairros, calendário), sem destaque nos toques",
+    "O app mostra \"Local fixo\" e uma marca de terceiros (\"Lu Nails Mobile\"), o que dilui a marca e confunde sobre o domicílio",
+    "A frase final é genérica e pouco memorável; não fecha com o benefício nem com o nome da marca",
+    "Erro de grafia na legenda (\"atendimento à domicílio\")"
+  ],
+  "nota": 7.5,
+  "justificativaNota": "É uma estrutura muito sólida e replicável de UGC-depoimento + demo do app + serviço em casa, com um gancho de identificação forte e um arco narrativo completo com a mesma protagonista. Perde pontos pela falta de oferta e de CTA, pelo corte de ritmo da tela de logo, pelo resultado pouco mostrado e pelas telas de app pouco didáticas. O anúncio tem só 6 dias no ar, então ainda não há sinal de longevidade/performance.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Arco com a MESMA protagonista: selfie com a dor → profissional chegando → serviço na casa dela → selfie relaxada com o resultado",
+      "Gancho em forma de confissão/pergunta, com uma dor de carga mental (cuidar de todos e esquecer de si)",
+      "Inserir um screen recording curto do app no meio do vídeo, provando o \"agende em poucos toques\"",
+      "Plano da chegada: a profissional apoiando o kit/maleta da marca na mesa da cliente (branding físico)",
+      "Legendas dinâmicas palavra a palavra na cor da marca, para assistir sem som",
+      "Cenário de casa real (sala, mesa de jantar, sofá) em vez de estúdio"
+    ],
+    "oQueEvitar": [
+      "Tela cheia só com o logo no meio do vídeo: prefira o logo sobreposto ao plano do app ou da maleta",
+      "Telas do app poluídas ou com dados de terceiros e endereços; grave um fluxo limpo, com zoom nos toques",
+      "Terminar sem oferta e sem CTA falado: o objetivo é instalação e primeiro agendamento",
+      "Deixar o resultado sem close: o produto final (unha, pés, relaxamento) precisa aparecer bonito",
+      "Prometer tempo de chegada, disponibilidade imediata ou cobertura que a Bluma não garanta em todas as regiões",
+      "Erros de português nas legendas, que ferem o toque de sofisticação da marca"
+    ],
+    "adaptacaoBluma": "Transformar a estrutura num UGC \"a mulher que cuida de todo mundo\" para manicure/pedicure ou spa dos pés em casa. Ela confessa a dor, mostra o app da Bluma marcando o serviço em 3 toques (prova do claim \"Agende em 3 toques\"), a profissional Bluma chega à porta com o kit e o atendimento acontece na sala ou no home office. Fecha com close das unhas ou dos pés e ela relaxada, encerrando com o benefício (\"a beleza vai até você\") e a oferta \"30% off no seu primeiro agendamento\" falada e na tela. Variações: versão home office (ela em reunião de câmera desligada fazendo as unhas), versão massagem (do ombro tenso ao sofá relaxada) e versão spa dos pés (\"meu spa em casa\"). O tom deve ser acolhedor e um pouco mais sofisticado que o da Glamm: luz natural, toalhas e kit bem cuidados.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho (confissão)",
+        "visual": "Selfie de perto, mulher de 35 a 45 anos em casa, com notebook aberto e brinquedos/agenda ao fundo, falando baixinho como quem conta um segredo.",
+        "fala": "Quando foi a última vez que você marcou alguma coisa só pra você?",
+        "textoNaTela": "Quando foi a última vez que você marcou algo só pra você?"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:07",
+        "funcao": "Problema / agitação",
+        "visual": "Ela vira a câmera e mostra as mãos com as unhas descascadas, depois a agenda cheia na tela do celular.",
+        "fala": "Eu lembro da consulta de todo mundo aqui em casa… a minha unha tá assim há três semanas.",
+        "textoNaTela": "a agenda de todo mundo ✔️ a minha ✖️"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:12",
+        "funcao": "Solução / demonstração do app",
+        "visual": "Screen recording limpo do app Bluma com zoom: toque em \"Manicure\" → escolhe o horário → confirma. Contador \"1, 2, 3 toques\" animado. Logo Bluma pequeno no canto.",
+        "fala": "Aí eu fiz o que eu faço pra todo mundo: agendei. Três toques no app da Bluma.",
+        "textoNaTela": "1 toque · 2 toques · 3 toques ✨"
+      },
+      {
+        "inicio": "00:12",
+        "fim": "00:15",
+        "funcao": "Chegada (delivery)",
+        "visual": "Campainha/porta abrindo do ponto de vista dela; a profissional Bluma sorri e apoia o kit da marca na mesa, abrindo e mostrando os materiais organizados.",
+        "fala": "E quem veio até mim foi a beleza.",
+        "textoNaTela": "A beleza vai até você"
+      },
+      {
+        "inicio": "00:15",
+        "fim": "00:20",
+        "funcao": "Serviço sendo feito",
+        "visual": "Plano aberto da mesa de casa com a cliente sorrindo; close das mãos na lixa e no esmalte; ela tomando um café enquanto é atendida.",
+        "fala": "Sem trânsito, sem esperar em salão, no meu horário.",
+        "textoNaTela": "sem trânsito · sem espera · no seu horário"
+      },
+      {
+        "inicio": "00:20",
+        "fim": "00:24",
+        "funcao": "Resultado / resolução emocional",
+        "visual": "Close das unhas prontas na luz da janela; volta para a selfie no sofá, relaxada, mostrando as mãos.",
+        "fala": "Meia hora pra mim. Parece pouco, mas mudou meu dia.",
+        "textoNaTela": "um tempinho só seu 💜"
+      },
+      {
+        "inicio": "00:24",
+        "fim": "00:28",
+        "funcao": "Oferta + CTA",
+        "visual": "Selfie apontando para baixo, com a tela final mostrando o app, o selo de 30% OFF e o botão de baixar.",
+        "fala": "Baixa o app da Bluma: no primeiro agendamento tem 30% off.",
+        "textoNaTela": "30% OFF no seu 1º agendamento · Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Eu marco o dentista do marido, a vacina do filho… e a minha unha?\"",
+      "\"Fiz as unhas entre duas reuniões e ninguém percebeu.\" (versão home office)",
+      "\"O salão veio até a minha sala. Olha isso.\" (abrindo a porta para a profissional)",
+      "\"Três toques. Foi isso que eu levei pra marcar meu spa dos pés.\"",
+      "\"Se você também deixa você pra depois, assiste até o final.\""
+    ],
+    "headlinesSugeridas": [
+      "Você cuida de todo mundo. Deixa a Bluma cuidar de você.",
+      "A beleza vai até você, em 3 toques.",
+      "Seu momento de autocuidado, sem sair de casa.",
+      "Manicure no seu horário, na sua sala. 30% off no primeiro agendamento.",
+      "Seu spa em casa, enquanto a rotina espera."
+    ],
+    "briefingCaptacao": "Elenco: uma creator ou cliente real de 30 a 45 anos, com cara de mulher comum de rotina cheia (sem visual de influenciadora), mais uma profissional Bluma uniformizada. Locação: apartamento real com luz natural (sala com mesa e sofá) e cantinho de home office opcional. Equipamento: celular na vertical 9:16; selfies na mão (frontal) e B-roll com a câmera traseira apoiada ou na mão de terceiro. Planos obrigatórios: selfie de gancho (rosto ocupando 60% do quadro), close das unhas antes, screen recording limpo do app (conta de teste, sem dados pessoais, com zoom nos toques), porta abrindo/chegada com o kit Bluma, plano aberto do atendimento, 2 ou 3 closes de mãos e esmalte, close do resultado na luz da janela e selfie final relaxada. Duração-alvo: 25 a 30s, com corte a cada 2 a 3s no miolo e sem tela cheia de logo. Áudio: fala natural ao celular, sem trilha alta; legendas dinâmicas na paleta da Bluma, revisadas. Grave 3 ou 4 ganchos diferentes na mesma diária para teste A/B, além de variações por serviço (unha, spa dos pés, massagem)."
+  }
+}

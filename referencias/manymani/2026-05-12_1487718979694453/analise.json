@@ -1,0 +1,156 @@
+{
+  "resumo": "Criativo estático da ManyMani, marca brasileira de adesivos para unhas, que mostra só o resultado: uma mão com unhas curtas e arredondadas em rosa-pink brilhante, sobre fundo rosa-claro, com a manga de um suéter preto canelado. A imagem não tem nenhum texto. A venda fica toda no visual (\"isso parece esmalte de salão\"). O apoio verbal vem só do título \"ManyMani\", de um texto de marca que aparece no card (\"adesivos para unhas: práticos, duráveis e fáceis de aplicar… feita em casa\") e do CTA \"Shop Now\". O anúncio está ativo desde 12/05/2026, há 212 dias, e tem várias versões, o que indica que o formato de foto limpa de resultado está segurando performance.",
+  "categorias": [
+    "servico-sendo-feito",
+    "outro"
+  ],
+  "relevanciaParaBluma": 6,
+  "formato": "Estático 1:1 (quadrado), foto de produto/resultado em close de mão (\"hand shot\"), sem lettering, estética clean de e-commerce de beleza. O anúncio tem várias versões; só uma imagem foi analisada.",
+  "duracao": "Não se aplica: imagem estática, sem vídeo e sem áudio.",
+  "gancho": {
+    "texto": "Não há texto na tela nem fala. O gancho é 100% visual: o contraste de unhas pink vibrantes e brilhantes contra o fundo rosa-pastel e a manga preta. O que segura o olhar é a cor saturada no centro do quadro.",
+    "tipo": "Prova visual de resultado (desejo estético / color pop)",
+    "porQueFunciona": "No feed, uma mão com unha recém-feita é reconhecida em menos de 1 segundo pelo público feminino e ativa o desejo de \"quero minha unha assim\". O preto da manga emoldura os dedos e aumenta o contraste da cor. Sem texto, o anúncio parece post orgânico de nail art e não anúncio, o que reduz a rejeição. A pose natural, com a mão segurando a manga, passa casualidade e não estúdio de catálogo."
+  },
+  "estruturaNarrativa": "Demonstração de resultado em um único frame (\\\"só o depois\\\"). Não há problema, agitação nem prova social na peça. A narrativa fica implícita: o desejo é despertado pela imagem e o texto do anúncio (praticidade, durabilidade, \\\"feita em casa\\\") e o CTA fazem a conversão.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Gancho + demonstração de resultado (peça estática única)",
+      "visual": "Close 1:1 de uma mão esquerda feminina, levemente inclinada, com os dedos dobrados segurando a borda de uma manga de suéter preto canelado. As cinco unhas são curtas, arredondadas e pintadas (adesivo) em rosa-pink brilhante com reflexo de luz. O fundo é rosa-claro liso. Luz suave e frontal, sem sombras duras e sem produto/embalagem aparente.",
+      "fala": "",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Identificação de marca + CTA (moldura do anúncio, fora da imagem)",
+      "visual": "Card padrão do Meta: nome da página ManyMani, link MANYMANI.COM.BR e botão de compra.",
+      "fala": "",
+      "textoNaTela": "Título: \"ManyMani\" | Descrição/texto de marca: \"ManyMani é uma marca brasileira de adesivos para unhas: práticos, duráveis e fáceis de aplicar, para uma nail art moderna e sem complicação feita em casa.\" | CTA: \"Shop Now\""
+    }
+  ],
+  "copy": {
+    "angulo": "Unha de salão sem sair de casa e sem complicação. O resultado visual parece esmalte profissional, mas é um adesivo que a própria cliente aplica.",
+    "dorOuDesejo": "Desejo: ter unhas bonitas, coloridas e bem-feitas o tempo todo. A dor está implícita: falta de tempo e de habilidade para fazer a unha, e esmalte que lasca.",
+    "promessa": "Unhas com acabamento de nail art moderna, duráveis e fáceis de aplicar em casa (segundo o texto de marca do card).",
+    "oferta": "Sem oferta explícita: não há desconto, frete ou bônus visíveis.",
+    "cta": "\"Shop Now\" (Comprar agora), que leva para manymani.com.br",
+    "gatilhos": [
+      "Desejo/estética: a imagem de unhas pink brilhantes funciona como \"objeto de desejo\" sem precisar de palavras",
+      "Facilidade: \"práticos… fáceis de aplicar\"",
+      "Durabilidade: \"duráveis\"",
+      "Autonomia/conveniência: \"sem complicação feita em casa\"",
+      "Identidade nacional: \"marca brasileira\""
+    ],
+    "tomDeVoz": "Clean, moderno e minimalista, com estética de marca DTC de beleza. O visual é que fala, e o texto é curto e descritivo.",
+    "objecoesQuebradas": [
+      "\"É difícil de aplicar\": \"fáceis de aplicar\"",
+      "\"Adesivo descola rápido\": \"duráveis\"",
+      "\"Adesivo fica com cara de falso\": rebatido visualmente pelo acabamento brilhante e uniforme da foto",
+      "\"Preciso ir ao salão\": \"feita em casa\""
+    ],
+    "palavrasChave": [
+      "adesivos para unhas",
+      "práticos",
+      "duráveis",
+      "fáceis de aplicar",
+      "nail art moderna",
+      "sem complicação",
+      "feita em casa",
+      "marca brasileira"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 18 a 40 anos, urbanas, ligadas em tendências de nail art e compras online, que querem unha bonita sem ir ao salão ou sem gastar com manutenção frequente. Há sobreposição forte com o público da Bluma, mas com perfil mais \\\"faça você mesma\\\" e ticket menor. Observação: a página da Biblioteca foi aberta com o filtro de país \\\"Estados Unidos\\\", então não dá para confirmar a segmentação geográfica pelos dados disponíveis. As plataformas também não foram informadas.",
+  "pontosFortes": [
+    "Leitura instantânea: o assunto (unha bonita) é entendido em menos de 1 segundo, mesmo com o som desligado e rolando rápido",
+    "Cor saturada no centro do quadro contra fundo neutro e manga preta: alto contraste e \"parada de dedo\" no feed",
+    "Parece conteúdo orgânico de Instagram e não anúncio, o que reduz a rejeição",
+    "Pose natural (mão segurando a manga), que traz casualidade e um tom de vida real",
+    "Longevidade (212 dias ativo, várias versões) sugere que o formato de foto limpa de resultado é barato de produzir, fácil de variar por cor e performa"
+  ],
+  "pontosFracos": [
+    "Zero texto na imagem: não comunica o diferencial (adesivo, em casa, durável). Quem não lê a legenda pode achar que é esmalte comum ou anúncio de salão",
+    "Sem oferta nem urgência: depende 100% do desejo estético para converter",
+    "Sem prova social, antes/depois ou processo, o que não ajuda a vencer a desconfiança sobre durabilidade do adesivo",
+    "CTA genérico em inglês (\"Shop Now\") para uma marca brasileira",
+    "Identidade de marca fraca dentro da imagem: sem logo, sem cor-assinatura além do rosa, fácil de confundir com qualquer marca de unhas"
+  ],
+  "nota": 6,
+  "justificativaNota": "Como referência de execução visual, é forte: foto limpa, contraste bom, leitura imediata, e está no ar há mais de 200 dias. Como criativo completo, é raso: não tem gancho verbal, proposta clara na peça, oferta nem prova. Para a Bluma, o valor está no \\\"frame de resultado\\\" que pode virar thumbnail, primeiro frame de vídeo ou estático de remarketing, e não na peça como um todo.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Mão em close como herói da peça: o resultado da manicure ocupa o centro, sem distrações",
+      "Fórmula de contraste: cor da unha vibrante + fundo liso em tom pastel + peça de roupa escura emoldurando o pulso",
+      "Pose casual de vida real (mão segurando a manga do moletom, a xícara ou a borda do notebook), sem pose rígida de catálogo",
+      "Sistema de variações: a mesma composição fotografada em várias cores e estilos (nude, vermelho, francesinha, pink) para testar e renovar o criativo sem novo conceito",
+      "Usar o \"frame do resultado\" como primeiro frame de vídeos e como estático de remarketing"
+    ],
+    "oQueEvitar": [
+      "Publicar a imagem sem nenhum lettering: para a Bluma, o diferencial (\"a profissional vai até você\") não aparece só na unha, e sem isso a peça vira anúncio genérico de esmalte",
+      "Copiar a foto, a cor ou a pose idênticas da ManyMani. Crie composições próprias com a paleta e os cenários da Bluma",
+      "CTA genérico em inglês. Use CTA em português, ligado ao app (\"Agende em 3 toques\", \"Baixe o app\")",
+      "Prometer durabilidade específica (\"dura 3 semanas\") sem dado real do serviço. Fale de acabamento profissional, não de prazo",
+      "Foto excessivamente retocada ou com unha de stock: a Bluma vende serviço real, então o resultado precisa ser de uma cliente/profissional real"
+    ],
+    "adaptacaoBluma": "A ManyMani vende \"unha bonita feita em casa, por você mesma\". A Bluma vende \"unha bonita feita em casa, por uma profissional\". Essa é a virada de ângulo: aproveitar o mesmo desejo visual (a mão perfeita em close) e resolver a objeção que o adesivo não resolve, que é ter acabamento de salão sem precisar fazer sozinha nem sair de casa. Na prática: (1) Estático de resultado em casa, com close da mão recém-feita apoiada em um elemento doméstico reconhecível (manga de moletom, caneca, teclado do notebook para \"Unha no seu home office\", braço do sofá), lettering curto \"Feita na sua sala. Por uma profissional.\" e selo \"30% off no 1º agendamento\". (2) Carrossel ou vídeo de 6 a 10 s que começa no mesmo frame de resultado e volta para mostrar a profissional chegando e fazendo a unha na mesa da cliente (estrutura resultado → processo → app). (3) Série de variações por cor/estilo, como a ManyMani faz, mas com o nome do serviço Bluma e cenário de casa diferente em cada uma, para renovar criativo com custo baixo. O tom continua acolhedor e sofisticado: fundo pastel, luz natural, nada de preço gritado.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho: resultado",
+        "visual": "Close da mão com unhas recém-feitas (cor vibrante) segurando a manga do moletom, com fundo do sofá ou da parede da sala em tom claro. Luz natural de janela.",
+        "fala": "",
+        "textoNaTela": "Essa unha foi feita no meu sofá."
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:05",
+        "funcao": "Revelação / delivery",
+        "visual": "Corte para a porta: a profissional Bluma chega com a maleta, a cliente abre de pantufa e sorri. Plano médio, gravado no celular.",
+        "fala": "",
+        "textoNaTela": "A manicure veio até mim."
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:09",
+        "funcao": "Demonstração do serviço",
+        "visual": "Sequência rápida de 3 a 4 cortes: a profissional lixando, passando a base e fazendo o acabamento na mesa da sala. A cliente com a outra mão no celular ou tomando café.",
+        "fala": "",
+        "textoNaTela": "Acabamento de salão, sem sair de casa."
+      },
+      {
+        "inicio": "00:09",
+        "fim": "00:12",
+        "funcao": "Facilidade / app",
+        "visual": "Tela do celular mostrando o app da Bluma: escolhe serviço → horário → confirma (3 toques visíveis).",
+        "fala": "",
+        "textoNaTela": "Agende em 3 toques."
+      },
+      {
+        "inicio": "00:12",
+        "fim": "00:15",
+        "funcao": "Oferta + CTA",
+        "visual": "Volta ao frame inicial: a mesma mão em close, agora mexendo os dedos ou girando para mostrar o brilho. Logo Bluma no canto.",
+        "fala": "",
+        "textoNaTela": "30% off no seu primeiro agendamento • Baixe o app Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Essa unha foi feita no meu sofá.\"",
+      "\"Fiz a unha entre duas reuniões, sem sair do home office.\"",
+      "\"Unha de salão. Pantufa nos pés.\"",
+      "\"Quem fez? Uma manicure que veio até a minha casa.\"",
+      "\"Parei de escolher entre fazer a unha e ter tempo pra mim.\""
+    ],
+    "headlinesSugeridas": [
+      "Unha de salão, feita na sua sala",
+      "A manicure vai até você. Você só escolhe a cor.",
+      "Unha feita no seu home office, em 3 toques",
+      "Seu momento de cuidado, sem sair de casa",
+      "30% off na sua primeira manicure em casa"
+    ],
+    "briefingCaptacao": "Elenco: 2 ou 3 mulheres reais de 25 a 50 anos (clientes ou perfil de cliente) e 1 profissional Bluma de uniforme/identidade da marca. Mãos com cutícula bem-feita e unhas de comprimento natural, curtas ou médias. Locação: apartamento real com luz natural (sala, sofá, mesa de home office). Evite fundo de estúdio; use parede ou tecido em tom pastel como fundo do close. Figurino: moletom ou suéter canelado de cor escura ou neutra para emoldurar a mão (contraste com a cor da unha), e pantufa nos planos abertos para reforçar o \"em casa\". Enquadramentos: (a) close 1:1 e 4:5 da mão em pose casual (segurando a manga, a caneca, a borda do notebook), fotografado e também em vídeo de 3 s com leve movimento dos dedos para pegar o brilho; (b) plano detalhe do processo (lixa, base, pincel); (c) plano médio da chegada na porta; (d) tela do app gravada limpa. Variações: fotografar a mesma composição em 4 a 6 cores (nude, vermelho, pink, francesinha, cor da estação) para montar a série de estáticos. Formato e ritmo: estáticos 1:1 e 4:5; vídeos de 9:16, entre 10 e 15 s, cortes a cada 1,5 a 2,5 s, com o primeiro frame sempre sendo o resultado. Lettering curto, até 6 palavras por tela, fonte da marca, sem poluir o close."
+  }
+}

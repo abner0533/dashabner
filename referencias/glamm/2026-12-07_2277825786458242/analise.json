@@ -1,0 +1,257 @@
+{
+  "resumo": "A Glamm vende manicure (e escova, maquiagem e cílios) em casa, em São Paulo. O anúncio é um depoimento UGC em voz off: uma cliente que virou mãe recentemente conta que estava sem fazer a unha por causa da rotina. A imagem acompanha a jornada inteira: chegada da profissional com mala à porta, paramentação (propé, luvas, touca, máscara), montagem da mesa na varanda, procedimento e resultado. A copy reforça que dá para escolher a profissional pelo perfil e pelas avaliações e agendar pelo WhatsApp, \"sem trânsito e sem espera\".",
+  "categorias": [
+    "depoimento",
+    "delivery",
+    "servico-sendo-feito",
+    "ugc"
+  ],
+  "relevanciaParaBluma": 10,
+  "formato": "UGC/depoimento em voz off com b-roll de celular na vertical. Abre com tela dividida (trend de \"mão no rosto mostrando a unha\"), passa por um cartão rápido de marca e segue com a sequência chegada → preparo → serviço → resultado. Legendas palavra a palavra em fonte serifada branca, centralizadas no terço inferior.",
+  "duracao": "29.8s (~30s)",
+  "gancho": {
+    "texto": "Visual (0–3s): tela dividida em duas, com duas mulheres sorrindo e cobrindo parte do rosto com a mão, mostrando unhas nude recém-feitas (trend de Reels). Legenda que aparece: \"pra isso na minha própria c[asa]\". Fala: \"A minha unha estava há muito tempo sem fazer por conta da rotina corrida...\"",
+    "tipo": "Dor identificável (falta de tempo) + prova visual do resultado logo de cara (trend nativa)",
+    "porQueFunciona": "O primeiro frame já entrega o resultado (unha bonita) num formato que a pessoa reconhece do feed orgânico, então não parece anúncio. A fala abre com uma dor universal do público (\"rotina corrida\", \"há muito tempo sem fazer\"), e a mulher que se reconhece nisso continua assistindo. Mostrar o resultado antes de contar a história também gera curiosidade sobre como chegou ali."
+  },
+  "estruturaNarrativa": "Depoimento em jornada (antes → chegada → experiência → objeção vencida → resultado), quase um PAS narrado em 1ª pessoa: dor (rotina, sem tempo) → solução testada (Glamm) → momento de confiança (profissional organizando o material) → objeção pessoal (bebê, medo de atendimento em casa) → diferencial (escolher pelo app, premium) → prova (resultado).",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:03",
+      "funcao": "Gancho (resultado + trend)",
+      "visual": "Tela dividida: em cima, mulher de batom vermelho cobrindo metade do rosto com a mão aberta, unhas nude rosadas e aliança; embaixo, outra mulher sorrindo e cobrindo o rosto com as duas mãos. Fundo neutro de casa, filmado no celular.",
+      "fala": "A minha unha estava há muito tempo sem fazer por conta da rotina corrida,",
+      "textoNaTela": "\"pra isso na minha própria c...\" (legenda palavra a palavra, parcialmente cortada no frame)"
+    },
+    {
+      "inicio": "00:03",
+      "fim": "00:05",
+      "funcao": "Branding",
+      "visual": "Cartão sólido roxo-escuro com o logo \"glamm\" em lilás no centro.",
+      "fala": "então resolvi testar o atendimento da Glamm",
+      "textoNaTela": "glamm / \"resolvi\""
+    },
+    {
+      "inicio": "00:05",
+      "fim": "00:07",
+      "funcao": "Chegada (delivery)",
+      "visual": "Plano a partir de dentro do apartamento, com a porta aberta: a profissional, de casaco preto e conjunto bege, chega no hall com mala de rodinhas e frasqueira, olhando o celular. Capacho de \"Bem-vindo\".",
+      "fala": "e deu super certo.",
+      "textoNaTela": "\"deu\""
+    },
+    {
+      "inicio": "00:07",
+      "fim": "00:11",
+      "funcao": "Confiança / cuidado",
+      "visual": "A profissional, de touca descartável, calça propé na porta ao lado da mala. Depois vem um close do corpo dela com a mala e a frasqueira aberta.",
+      "fala": "Quando a profissional chegou e começou a organizar todo o material,",
+      "textoNaTela": "\"chegou\" / \"eu\""
+    },
+    {
+      "inicio": "00:11",
+      "fim": "00:13",
+      "funcao": "Higiene / profissionalismo",
+      "visual": "A profissional calçando luvas pink perto da janela da varanda, com prédios ao fundo.",
+      "fala": "eu já pensei, é exatamente isso que eu estava procurando.",
+      "textoNaTela": "\"eu\""
+    },
+    {
+      "inicio": "00:13",
+      "fim": "00:16",
+      "funcao": "Experiência (plano aberto)",
+      "visual": "Plano aberto na varanda: a profissional de costas, de touca e máscara, e a cliente de vestido vinho sorrindo, com as mãos sobre uma mesinha forrada.",
+      "fala": "Depois que tive um bebê e sair de casa para qualquer compromisso",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:16",
+      "fim": "00:19",
+      "funcao": "Demonstração / estrutura profissional",
+      "visual": "Close da mesa: cabine LED, lixa elétrica, esmaltes, kit embalado. Logo depois, a cabine acesa em azul.",
+      "fala": "ficou bem mais difícil, e tinha medo de receber",
+      "textoNaTela": "\"tinha\""
+    },
+    {
+      "inicio": "00:19",
+      "fim": "00:21",
+      "funcao": "Objeção (medo do atendimento em casa) com prova visual de cuidado",
+      "visual": "Macro do alicate tirando cutícula, com as mãos de luva pink segurando o dedo da cliente.",
+      "fala": "qualquer tipo de atendimento em casa.",
+      "textoNaTela": "\"atendimento\""
+    },
+    {
+      "inicio": "00:21",
+      "fim": "00:24",
+      "funcao": "Diferencial (escolha pelo app + premium)",
+      "visual": "Plano de cima: a profissional de máscara agitando o esmalte, mesa organizada, cliente com a mão estendida.",
+      "fala": "Então poder escolher uma manicure pelo aplicativo",
+      "textoNaTela": "\"manicure\""
+    },
+    {
+      "inicio": "00:24",
+      "fim": "00:28",
+      "funcao": "Demonstração (satisfação visual)",
+      "visual": "Macro do pincel com esmalte rosé glitter/magnético encostando na unha. Depois, a aplicação vista de cima, com a profissional concentrada.",
+      "fala": "e receber esse atendimento premium aqui em casa faz toda a diferença para mim.",
+      "textoNaTela": "\"esse\""
+    },
+    {
+      "inicio": "00:28",
+      "fim": "00:30",
+      "funcao": "Prova / resultado + CTA implícito",
+      "visual": "Close das duas mãos com unhas curtas em rosé brilhante (efeito magnético), contra parede cinza.",
+      "fala": "E o resultado fala por si só.",
+      "textoNaTela": "(sem lettering de CTA no vídeo; o CTA é o botão \"Agendar agora\")"
+    }
+  ],
+  "copy": {
+    "angulo": "Depoimento de mãe ocupada: a beleza volta para a rotina sem sair de casa, com segurança (você escolhe quem entra na sua casa).",
+    "dorOuDesejo": "Dor: rotina corrida e maternidade impedem o autocuidado (\"há muito tempo sem fazer\"), e há medo de receber um desconhecido em casa. Desejo: voltar a se cuidar com conforto e qualidade de salão.",
+    "promessa": "Atendimento premium de manicure na sua casa, com uma profissional que você escolhe pelo perfil e pelas avaliações. Sem trânsito e sem espera.",
+    "oferta": "Sem oferta explícita (nenhum desconto, cupom ou bônus no vídeo nem no texto).",
+    "cta": "Botão \"Agendar agora\" (link glamm.com.br). O texto diz que o agendamento é pelo WhatsApp, mas a fala diz \"pelo aplicativo\".",
+    "gatilhos": [
+      "Identificação: \"por conta da rotina corrida\" / \"depois que tive um bebê\"",
+      "Prova social/depoimento: relato em 1ª pessoa de uma cliente real",
+      "Segurança/controle: \"você escolhe a profissional pelo perfil e pelas avaliações antes de marcar\"",
+      "Autoridade/profissionalismo: propé, touca, máscara, luvas e cabine LED aparecendo na tela",
+      "Exclusividade: \"atendimento premium aqui em casa\"",
+      "Prova visual: \"E o resultado fala por si só\" com close da unha pronta",
+      "Comodidade: \"Sem trânsito e sem espera\""
+    ],
+    "tomDeVoz": "Íntimo, calmo e confessional, de amiga contando uma descoberta. Levemente aspiracional (\"premium\") sem ser agressivo.",
+    "objecoesQuebradas": [
+      "\"Não tenho tempo\": a profissional vem até você",
+      "\"Tenho medo de receber estranho em casa\": você escolhe pelo perfil e pelas avaliações",
+      "\"Em casa não fica tão bom/higiênico quanto no salão\": paramentação completa, material organizado, cabine LED",
+      "\"Com bebê não consigo sair\": o atendimento acontece na varanda de casa"
+    ],
+    "palavrasChave": [
+      "manicure em casa",
+      "rotina corrida",
+      "bebê",
+      "profissional",
+      "escolher pelo aplicativo",
+      "atendimento premium",
+      "avaliações",
+      "sem trânsito",
+      "sem espera",
+      "São Paulo"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 28 a 45 anos em São Paulo, de classe média-alta, morando em apartamento, mães recentes ou profissionais com rotina apertada, que já fazem unha em gel/esmalte e valorizam higiene e segurança.",
+  "pontosFortes": [
+    "Mostra a jornada completa da \"entrega\" do serviço (porta → propé → luvas → mesa → resultado), o que torna o conceito de beleza em domicílio concreto e crível",
+    "Trata de frente a maior objeção da categoria, que é o medo de receber alguém em casa, e responde com controle (perfil e avaliações)",
+    "O recorte da maternidade gera identificação forte e dá um motivo real para o serviço em casa",
+    "A higiene visível (touca, máscara, luvas, propé) prova o profissionalismo sem precisar falar disso",
+    "Os macros satisfatórios (alicate, pincel com esmalte magnético) seguram a atenção no meio do vídeo",
+    "Legenda palavra a palavra garante entendimento sem som",
+    "Fecha com o resultado no close, prova antes do clique"
+  ],
+  "pontosFracos": [
+    "Não tem oferta nem urgência: depende só do desejo para converter",
+    "Não há CTA falado nem lettering no final, e o vídeo termina sem dizer o que fazer",
+    "Inconsistência: a fala diz \"pelo aplicativo\" e o texto do anúncio diz \"agenda pelo WhatsApp\"",
+    "O cartão de logo aos 3s quebra o ritmo nativo e denuncia que é anúncio logo cedo",
+    "A cliente do depoimento não aparece falando para a câmera (só voz off), o que tira um pouco da força da prova social",
+    "A legenda de uma palavra por vez fica fragmentada (\"eu\", \"esse\") e não reforça mensagem-chave nenhuma",
+    "O gancho em tela dividida com duas mulheres diferentes pode confundir sobre quem está dando o depoimento"
+  ],
+  "nota": 8,
+  "justificativaNota": "É uma estrutura muito sólida para a categoria: une depoimento, delivery e serviço sendo feito em 30s, com ganchos de identificação e quebra da objeção principal (segurança). Perde pontos pela ausência de oferta e de CTA claro, pelo cartão de marca que quebra o clima nativo e pela inconsistência app/WhatsApp. O anúncio está há só 4 dias no ar, então ainda não dá para inferir performance pelo tempo de veiculação.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Estrutura de jornada em domicílio: chegada à porta → cuidado ao entrar → montagem do espaço → serviço → resultado. É o \"unboxing\" do serviço da Bluma",
+      "Depoimento em voz off de uma persona específica (mãe recente, home office) sobre um b-roll de celular, em vez de um depoimento genérico",
+      "Quebrar a objeção de segurança com um mecanismo concreto do produto, mostrado e falado",
+      "Mostrar protocolos de higiene sem narrá-los (propé, luvas, material lacrado)",
+      "Ter pelo menos um macro satisfatório no meio do vídeo (pincel, esfoliação no spa dos pés, óleo na massagem) para segurar a retenção",
+      "Mostrar o resultado no primeiro e no último frame (loop visual)",
+      "Legendas grandes e legíveis para assistir sem som"
+    ],
+    "oQueEvitar": [
+      "Cartão de logo cheio de tela nos primeiros segundos: prefira o logo pequeno no canto ou só no final",
+      "Terminar sem CTA. A Bluma deve fechar com \"Agende em 3 toques\" + \"30% off no primeiro agendamento\" falado e na tela",
+      "Contradizer o canal de agendamento (a Bluma é app, então tudo deve levar ao download)",
+      "Prometer \"premium\" ou \"escolher pelas avaliações\" se o app da Bluma não tiver perfil/avaliação de profissional visível. Use só os diferenciais que existem de fato",
+      "Legenda de uma palavra por vez que não carrega mensagem. Prefira frases curtas com as palavras-chave destacadas",
+      "Gravar com depoente fictícia como se fosse real: use clientes reais com autorização ou deixe claro que é uma dramatização"
+    ],
+    "adaptacaoBluma": "Transformar a estrutura em \"o dia em que a beleza tocou a campainha\". Persona principal: mulher de home office ou mãe com bebê pequeno que não consegue encaixar o salão. A câmera fica dentro de casa e mostra a profissional Bluma chegando (campainha/porta, \"Bem-vindo\"), os cuidados ao entrar e a montagem do espaço na sala ou na varanda. O serviço acontece enquanto a cliente segue a vida (notebook aberto, bebê dormindo no carrinho ao lado). A objeção de segurança deve ser respondida com o que o app da Bluma realmente oferece (ex.: ver quem vem, profissionais verificadas, se for verdade). Fechar com o diferencial que a Glamm não usa: oferta de primeira compra e agendamento em 3 toques no app. Vale replicar a estrutura para spa dos pés (macro da esfoliação/hidratação) e massagem (a maca sendo montada na sala vira o momento de \"chegada\").",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho (resultado + identificação)",
+        "visual": "Selfie vertical: a cliente no sofá, de moletom, com o notebook no colo, levanta a mão para a câmera mostrando as unhas recém-feitas e sorri.",
+        "fala": "Fazia dois meses que eu não tinha uma hora livre pra ir no salão. Aí o salão veio até mim.",
+        "textoNaTela": "Fazia 2 meses que eu não fazia a unha"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:07",
+        "funcao": "Chegada (delivery)",
+        "visual": "Plano de dentro de casa: som de campainha, a porta abre e a profissional Bluma entra com a maleta, sorri e diz oi. Logo Bluma pequeno no canto.",
+        "fala": "Agendei pelo app da Bluma em três toques e, no horário marcado, ela tava aqui.",
+        "textoNaTela": "Agendei em 3 toques 📲"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:11",
+        "funcao": "Confiança / cuidado",
+        "visual": "Cortes rápidos: material saindo lacrado da maleta, a profissional calçando luvas e a toalhinha sendo estendida na mesa da sala.",
+        "fala": "O que me deixou tranquila foi o cuidado: tudo esterilizado, tudo organizado.",
+        "textoNaTela": "Material esterilizado ✔"
+      },
+      {
+        "inicio": "00:11",
+        "fim": "00:16",
+        "funcao": "Objeção / contexto da persona",
+        "visual": "Plano aberto: a manicure trabalhando na mão esquerda da cliente enquanto a direita responde mensagem no notebook (ou: bebê dormindo no carrinho ao lado).",
+        "fala": "Com reunião o dia todo, sair de casa pra fazer unha era impossível. Aqui eu nem precisei parar.",
+        "textoNaTela": "Unha feita entre uma reunião e outra"
+      },
+      {
+        "inicio": "00:16",
+        "fim": "00:22",
+        "funcao": "Demonstração (macro satisfatório)",
+        "visual": "Macros: lixa modelando, pincel deslizando com a cor escolhida, mão entrando na cabine.",
+        "fala": "E a qualidade é de salão mesmo.",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:22",
+        "fim": "00:26",
+        "funcao": "Resultado / prova",
+        "visual": "Close das mãos prontas na luz da janela. A cliente vira a mão devagar e sorri.",
+        "fala": "Olha isso.",
+        "textoNaTela": "A beleza vai até você 💜"
+      },
+      {
+        "inicio": "00:26",
+        "fim": "00:30",
+        "funcao": "Oferta + CTA",
+        "visual": "A cliente segura o celular mostrando a tela do app Bluma (agendamento) e depois aponta para a câmera.",
+        "fala": "Baixa o app da Bluma: o primeiro agendamento tem 30% off.",
+        "textoNaTela": "30% off no 1º agendamento • Baixe o app Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"A manicure tocou a campainha e eu nem tirei o pijama.\"",
+      "\"Mãe de recém-nascido não vai ao salão. O salão vem até ela.\" (com bebê dormindo ao lado)",
+      "\"Fiz a unha durante a reunião e ninguém percebeu.\" (câmera desligada, mão na mesa)",
+      "\"POV: seu spa dos pés chegou de mala e tudo.\"",
+      "\"Eu tinha medo de receber profissional em casa. Mudei de ideia por isso aqui:\" (corta para o protocolo de cuidado)"
+    ],
+    "headlinesSugeridas": [
+      "A beleza vai até você: agende em 3 toques",
+      "Manicure na sua casa, entre uma reunião e outra",
+      "Seu spa em casa, sem trânsito e sem espera",
+      "Rotina corrida? A profissional chega na sua porta",
+      "30% off no seu primeiro agendamento Bluma"
+    ],
+    "briefingCaptacao": "Elenco: 1 cliente real (de preferência) entre 28 e 40 anos, com perfil home office ou mãe recente, natural na câmera; 1 profissional parceira Bluma uniformizada (touca, luvas e máscara se fizer parte do protocolo real da Bluma). Locação: apartamento claro, com sala ou varanda de luz natural e porta de entrada visível; deixar elementos da persona à vista (notebook, carrinho de bebê, café). Captação: tudo vertical 9:16 no celular, câmera na mão, sem estabilizador cinematográfico. Planos obrigatórios: (1) selfie da cliente mostrando a unha pronta (gancho e final); (2) a porta abrindo, gravada de dentro, com som de campainha; (3) material lacrado saindo da maleta e luvas sendo calçadas; (4) plano aberto da cliente trabalhando/cuidando do bebê durante o serviço; (5) 3 a 4 macros (lixa, pincel, cabine, mão pronta); (6) tela do app Bluma no celular. Áudio: voz off gravada à parte, em ambiente silencioso, no tom de conversa com amiga; manter o som ambiente da campainha. Duração final de 25–30s, com cortes a cada 1,5–3s. Legendas em frases curtas (não palavra a palavra) com a palavra-chave destacada. Logo só pequeno no canto e no cartão final. Gravar também versões para spa dos pés e massagem (maca sendo montada na sala) com a mesma estrutura, para teste A/B."
+  }
+}

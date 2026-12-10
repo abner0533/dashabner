@@ -1,0 +1,316 @@
+{
+  "resumo": "A ManyMani vende adesivos de unha (nail wraps) para aplicar em casa, sozinha, em cerca de 15 minutos. O vídeo é um UGC de influenciadora gravado em selfie no quarto: ela apresenta o produto como um \"segredo\" que ninguém conta, demonstra a aplicação passo a passo em close e termina mostrando as unhas prontas, com cupom de primeira compra. O argumento central é ter unha \"de Pinterest\" sem ir ao salão, para mulheres com a rotina corrida.",
+  "categorias": [
+    "ugc",
+    "servico-sendo-feito",
+    "depoimento",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 8,
+  "formato": "UGC selfie vertical (9:16) de influenciadora, com tutorial/demonstração do produto em close das mãos e revelação do resultado. Legenda dinâmica estilo CapCut (caixa lilás com estrelinhas) e marcação @usemanymani na tela.",
+  "duracao": "78,5s (01:18)",
+  "gancho": {
+    "texto": "Fala (00:00-00:02): \"Por que não tem mais ninguém falando disso aqui?\", com a influenciadora segurando a cartela de adesivos coloridos bem perto da câmera, olhando direto para a lente. No texto principal do anúncio, a versão escrita é: \"Cooooomo assim ninguém está falando sobre isso?\". Em 00:02-00:05 vem o reforço \"Isso é simplesmente o top 3 das minhas coisas favoritas\" (lettering: \"top três das minhas coisas\").",
+    "tipo": "Curiosidade / segredo descoberto (\"ninguém está falando disso\"), somado a endosso pessoal (\"top 3 favoritas\").",
+    "porQueFunciona": "Cria lacuna de curiosidade e sensação de exclusividade: quem assiste sente que vai descobrir algo antes dos outros. O produto colorido já aparece no 1º frame, então o contexto fica claro mesmo sem som. A frase é nativa do TikTok/Reels e não tem cara de anúncio, o que baixa a defesa de quem assiste. O \"top 3\" logo em seguida transfere a credibilidade da criadora para o produto."
+  },
+  "estruturaNarrativa": "Descoberta + demonstração (formato \"review/tutorial de influenciadora\"): Gancho de curiosidade → apresentação do produto e da promessa (unhas de Pinterest em 15 min) → identificação com o público (cool girls corridas) → diferenciais (designs exclusivos, tamanhos variados) → tutorial passo a passo → reação ao resultado (\"é chocante\") → revelação final das unhas → cupom + CTA → despedida (\"Beijos!\"). Na prática é um AIDA em que a demonstração faz o papel de Desejo.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:02",
+      "funcao": "Gancho",
+      "visual": "Selfie em plano médio; a influenciadora (boina de oncinha, camiseta branca com estampa de cervo, microfone de lapela) estende a cartela de adesivos coloridos para a câmera. Ao fundo, quarto com parede de bonés coloridos e espelho redondo, luz lilás.",
+      "fala": "Por que não tem mais ninguém falando disso aqui?",
+      "textoNaTela": "(nenhum lettering visível no frame)"
+    },
+    {
+      "inicio": "00:02",
+      "fim": "00:05",
+      "funcao": "Endosso pessoal / reforço do gancho",
+      "visual": "Plano próximo, olhando para a câmera, segurando a cartela com as duas mãos na altura do peito.",
+      "fala": "Isso é simplesmente o top 3 das minhas coisas favoritas.",
+      "textoNaTela": "top três das minhas coisas"
+    },
+    {
+      "inicio": "00:05",
+      "fim": "00:11",
+      "funcao": "Apresentação do produto + promessa",
+      "visual": "Plano mais aberto, ela sentada na poltrona segurando a cartela; aparece o @ da marca no alto da tela.",
+      "fala": "A Mani Mani é uma marca de adesivo de unhas e vai te dar unhas de Pinterest em 15 minutos.",
+      "textoNaTela": "@usemanymani / vai te dar unhas de Pinterest em quinze min"
+    },
+    {
+      "inicio": "00:11",
+      "fim": "00:17",
+      "funcao": "Identificação com o público (dor/desejo)",
+      "visual": "Close no rosto, falando de forma íntima, sem produto em quadro.",
+      "fala": "E é perfeita para as cool girls que estão sempre corridas, mas querem ter as unhas impecáveis.",
+      "textoNaTela": "que tão são sempre corridas"
+    },
+    {
+      "inicio": "00:17",
+      "fim": "00:22",
+      "funcao": "Promessa de demonstração",
+      "visual": "Ela volta a mostrar a cartela (adesivos coloridos com estrelas) bem perto da câmera.",
+      "fala": "Eu vou mostrar pra vocês a praticidade e é inacreditável como fica a nail art mais linda. (a transcrição automática registrou \"prática cidade\")",
+      "textoNaTela": "eu vou mostrar pra vocês a praticidade é inacreditável"
+    },
+    {
+      "inicio": "00:22",
+      "fim": "00:26",
+      "funcao": "Diferencial: exclusividade",
+      "visual": "Close extremo na cartela, que ocupa a tela toda: adesivos em várias cores com estrelas.",
+      "fala": "Todos os designs são feitos pelo time da Mani Mani e são exclusivos.",
+      "textoNaTela": "todos os designs são feitos pelo time da Many Mani"
+    },
+    {
+      "inicio": "00:26",
+      "fim": "00:32",
+      "funcao": "Diferencial: tamanhos variados (quebra de objeção \"não vai servir em mim\")",
+      "visual": "Cartela na horizontal, na frente do rosto, mostrando a fileira de tamanhos diferentes.",
+      "fala": "O que eu amo é que eles têm tamanhos variados, então você pode testar e ver o que mais se encaixa na sua unha.",
+      "textoNaTela": "então você pode test"
+    },
+    {
+      "inicio": "00:32",
+      "fim": "00:37",
+      "funcao": "Demonstração (passo 1: preparar o adesivo)",
+      "visual": "Ela dobra a cartela e gesticula com a outra mão aberta; destaca o adesivo.",
+      "fala": "É super prático de aplicar. Você só tira a película protetora, puxa o adesivo,",
+      "textoNaTela": "voc"
+    },
+    {
+      "inicio": "00:37",
+      "fim": "00:40",
+      "funcao": "Demonstração (dica: limpar a unha)",
+      "visual": "Close nas mãos com anéis, segurando um lencinho/algodão branco.",
+      "fala": "não esquece de dar uma limpadinha antes na sua unha, tá?",
+      "textoNaTela": "não esquece de dar uma limpadinha antes na sua unha tá"
+    },
+    {
+      "inicio": "00:40",
+      "fim": "00:52",
+      "funcao": "Demonstração (aplicar, alisar, dobrar)",
+      "visual": "Olhos baixos, concentrada; encaixa o adesivo azul com estrela na unha, alisa e dobra a ponta, em close das mãos na altura do rosto.",
+      "fala": "Você pega o adesivinho e encaixa na sua unha. Já peguei bem certinho aqui na minha cutícula e agora eu vou alisando. E eu gosto de dobrar no fim que eu acho que fica mais fácil.",
+      "textoNaTela": "(sem lettering visível nos frames de 00:44 e 00:49)"
+    },
+    {
+      "inicio": "00:52",
+      "fim": "00:57",
+      "funcao": "Demonstração (lixar o excesso)",
+      "visual": "Lixa rosa na mão; mostra para a câmera a unha azul já aplicada.",
+      "fala": "E aí você só vem lixando o excesso. E eu acho muito maravilhoso porque sai certinho.",
+      "textoNaTela": "e aí você só vem lixando o excesso"
+    },
+    {
+      "inicio": "00:57",
+      "fim": "01:02",
+      "funcao": "Reação / micro-revelação",
+      "visual": "Ela leva a mão ao rosto mostrando duas unhas prontas (azul e rosa), fazendo bico, em tom brincalhão.",
+      "fala": "É chocante, sério.",
+      "textoNaTela": "(nenhum lettering visível)"
+    },
+    {
+      "inicio": "01:02",
+      "fim": "01:05",
+      "funcao": "Demonstração (finalização: base)",
+      "visual": "Plano médio, olhando para o lado enquanto pega a base; mão desfocada em movimento.",
+      "fala": "Aí é só você passar uma base por cima.",
+      "textoNaTela": "aí é só você passar uma ba"
+    },
+    {
+      "inicio": "01:05",
+      "fim": "01:09",
+      "funcao": "Revelação do resultado (prova visual)",
+      "visual": "As duas mãos espalmadas na frente do rosto, com as 10 unhas prontas: cores variadas com estrelas.",
+      "fala": "Eu nunca consigo acreditar que o resultado fica tão perfeito.",
+      "textoNaTela": "que o resultado fica tão perfeito"
+    },
+    {
+      "inicio": "01:09",
+      "fim": "01:15",
+      "funcao": "Oferta + CTA",
+      "visual": "Sorriso aberto, mãos abertas mostrando as unhas para a câmera, com energia alta.",
+      "fala": "E lembrando que eu tenho cupom de desconto. Corre pro site pra garantir a sua nail art mais linda de todas.",
+      "textoNaTela": "corre pro site pra garantir a sua nail Art mais linda"
+    },
+    {
+      "inicio": "01:15",
+      "fim": "01:18",
+      "funcao": "Encerramento / despedida",
+      "visual": "Sem frame capturado nesse trecho. Pela fala, ela se despede da câmera.",
+      "fala": "Beijos!",
+      "textoNaTela": "(não disponível: sem frame desse trecho)"
+    }
+  ],
+  "copy": {
+    "angulo": "Hack/descoberta de beleza: unha de salão, com nail art \"de Pinterest\", feita em casa, sozinha e rápido, sem depender de salão nem de cabine.",
+    "dorOuDesejo": "Dor: falta de tempo para ir ao salão (\"cool girls que estão sempre corridas\"). Desejo: unhas impecáveis e estilosas, com estética de Pinterest.",
+    "promessa": "\"Unhas de Pinterest em 15 minutos\", com duração de 10 a 14 dias (segundo o texto principal), sem precisar de salão.",
+    "oferta": "Cupom de primeira compra citado no vídeo (\"eu tenho cupom de desconto\") e explicitado no texto principal: \"Use o CUPOM MILA5OFF na sua primeira compra\". O percentual não é informado.",
+    "cta": "Fala: \"Corre pro site pra garantir a sua nail art mais linda de todas.\" Texto: \"Clique no link e venha conhecer os designs mais recentes da Many!\" Botão: \"Comprar agora\".",
+    "gatilhos": [
+      "Curiosidade/exclusividade de informação: \"Por que não tem mais ninguém falando disso aqui?\" / \"Cooooomo assim ninguém está falando sobre isso?\"",
+      "Autoridade/afinidade de influenciadora: \"Isso é simplesmente o top 3 das minhas coisas favoritas\"",
+      "Identificação/pertencimento: \"perfeita para as cool girls que estão sempre corridas\"",
+      "Rapidez/facilidade: \"unhas de Pinterest em 15 minutos\", \"É super prático de aplicar\"",
+      "Exclusividade do produto: \"Todos os designs são feitos pelo time da Mani Mani e são exclusivos\"",
+      "Prova visual/demonstração: aplicação ao vivo e mãos prontas em 01:05 com \"o resultado fica tão perfeito\"",
+      "Surpresa/encantamento: \"É chocante, sério\", \"Eu nunca consigo acreditar\"",
+      "Urgência leve + reciprocidade: \"eu tenho cupom de desconto. Corre pro site\"",
+      "Abundância de escolha: \"Tem tanta opção linda que fica até difícil escolher!\" (texto principal)"
+    ],
+    "tomDeVoz": "Íntimo, empolgado e coloquial, como amiga contando uma descoberta. Usa gírias de internet (\"cool girls\", \"unhas de Pinterest\", \"chocante\"), diminutivos (\"adesivinho\", \"limpadinha\") e termina com \"Beijos!\".",
+    "objecoesQuebradas": [
+      "\"Não tenho tempo para salão\": 15 minutos, em casa",
+      "\"Deve ser difícil aplicar\": tutorial passo a passo mostrando que é simples",
+      "\"Não vai servir na minha unha\": \"tamanhos variados\"",
+      "\"Vai ficar com cara de amador\": \"sai certinho\", resultado em close",
+      "\"Design genérico\": \"designs exclusivos\"",
+      "\"Dura pouco\": \"por até 10 a 14 dias\" (texto principal)",
+      "\"É caro\": cupom na primeira compra"
+    ],
+    "palavrasChave": [
+      "unhas de Pinterest",
+      "em casa",
+      "sem salão",
+      "15 minutos",
+      "cool girls",
+      "sempre corridas",
+      "unhas impecáveis",
+      "nail art",
+      "praticidade",
+      "designs exclusivos",
+      "cupom",
+      "primeira compra"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 18 a 35 anos, urbanas, ligadas em moda e estética de internet (Pinterest, TikTok), com rotina corrida e orçamento sensível a cupom. Seguem influenciadoras de lifestyle/moda. O público é mais jovem e \\\"cool\\\" que o da Bluma, mas a dor (tempo, praticidade, unha bonita sem ir ao salão) é a mesma.",
+  "pontosFortes": [
+    "Gancho de curiosidade nativo de plataforma, sem cara de anúncio, com o produto visível no primeiro frame",
+    "O processo mostrado em close (servico-sendo-feito) prova a promessa em vez de só afirmar",
+    "Revelação clara do resultado em 01:05, com as 10 unhas na frente do rosto: um frame muito \"printável\"",
+    "Legendas dinâmicas em todo o vídeo, que funciona sem som",
+    "A identificação com o público (\"sempre corridas\") nomeia a dor em uma frase",
+    "Quebra várias objeções de forma natural durante o tutorial",
+    "Cupom atrelado à criadora (MILA5OFF), que dá rastreabilidade e sensação de benefício pessoal",
+    "Está no ar há 22 dias, sinal de desempenho razoável"
+  ],
+  "pontosFracos": [
+    "Longo demais para Meta (78s): a revelação do resultado só vem depois de 01:05, e muita gente sai antes",
+    "Trechos de 00:22 a 00:32 (designs exclusivos/tamanhos) são lentos e funcionam mais como informação de catálogo",
+    "O nome da marca é pronunciado \"Mani Mani\" e só aparece escrito como @ uma vez; o branding é fraco",
+    "O cupom não é dito no vídeo (só \"tenho cupom\"), então depende do texto principal",
+    "Não mostra a durabilidade (10-14 dias), só afirma no texto",
+    "Sem frame de \"antes\" (unha natural), o que enfraquece o contraste",
+    "Nos frames há legendas cortadas e erros (\"que tão são sempre corridas\", \"voc\")"
+  ],
+  "nota": 7.5,
+  "justificativaNota": "É um UGC bem executado: gancho nativo forte, demonstração real, revelação visual e oferta. É uma estrutura que se reproduz com baixo custo. Perde pontos pela duração excessiva, pela revelação tardia do resultado, pelo trecho de catálogo no meio e pelo branding fraco. Como referência de estrutura (gancho de descoberta → processo → revelação → cupom), vale muito.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Gancho de \"descoberta que ninguém conta\", reescrito com palavras próprias da Bluma e dito por uma cliente/criadora olhando para a câmera, com algo concreto já no 1º frame (o celular com o app aberto ou a profissional entrando)",
+      "Endosso pessoal logo depois do gancho (\"virou meu ritual favorito\"), que transfere confiança da criadora para o serviço",
+      "Uma frase de identificação que nomeia a dor do público (rotina corrida, sem tempo para salão)",
+      "Processo em close: o serviço sendo feito (cutícula, esmaltação, massagem nos pés) é a prova visual da promessa",
+      "Micro-reações durante o processo (\"olha isso\", \"sério\") para segurar a retenção",
+      "Revelação final com as mãos na frente do rosto, como frame-herói do vídeo",
+      "Cupom/oferta dito em voz alta no final + CTA direto, com o código ou a oferta também no lettering",
+      "Legenda dinâmica do começo ao fim, em estética coerente com a marca (na Bluma, mais sofisticada e menos neon)"
+    ],
+    "oQueEvitar": [
+      "Duração de 78s: mire em 30-45s e mostre um vislumbre do resultado antes dos 10s",
+      "Bloco de \"catálogo\" no meio (lista de características) que derruba a retenção",
+      "Prometer tempo exato (\"em 15 minutos\") ou durabilidade que a Bluma não controla; prefira \"sem sair de casa\" e \"no seu horário\"",
+      "Tom gritado/\"cool girl\" demais: a Bluma é acolhedora e sofisticada",
+      "Branding fraco: mostrar e falar \"Bluma\" com clareza pelo menos 2 vezes (app na tela + fala)",
+      "Dizer \"tenho cupom\" sem dizer qual: falar \"30% off no primeiro agendamento\"",
+      "Legendas cortadas ou com erro",
+      "Usar a palavra \"chocante\" ou superlativos que soem como exagero de influenciadora"
+    ],
+    "adaptacaoBluma": "Transformar o \"tutorial de produto\" em \"tour de experiência\": em vez da criadora aplicando sozinha, uma cliente real (ou criadora UGC no perfil 28-40 anos) grava em selfie a própria manhã/tarde em casa. Ela abre o app, agenda em poucos toques, a profissional Bluma chega, e ela narra o processo enquanto é atendida no sofá ou na mesa do home office. O papel da \"demonstração\" passa a ser do serviço sendo feito (manicure ou spa dos pés) e a revelação final são as mãos prontas na frente do rosto, de preferência com o notebook ou a xícara de café ao fundo, reforçando \"nem saí de casa\". A objeção que se quebra aqui é diferente da ManyMani: não é \"é difícil aplicar\", e sim \"é confiável/é profissional/é seguro receber alguém em casa\". Por isso vale incluir um trecho curto mostrando a profissional organizando o kit e materiais (higiene) e um comentário sobre o atendimento. Fecha com \"30% off no primeiro agendamento\" falado e escrito. Há duas variações naturais: (1) manicure no home office (\"fiz a unha entre duas reuniões\") e (2) spa dos pés no fim do dia (\"meu spa sem sair de casa\").",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho (descoberta)",
+        "visual": "Selfie, cliente no sofá/home office, mostrando a mão já feita bem perto da câmera (vislumbre do resultado) e depois o celular com o app Bluma aberto.",
+        "fala": "Gente, por que ninguém me contou antes que dava pra fazer a unha sem sair de casa?",
+        "textoNaTela": "ninguém me contou isso antes 😭"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:07",
+        "funcao": "Identificação com a dor",
+        "visual": "Close no rosto, tom de confidência; ao fundo, notebook aberto e agenda.",
+        "fala": "Minha rotina tá uma loucura e salão virou missão impossível.",
+        "textoNaTela": "rotina corrida + salão = impossível"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:12",
+        "funcao": "Solução + agendamento rápido",
+        "visual": "Tela do celular gravada por cima do ombro: escolhe manicure, horário e confirma em 3 toques.",
+        "fala": "Aí eu descobri a Bluma: escolhi o serviço, o horário, e pronto. Três toques.",
+        "textoNaTela": "Bluma · agende em 3 toques"
+      },
+      {
+        "inicio": "00:12",
+        "fim": "00:16",
+        "funcao": "Chegada (delivery)",
+        "visual": "Campainha/porta abrindo; a profissional Bluma chega sorrindo com o kit organizado.",
+        "fala": "E a profissional vem até mim.",
+        "textoNaTela": "a beleza vai até você"
+      },
+      {
+        "inicio": "00:16",
+        "fim": "00:26",
+        "funcao": "Demonstração (serviço sendo feito) + quebra de objeção",
+        "visual": "Closes rápidos (1,5-2s cada): materiais sendo organizados, cuidado com a cutícula, esmalte sendo aplicado; a cliente responde um e-mail com a outra mão ou toma café.",
+        "fala": "Olha o capricho... tudo organizadinho, e eu aqui resolvendo minhas coisas.",
+        "textoNaTela": "no seu sofá · no seu home office"
+      },
+      {
+        "inicio": "00:26",
+        "fim": "00:30",
+        "funcao": "Micro-reação",
+        "visual": "A cliente olha para a câmera, surpresa, apontando para as unhas quase prontas.",
+        "fala": "Sério, eu não troco mais.",
+        "textoNaTela": "virou meu ritual ✨"
+      },
+      {
+        "inicio": "00:30",
+        "fim": "00:35",
+        "funcao": "Revelação do resultado",
+        "visual": "As duas mãos espalmadas na frente do rosto, com unhas prontas, sorriso; ambiente de casa ao fundo.",
+        "fala": "Unha de salão, e eu nem saí de casa.",
+        "textoNaTela": "unha feita sem sair de casa"
+      },
+      {
+        "inicio": "00:35",
+        "fim": "00:42",
+        "funcao": "Oferta + CTA",
+        "visual": "Ela mostra o celular com o app aberto e depois volta às mãos, acenando.",
+        "fala": "E no primeiro agendamento tem 30% off. Baixa a Bluma e agenda o seu. Beijo!",
+        "textoNaTela": "30% OFF no 1º agendamento · Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Por que ninguém me contou que dava pra fazer a unha sem sair de casa?\"",
+      "\"Fiz a unha entre duas reuniões e ninguém percebeu.\"",
+      "\"Meu novo segredo de autocuidado cabe em três toques no celular.\"",
+      "\"POV: você queria ir no spa, mas o spa veio até você.\" (com o spa dos pés começando no sofá)",
+      "\"Isso aqui entrou pro meu top 3 de coisas que facilitaram minha vida esse ano.\""
+    ],
+    "headlinesSugeridas": [
+      "A beleza vai até você: agende em 3 toques",
+      "Unha de salão sem sair de casa",
+      "Seu spa em casa, no seu horário",
+      "Manicure no seu home office, entre uma reunião e outra",
+      "30% off no seu primeiro agendamento na Bluma"
+    ],
+    "briefingCaptacao": "Elenco: 1 criadora UGC ou cliente real, mulher de 28-40 anos, estilo natural e bem cuidado, fala espontânea, mais uma profissional Bluma real (uniformizada/identificada). Locação: apartamento real e bem iluminado (sala com sofá ou cantinho de home office com notebook), luz natural de janela, sem cenário de estúdio. Captação: celular na vertical 9:16, câmera frontal para as falas e traseira para os closes de processo e a tela do app (gravar a tela de verdade). Enquadramentos: (1) selfie peito pra cima para gancho/fala; (2) close macro nas mãos durante cutícula/esmaltação; (3) plano da porta abrindo com a chegada da profissional; (4) frame-herói com as duas mãos espalmadas na frente do rosto; (5) screen recording do agendamento. Duração: versão principal de 35-45s, mais um corte de 15-20s (gancho → revelação → oferta). Ritmo: cortes a cada 1,5-3s no processo, vislumbre do resultado nos 3 primeiros segundos, nenhuma cena parada por mais de 4s. Áudio: microfone de lapela, fala natural sem roteiro decorado (passar os pontos-chave, não o texto). Legenda dinâmica em fonte limpa nas cores da Bluma. Gravar também variações de gancho (os 5 sugeridos) no mesmo dia para teste A/B, e uma versão com spa dos pés no mesmo formato. Pedir autorização de imagem da profissional e da cliente e não prometer tempo exato de atendimento."
+  }
+}
