@@ -1,0 +1,35 @@
+{
+  "texto": "Menina, chegou e eu tô muito em choque. Se você não tem tempo pra fazer sólinha, isso aqui salva a sua vida. Isso já é diferente de tudo. Essa aqui amou a primeira vez. O clássico, mas nada básico. Delicado demais, sério. Animal print, que é tendência. E o segredo pra durar mais de sete dias. Sem salão, sem borrar e que dura de verdade. Com o mesmo efeito deinha feita no salão. A Meni tem vários kits no site. Tudo pronto pra você fazer as suas com a bezzive em casa. Sem perder tempo, sem depender de horários no salão. Eu já tô indicando pra todas as minhas amigas. E se fosse você, corria pra garantir o seu tamanho.",
+  "trechos": [
+    {
+      "inicio": 0,
+      "fim": 5.8,
+      "texto": "Menina, chegou e eu tô muito em choque. Se você não tem tempo pra fazer sólinha, isso aqui salva a sua vida."
+    },
+    {
+      "inicio": 5.8,
+      "fim": 11.32,
+      "texto": "Isso já é diferente de tudo. Essa aqui amou a primeira vez. O clássico, mas nada básico. Delicado demais, sério."
+    },
+    {
+      "inicio": 11.32,
+      "fim": 16.64,
+      "texto": "Animal print, que é tendência. E o segredo pra durar mais de sete dias. Sem salão, sem borrar e que dura de verdade."
+    },
+    {
+      "inicio": 16.64,
+      "fim": 22.28,
+      "texto": "Com o mesmo efeito deinha feita no salão. A Meni tem vários kits no site. Tudo pronto pra você fazer as suas com a bezzive em casa."
+    },
+    {
+      "inicio": 22.28,
+      "fim": 26.28,
+      "texto": "Sem perder tempo, sem depender de horários no salão. Eu já tô indicando pra todas as minhas amigas."
+    },
+    {
+      "inicio": 26.28,
+      "fim": 28.4,
+      "texto": "E se fosse você, corria pra garantir o seu tamanho."
+    }
+  ]
+}
