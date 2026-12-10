@@ -49,7 +49,7 @@ function lerArgs(argv) {
 async function main() {
   const args = lerArgs(process.argv.slice(2));
   const config = JSON.parse(await readFile(path.join(aqui, "config.json"), "utf8"));
-  const raizSaida = path.resolve(raizProjeto, config.pastaSaida || "referencias");
+  const raizSaida = path.resolve(raizProjeto, process.env.ESPIAO_REFERENCIAS || config.pastaSaida || "referencias");
 
   if (args.comando === "descobrir") {
     if (!args.termos) throw new Error('Uso: npm run espiao -- descobrir "termos de busca"');
@@ -67,6 +67,7 @@ async function main() {
   const contextoMarca = await readFile(path.join(aqui, "bluma.md"), "utf8");
 
   let ok = 0;
+  let falhas = 0;
   try {
     for (const [i, anuncio] of lote.entries()) {
       const rotulo = `[${i + 1}/${lote.length}] ${anuncio.pageName} ${anuncio.id}`;
@@ -79,6 +80,7 @@ async function main() {
         await processar(anuncio, pasta, config, contextoMarca, (msg) => console.log(`${rotulo}: ${msg}`));
         ok++;
       } catch (erro) {
+        falhas++;
         console.error(`${rotulo}: ERRO: ${erro.message}`);
       }
     }
@@ -87,7 +89,8 @@ async function main() {
   }
 
   const total = await atualizarIndice(raizSaida);
-  console.log(`\nPronto: ${ok} novo(s) analisado(s). Índice com ${total} referência(s): ${path.join(raizSaida, "README.md")}`);
+  console.log(`\nPronto: ${ok} novo(s) analisado(s), ${falhas} com erro. Índice com ${total} referência(s): ${path.join(raizSaida, "README.md")}`);
+  if (falhas) process.exitCode = 1;
 }
 
 async function montarLote(args, config) {

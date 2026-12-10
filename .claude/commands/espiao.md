@@ -19,6 +19,7 @@ Alvos pedidos: $ARGUMENTS
    com um só. Anúncios avulsos (`id=`) entram direto.
 4. Grave os anúncios escolhidos, exatamente como a ferramenta devolveu (array de objetos), em
    `referencias/_fila.json`.
+   Se os argumentos contêm `--so-fila`, pare aqui e responda só com o número de anúncios gravados na fila.
 5. Rode `npm run espiao -- --arquivo referencias/_fila.json` em segundo plano e acompanhe. O script baixa os
    vídeos, extrai frames, transcreve localmente e analisa cada anúncio com `claude -p` (o mesmo plano).
    Anúncios que já têm pasta são pulados.

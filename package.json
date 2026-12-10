@@ -13,7 +13,8 @@
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate",
     "espiao": "node espiao/cli.mjs",
-    "test:espiao": "node --test tests/espiao.test.mjs"
+    "test:espiao": "node --test tests/espiao.test.mjs",
+    "espiao:ui": "node espiao/ui/servidor.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",

@@ -4,6 +4,28 @@ Busca anúncios de concorrentes e de nichos vizinhos na **Biblioteca de Anúncio
 vídeo, transcreve, analisa a copy e o roteiro cena a cena e escreve o **direcionamento para a Bluma**.
 Tudo vai para uma pasta de referência.
 
+## Interface
+
+```bash
+npm run espiao:ui
+```
+
+Abra http://localhost:4321. A interface roda só no seu computador e tem três telas:
+
+- **Referências:** galeria com todos os anúncios analisados. Tem filtro por categoria (serviço sendo
+  feito, delivery, UGC, depoimento, oferta) e por anunciante, busca por gancho e ordenação por relevância
+  para a Bluma, nota ou tempo no ar. Ao passar o mouse, o vídeo toca.
+  Ao clicar, abre o anúncio com o vídeo e as abas:
+  - **Roteiro:** clique numa cena para pular o vídeo até ela.
+  - **Copy.**
+  - **Transcrição:** clique num trecho para pular até ele.
+  - **Direcionamento Bluma:** botões para copiar ganchos, headlines e o briefing completo.
+  - **Frames.**
+- **Rodar:** marque os concorrentes ou cole links da Biblioteca e clique em Rodar. O progresso e o
+  registro aparecem ao vivo, e um painel mostra o que falta instalar no seu computador.
+- **Configurar:** adicione ou remova concorrentes pelo link da Biblioteca, ajuste os parâmetros e edite
+  o contexto da marca.
+
 ## O que sai em `referencias/`
 
 ```

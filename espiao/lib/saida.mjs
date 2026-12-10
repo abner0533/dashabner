@@ -163,6 +163,7 @@ export async function gravarReferencia(pasta, { anuncio, analise, transcricao, m
     "anuncio.json": JSON.stringify({ ...anuncio, midia }, null, 2),
     "analise.json": JSON.stringify(analise, null, 2),
   };
+  if (transcricao) arquivos["transcricao.json"] = JSON.stringify(transcricao, null, 2);
   if (transcricao?.trechos?.length) arquivos["transcricao.srt"] = paraSrt(transcricao.trechos);
   for (const [nome, conteudo] of Object.entries(arquivos)) {
     await writeFile(path.join(pasta, nome), conteudo);

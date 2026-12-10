@@ -111,7 +111,7 @@ test("grava a pasta de referência e o índice", async () => {
   await gravarReferencia(pasta, { anuncio, analise: analiseFalsa, transcricao, midia: { video: "video.mp4" } });
 
   const arquivos = (await readdir(pasta)).sort();
-  assert.deepEqual(arquivos, ["analise.json", "anuncio.json", "copy.md", "direcionamento.md", "roteiro.md", "transcricao.md", "transcricao.srt"]);
+  assert.deepEqual(arquivos, ["analise.json", "anuncio.json", "copy.md", "direcionamento.md", "roteiro.md", "transcricao.json", "transcricao.md", "transcricao.srt"]);
   const roteiro = await readFile(path.join(pasta, "roteiro.md"), "utf8");
   assert.match(roteiro, /\| 1 \| 00:00–00:03 \| gancho \| Mulher no sofá \| Oi \\\| tudo bem\? \| - \|/);
   assert.match(await readFile(path.join(pasta, "copy.md"), "utf8"), /> Unha feita sem sair de casa\./);
