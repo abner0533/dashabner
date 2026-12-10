@@ -5,8 +5,8 @@
   "anunciosPorConcorrente": 8,
   "pastaSaida": "referencias",
   "segundosEntreFrames": 2,
-  "maxFrames": 24,
-  "transcricao": "openai",
+  "maxFrames": 16,
+  "modelo": "",
   "concorrentes": [
     {
       "nome": "Vibe Terapias",

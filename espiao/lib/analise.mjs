@@ -1,12 +1,10 @@
-// Analisa copy, roteiro e direcionamento de um anúncio com o Claude.
-// Recebe a copy do anúncio, a transcrição com timestamps e frames do vídeo.
-import Anthropic from "@anthropic-ai/sdk";
-import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
+// Analisa copy, roteiro e direcionamento de um anúncio usando o Claude Code em modo headless
+// (`claude -p`). Roda com o login do Claude Code de quem executa, ou seja, dentro do plano
+// (Pro/Max/Team), sem API paga. O Claude lê os frames do vídeo com a ferramenta Read.
+import { spawn } from "node:child_process";
+import path from "node:path";
 import { z } from "zod";
-import { readFile } from "node:fs/promises";
 import { tempo } from "./transcricao.mjs";
-
-const MODELO = process.env.ESPIAO_MODELO || "claude-opus-5-5";
 
 const Cena = z.object({
   inicio: z.string().describe("mm:ss"),
@@ -73,44 +71,95 @@ Regras:
 - No direcionamento, nunca proponha copiar texto ou imagem do concorrente: proponha estruturas e ideias
   originais adaptadas à marca do cliente, e evite promessas que a marca não possa cumprir.`;
 
-let cliente = null;
-
 /**
  * @param {{anuncio: ReturnType<import('./biblioteca.mjs').normalizar>,
  *          transcricao: {texto: string, trechos: {inicio:number,fim:number,texto:string}[]} | null,
  *          frames: {segundo:number, arquivo:string}[], imagem?: string|null,
- *          duracao: number|null, contextoMarca: string}} entrada
+ *          duracao: number|null, contextoMarca: string, pasta: string, modelo?: string}} entrada
  */
 export async function analisarAnuncio(entrada) {
-  cliente ??= new Anthropic();
-  const { anuncio, transcricao, frames, imagem, duracao, contextoMarca } = entrada;
+  const { anuncio, transcricao, frames, imagem, duracao, contextoMarca, pasta, modelo } = entrada;
 
-  const conteudo = [];
-  for (const f of frames) {
-    conteudo.push({ type: "text", text: `Frame em ${tempo(f.segundo)}` });
-    conteudo.push({ type: "image", source: { type: "base64", media_type: "image/jpeg", data: await b64(f.arquivo) } });
-  }
-  if (imagem) {
-    conteudo.push({ type: "text", text: "Criativo estático do anúncio:" });
-    conteudo.push({ type: "image", source: { type: "base64", media_type: tipoImagem(imagem), data: await b64(imagem) } });
-  }
-  conteudo.push({ type: "text", text: montarPedido(anuncio, transcricao, duracao, contextoMarca) });
+  const imagens = [
+    ...frames.map((f) => `- ${path.relative(pasta, f.arquivo)} (frame em ${tempo(f.segundo)})`),
+    ...(imagem ? [`- ${path.relative(pasta, imagem)} (criativo estático)`] : []),
+  ];
+  const pedido = [
+    imagens.length
+      ? `Antes de analisar, abra com a ferramenta Read cada imagem abaixo (estão na pasta atual):\n${imagens.join("\n")}`
+      : "Este anúncio não tem imagens disponíveis; analise só o texto.",
+    "",
+    montarPedido(anuncio, transcricao, duracao, contextoMarca),
+  ].join("\n");
 
-  const resposta = await cliente.beta.messages.parse({
-    model: MODELO,
-    max_tokens: 16000,
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default",
-    output_config: { effort: "high", format: betaZodOutputFormat(Analise) },
-    system: SISTEMA,
-    messages: [{ role: "user", content: conteudo }],
+  const args = [
+    "-p",
+    "--output-format", "json",
+    "--json-schema", JSON.stringify(schemaJson()),
+    "--allowedTools", "Read",
+    "--append-system-prompt", SISTEMA,
+  ];
+  if (modelo) args.push("--model", modelo);
+
+  const saida = await rodarClaude(args, pedido, pasta);
+  if (saida.is_error || !saida.structured_output) {
+    throw new Error(`Claude Code não devolveu a análise (${saida.subtype || "erro"}): ${String(saida.result || "").slice(0, 300)}`);
+  }
+  return Analise.parse(saida.structured_output);
+}
+
+let schemaCache = null;
+export function schemaJson() {
+  if (!schemaCache) {
+    const { $schema, ...resto } = z.toJSONSchema(Analise);
+    void $schema;
+    schemaCache = resto;
+  }
+  return schemaCache;
+}
+
+/** Executa `claude -p` com o pedido no stdin e devolve o JSON de saída. */
+function rodarClaude(args, pedido, cwd) {
+  const binario = process.env.ESPIAO_CLAUDE || "claude";
+  // Garante que a análise use o login do plano, e não uma chave de API que esteja no ambiente.
+  const env = { ...process.env };
+  delete env.ANTHROPIC_API_KEY;
+  delete env.ANTHROPIC_AUTH_TOKEN;
+
+  const tentar = (usarShell) =>
+    new Promise((resolve, reject) => {
+      const filho = spawn(binario, usarShell ? args.map(aspasCmd) : args, {
+        cwd, env, shell: usarShell, windowsHide: true,
+      });
+      let out = "";
+      let err = "";
+      const limite = setTimeout(() => filho.kill(), 15 * 60_000);
+      filho.stdout.on("data", (d) => (out += d));
+      filho.stderr.on("data", (d) => (err += d));
+      filho.on("error", reject);
+      filho.on("close", (codigo) => {
+        clearTimeout(limite);
+        try {
+          resolve(JSON.parse(out));
+        } catch {
+          reject(new Error(`claude -p saiu com código ${codigo}: ${(err || out).trim().slice(0, 400)}`));
+        }
+      });
+      filho.stdin.end(pedido);
+    });
+
+  return tentar(false).catch((erro) => {
+    // No Windows, instalações via npm expõem `claude.cmd`, que só roda através do shell.
+    if (process.platform === "win32" && ["ENOENT", "EINVAL"].includes(erro.code)) return tentar(true);
+    if (erro.code === "ENOENT") {
+      throw new Error("Comando `claude` não encontrado. Instale o Claude Code e faça login com sua conta do plano.");
+    }
+    throw erro;
   });
+}
 
-  if (resposta.stop_reason === "refusal") {
-    throw new Error(`Análise recusada pelo modelo (${resposta.stop_details?.category ?? "sem categoria"}).`);
-  }
-  if (!resposta.parsed_output) throw new Error(`Análise sem saída estruturada (stop_reason: ${resposta.stop_reason}).`);
-  return resposta.parsed_output;
+function aspasCmd(arg) {
+  return `"${String(arg).replace(/"/g, '\\"')}"`;
 }
 
 function montarPedido(anuncio, transcricao, duracao, contextoMarca) {
@@ -144,14 +193,4 @@ function montarPedido(anuncio, transcricao, duracao, contextoMarca) {
     "Analise esse anúncio do concorrente (copy, roteiro cena a cena e gancho) e escreva o direcionamento para a marca do cliente.",
   ];
   return linhas.join("\n");
-}
-
-async function b64(arquivo) {
-  return (await readFile(arquivo)).toString("base64");
-}
-
-function tipoImagem(arquivo) {
-  if (arquivo.endsWith(".png")) return "image/png";
-  if (arquivo.endsWith(".webp")) return "image/webp";
-  return "image/jpeg";
 }

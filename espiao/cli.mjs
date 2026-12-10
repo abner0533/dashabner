@@ -162,7 +162,7 @@ async function processar(anuncio, pasta, config, contextoMarca, log) {
     log(`${duracao.toFixed(1)}s, ${frames.length} frames. Transcrevendo…`);
     const audio = await extrairAudio(video, path.join(pasta, "audio.mp3"));
     if (audio) {
-      transcricao = await transcrever(audio, config.transcricao);
+      transcricao = await transcrever(audio);
       await rm(audio, { force: true });
     }
   } else if (midia.imagens.length) {
@@ -174,8 +174,10 @@ async function processar(anuncio, pasta, config, contextoMarca, log) {
     log("nenhuma mídia encontrada na página; analisando só a copy.");
   }
 
-  log("analisando copy e roteiro com o Claude…");
-  const analise = await analisarAnuncio({ anuncio, transcricao, frames, imagem, duracao, contextoMarca });
+  log("analisando copy e roteiro com o Claude Code (plano)…");
+  const analise = await analisarAnuncio({
+    anuncio, transcricao, frames, imagem, duracao, contextoMarca, pasta, modelo: config.modelo || undefined,
+  });
   await gravarReferencia(pasta, { anuncio, analise, transcricao, midia: arquivosMidia });
   log(`ok (nota ${analise.nota}/10) -> ${path.relative(process.cwd(), pasta)}`);
 }

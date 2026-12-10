@@ -24,24 +24,45 @@ Cada anúncio recebe **categorias** (serviço sendo feito, delivery, UGC, depoim
 institucional), uma **nota** do criativo e uma **relevância para a Bluma**. As referências não precisam
 ser de empresas iguais à Bluma: a análise sempre traduz a referência para o contexto dela.
 
+## Roda dentro do seu plano do Claude
+
+A análise usa o **Claude Code em modo headless** (`claude -p`), com o login da sua conta (Pro/Max/Team).
+Nada de API paga: cada anúncio consome uso do plano, como uma conversa normal (cerca de 1 minuto por
+anúncio). A transcrição roda localmente no seu computador com o faster-whisper, também sem custo.
+
 ## Configuração (uma vez)
 
-1. `npm install` e `npx playwright install chromium`
-2. ffmpeg instalado (`brew install ffmpeg`, `winget install ffmpeg` ou `apt install ffmpeg`)
-3. No `.env.local` da raiz do projeto:
+1. [Claude Code](https://claude.com/claude-code) instalado e logado com a conta do plano (`claude` e depois `/login`)
+2. Node 22+, `npm install` e `npx playwright install chromium`
+3. ffmpeg (`brew install ffmpeg`, `winget install ffmpeg` ou `apt install ffmpeg`)
+4. Python 3 e `pip install faster-whisper`
 
-```env
-META_ACCESS_TOKEN=     # token com acesso à Biblioteca de Anúncios (facebook.com/ads/library/api)
-ANTHROPIC_API_KEY=     # análise de copy/roteiro (Claude)
-OPENAI_API_KEY=        # transcrição (Whisper). Opcional se usar transcrição local
-```
-
-Transcrição sem custo de API: `pip install faster-whisper` e mude `"transcricao": "local"` no `config.json`.
+Se existir `ANTHROPIC_API_KEY` no ambiente ou no `.env.local`, o espião a ignora na hora de chamar o Claude,
+para que a cobrança vá sempre para o plano.
 
 ## Como usar
 
+### Opção 1: dentro do Claude Code (recomendado, não precisa de token da Meta)
+
+Abra o Claude Code na pasta do projeto e rode:
+
+```
+/espiao
+```
+
+```
+/espiao https://www.facebook.com/ads/library/?...&view_all_page_id=126610033880224
+```
+
+O Claude busca os anúncios pelo conector Meta Ads (ative em claude.ai > Configurações > Conectores), monta a
+fila e roda o resto sozinho.
+
+### Opção 2: pelo terminal (precisa de `META_ACCESS_TOKEN` no `.env.local`)
+
+O token da Biblioteca de Anúncios é gratuito (facebook.com/ads/library/api).
+
 ```bash
-npm run espiao                                   # todos os concorrentes ativos do config.json
+npm run espiao
 ```
 
 ```bash
@@ -49,18 +70,19 @@ npm run espiao -- --url "https://www.facebook.com/ads/library/?...&view_all_page
 ```
 
 ```bash
-npm run espiao -- --concorrente "vibe"           # só um concorrente do config
+npm run espiao -- --concorrente "vibe"
 ```
 
 ```bash
-npm run espiao -- descobrir "depilação em casa"  # lista anunciantes de um nicho, com page IDs
+npm run espiao -- descobrir "depilação em casa"
 ```
 
 ```bash
-npm run espiao -- --ids 1148153018099689,1513155927372489   # anúncios específicos
+npm run espiao -- --ids 1148153018099689,1513155927372489
 ```
 
-Adicione `--limite 3` para testar com poucos anúncios e `--refazer` para reanalisar o que já tem pasta.
+Sem token da Meta, `--ids` também funciona: o vídeo e o texto são lidos da página pública do anúncio.
+Use `--limite 2` para testar com poucos anúncios e `--refazer` para reanalisar o que já tem pasta.
 Rodar de novo é seguro: anúncios já analisados são pulados.
 
 ## `config.json`
@@ -71,7 +93,7 @@ Rodar de novo é seguro: anúncios já analisados são pulados.
 | `anunciosPorConcorrente` | Quantos anúncios analisar por concorrente (padrão 8) |
 | `somenteVideo` | Busca só anúncios em vídeo |
 | `segundosEntreFrames`, `maxFrames` | Quantos frames vão para a análise visual |
-| `transcricao` | `openai` ou `local` |
+| `modelo` | Modelo do Claude Code para a análise (vazio = o padrão da sua conta) |
 
 **Como os anúncios são escolhidos:** a Biblioteca não mostra resultados de anúncios comerciais, então o
 espião prioriza os que estão **há mais tempo no ar**. Anunciante não mantém por semanas um criativo que
@@ -79,12 +101,13 @@ não dá resultado. Variações com a mesma copy são deduplicadas.
 
 O contexto da marca que vai em toda análise está em `bluma.md`. Edite quando mudar oferta, serviços ou tom.
 
-## Custos e limites
+## Limites
 
-- Claude: uma chamada por anúncio, com até 24 frames. Estimativa de US$ 0,10 a 0,30 por anúncio.
-- Whisper: US$ 0,006 por minuto de áudio.
-- A API da Biblioteca de Anúncios só retorna anúncios comerciais quando o token tem esse acesso. Se a
-  busca vier vazia ou der erro de permissão, use `--ids` com IDs copiados da Biblioteca (o vídeo e o texto
-  são lidos da página pública do anúncio).
+- O uso entra no limite do seu plano. Rodadas grandes (dezenas de anúncios) podem esbarrar no limite da
+  janela de uso; o espião pula o que já foi feito, então é só rodar de novo depois.
+- A busca da opção 2 depende do acesso do seu token a anúncios comerciais. Se vier vazia, use a opção 1
+  ou `--ids`.
+- A leitura do vídeo depende do layout da página pública da Biblioteca; se a Meta mudar a página, pode
+  precisar de ajuste em `lib/midia.mjs`.
 - Vídeos, frames e áudios ficam fora do git (`.gitignore`); os `.md` podem ser versionados ou
   enviados para o Drive.

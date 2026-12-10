@@ -4,11 +4,10 @@ import { execFileSync } from "node:child_process";
 import { mkdtemp, readFile, readdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { alvosDeUrls, normalizar, resumirAnunciantes } from "../espiao/lib/biblioteca.mjs";
 import { extrairAudio, extrairFrames } from "../espiao/lib/midia.mjs";
 import { paraSrt } from "../espiao/lib/transcricao.mjs";
-import { Analise } from "../espiao/lib/analise.mjs";
+import { Analise, schemaJson } from "../espiao/lib/analise.mjs";
 import { atualizarIndice, gravarReferencia, pastaDoAnuncio, slug } from "../espiao/lib/saida.mjs";
 
 const cena = (inicio, fim, funcao) => ({ inicio, fim, funcao, visual: "Mulher no sofá", fala: "Oi | tudo bem?", textoNaTela: "" });
@@ -79,11 +78,13 @@ test("srt com timestamps corretos", () => {
   assert.equal(paraSrt([{ inicio: 1.5, fim: 62.25, texto: "Oi" }]), "1\n00:00:01,500 --> 00:01:02,250\nOi\n");
 });
 
-test("o schema da análise vira um output_format válido", () => {
-  const formato = betaZodOutputFormat(Analise);
-  assert.equal(formato.type, "json_schema");
-  assert.ok(formato.schema.properties.direcionamento);
-  assert.doesNotThrow(() => formato.parse(JSON.stringify(analiseFalsa)));
+test("o schema da análise vira JSON Schema para o claude -p", () => {
+  const schema = schemaJson();
+  assert.equal(schema.type, "object");
+  assert.ok(schema.properties.direcionamento && schema.properties.categorias);
+  assert.equal(schema.$schema, undefined);
+  assert.doesNotThrow(() => JSON.parse(JSON.stringify(schema)));
+  assert.doesNotThrow(() => Analise.parse(analiseFalsa));
 });
 
 test("extrai frames e áudio de um vídeo com ffmpeg", async () => {

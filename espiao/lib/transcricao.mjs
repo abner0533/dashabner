@@ -1,9 +1,7 @@
-// Transcreve o áudio do anúncio com timestamps por trecho.
-// Motores: "openai" (Whisper via API, precisa de OPENAI_API_KEY) ou
-// "local" (faster-whisper em Python, roda na sua máquina sem custo de API).
+// Transcreve o áudio do anúncio com timestamps por trecho, localmente, com faster-whisper
+// (roda na sua máquina, sem custo de API). Instale com: pip install faster-whisper
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
-import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -11,40 +9,18 @@ const exec = promisify(execFile);
 const aqui = path.dirname(fileURLToPath(import.meta.url));
 
 /** @returns {Promise<{texto: string, trechos: {inicio: number, fim: number, texto: string}[]}>} */
-export async function transcrever(audio, motor = "openai") {
-  if (motor === "local") return transcreverLocal(audio);
-  return transcreverOpenAI(audio);
-}
-
-async function transcreverOpenAI(audio) {
-  const chave = process.env.OPENAI_API_KEY;
-  if (!chave) {
-    throw new Error('OPENAI_API_KEY não definido. Defina a chave ou use "transcricao": "local" no config.json.');
-  }
-  const form = new FormData();
-  form.append("file", new Blob([await readFile(audio)], { type: "audio/mpeg" }), path.basename(audio));
-  form.append("model", process.env.OPENAI_TRANSCRIBE_MODEL || "whisper-1");
-  form.append("language", "pt");
-  form.append("response_format", "verbose_json");
-  form.append("timestamp_granularities[]", "segment");
-
-  const res = await fetch("https://api.openai.com/v1/audio/transcriptions", {
-    method: "POST",
-    headers: { authorization: `Bearer ${chave}` },
-    body: form,
-  });
-  const corpo = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(`Transcrição falhou: ${corpo.error?.message || res.status}`);
-  return {
-    texto: (corpo.text || "").trim(),
-    trechos: (corpo.segments || []).map((s) => ({ inicio: s.start, fim: s.end, texto: s.text.trim() })),
-  };
-}
-
-async function transcreverLocal(audio) {
+export async function transcrever(audio) {
   const script = path.join(aqui, "transcrever_local.py");
-  const { stdout } = await exec("python3", [script, audio], { maxBuffer: 20 * 1024 * 1024 });
-  return JSON.parse(stdout);
+  const python = process.env.ESPIAO_PYTHON || (process.platform === "win32" ? "python" : "python3");
+  try {
+    const { stdout } = await exec(python, [script, audio], { maxBuffer: 20 * 1024 * 1024 });
+    return JSON.parse(stdout);
+  } catch (erro) {
+    if (/No module named 'faster_whisper'/.test(String(erro.stderr))) {
+      throw new Error("faster-whisper não instalado. Rode: pip install faster-whisper");
+    }
+    throw new Error(`Transcrição falhou: ${String(erro.stderr || erro.message).trim().slice(-400)}`);
+  }
 }
 
 /** Formata segundos como 00:07. */
