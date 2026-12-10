@@ -66,6 +66,12 @@ anúncio). A transcrição roda localmente no seu computador com o faster-whispe
 
 ## Configuração (uma vez)
 
+**Sem terminal:** dê dois cliques em `espiao/instalar/INSTALAR-windows.cmd` (Windows) ou clique com o botão
+direito em `espiao/instalar/INSTALAR-mac.command` e escolha Abrir (Mac). Ele instala tudo o que está abaixo, cria o
+atalho "Espião Bluma" na área de trabalho e abre a interface. Depois, faça login no Claude Code uma vez.
+
+Ou, passo a passo:
+
 1. [Claude Code](https://claude.com/claude-code) instalado e logado com a conta do plano (`claude` e depois `/login`)
 2. Node 22+, `npm install` e `npx playwright install chromium`
 3. ffmpeg (`brew install ffmpeg`, `winget install ffmpeg` ou `apt install ffmpeg`)

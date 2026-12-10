@@ -19,7 +19,9 @@ export async function transcrever(audio) {
     if (/No module named 'faster_whisper'/.test(String(erro.stderr))) {
       throw new Error("faster-whisper não instalado. Rode: pip install faster-whisper");
     }
-    throw new Error(`Transcrição falhou: ${String(erro.stderr || erro.message).trim().slice(-400)}`);
+    // A última linha do stderr do Python é a mensagem da exceção.
+    const ultima = String(erro.stderr || erro.message).trim().split("\n").pop();
+    throw new Error(`Transcrição falhou: ${ultima.slice(0, 400)}`);
   }
 }
 
