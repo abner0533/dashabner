@@ -1,0 +1,270 @@
+{
+  "resumo": "Vídeo UGC de uma influenciadora (blusa roxa, cenário doméstico neutro) que apresenta o Glamm, um \"aplicativo de delivery de serviço de beleza\", como uma dica: começa com uma pergunta sobre a falta de tempo para ir ao salão, explica o fluxo do app (escolhe o serviço, marca o horário, o profissional vai até a sua casa) e termina com um aviso de que, por enquanto, só atende em Curitiba, mais um chamado para profissionais se cadastrarem. A copy do post reforça o ângulo com um depoimento em primeira pessoa (\"Recebi a manicure em CASA e nunca mais perdi meu sábado no salão\") e o CTA \"Baixa o app e agenda em 2 minutos\".",
+  "categorias": [
+    "ugc",
+    "delivery",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 9,
+  "formato": "UGC selfie, com influenciadora falando direto para a câmera no formato \"dica\". Abre com um lettering grande sobre um filtro P&B/roxo e segue com legendas dinâmicas pequenas, sem cortes para produto, app ou serviço sendo feito.",
+  "duracao": "34s",
+  "gancho": {
+    "texto": "Fala: \"Você sempre tem tempo pra ir tranquilamente no salão, fazer uma unha, um cabelo, uma massagem? Claro que não, né?\" | Na tela (lettering grande, serifado, com destaque roxo em 'NO SALÃO', sobre a imagem em P&B): \"VOCÊ SEMPRE TEM TEMPO PRA IR TRANQUILAMENTE NO SALÃO FAZER UMA UNHA UM CABELO UMA MASSAGEM?\"",
+    "tipo": "Pergunta retórica de dor (falta de tempo) com resposta imediata, seguida de uma promessa de dica (curiosidade)",
+    "porQueFunciona": "A pergunta tem resposta óbvia ('não'), então a espectadora se identifica na hora sem precisar pensar. O lettering ocupa a tela inteira e funciona sem som. O contraste do P&B no gancho com a cor viva depois (blusa roxa) cria uma virada visual que segura o scroll. Listar três serviços (unha, cabelo, massagem) amplia o público em uma frase só. E o 'então anota essa dica' abre um loop de curiosidade e posiciona o anúncio como conteúdo, não como propaganda."
+  },
+  "estruturaNarrativa": "PAS curto em formato de 'dica de amiga': Problema (não tenho tempo para o salão) → confirmação da dor ('Claro que não, né?') → promessa de dica → Solução (app de delivery de beleza) → passo a passo do uso (escolhe, marca, o profissional vem) → benefício emocional ('Não é maravilhoso?') → limitação geográfica + CTA secundário para profissionais → fecho de personalidade ('Arrasei na dica').",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:04",
+      "funcao": "gancho (dor/pergunta)",
+      "visual": "Selfie em close da influenciadora com filtro P&B e um leve tom roxo, gesticulando com as duas mãos e segurando um pequeno objeto escuro (parece uma tampa de esmalte). Fundo de parede neutra.",
+      "fala": "Você sempre tem tempo pra ir tranquilamente no salão, fazer uma unha, um cabelo, uma massagem?",
+      "textoNaTela": "VOCÊ SEMPRE TEM TEMPO PRA IR TRANQUILAMENTE NO SALÃO FAZER UMA UNHA UM CABELO UMA MASSAGEM? (lettering grande, central, que vai sendo montado; 'NO SALÃO' com destaque roxo)"
+    },
+    {
+      "inicio": "00:04",
+      "fim": "00:05",
+      "funcao": "agitação / identificação",
+      "visual": "Ainda no filtro P&B, ela reage com expressão de 'óbvio que não'.",
+      "fala": "Claro que não, né?",
+      "textoNaTela": "Lettering do gancho ainda na tela"
+    },
+    {
+      "inicio": "00:05",
+      "fim": "00:08",
+      "funcao": "transição / promessa de dica (curiosidade)",
+      "visual": "Virada para a cor: blusa roxa vibrante, câmera em movimento e mais perto, com energia alta.",
+      "fala": "Então anota essa dica que eu vou te passar agora.",
+      "textoNaTela": "então anota essa dica"
+    },
+    {
+      "inicio": "00:08",
+      "fim": "00:11",
+      "funcao": "solução (apresentação da categoria)",
+      "visual": "Plano médio e depois close sorrindo para a câmera, segurando o objeto na mão.",
+      "fala": "O aplicativo de delivery de serviço de beleza.",
+      "textoNaTela": "de serviço de beleza"
+    },
+    {
+      "inicio": "00:11",
+      "fim": "00:15",
+      "funcao": "demonstração verbal do fluxo (como funciona)",
+      "visual": "Ela aponta para a câmera e gesticula como se estivesse explicando os passos. Sem tela do app.",
+      "fala": "Você entra no aplicativo, no Glamm, escolhe o serviço que você quer, marca o horário bonitinho",
+      "textoNaTela": "escolhe o serviço que você quer / marca o horário bonitinho"
+    },
+    {
+      "inicio": "00:15",
+      "fim": "00:18",
+      "funcao": "agitação do cenário de dor (dia corrido)",
+      "visual": "Gesto com as mãos de 'correria', com a câmera tremida.",
+      "fala": "e naquele dia que você acha que não vai dar pra se cuidar porque tá uma loucura, uma correria,",
+      "textoNaTela": "porque tá uma loucura"
+    },
+    {
+      "inicio": "00:18",
+      "fim": "00:19",
+      "funcao": "benefício central (a profissional vem até você)",
+      "visual": "Ela aponta o dedo para a câmera (para 'você'), em primeiro plano desfocado.",
+      "fala": "o profissional vem na sua casa.",
+      "textoNaTela": "(legenda ilegível no frame, mão em primeiro plano)"
+    },
+    {
+      "inicio": "00:19",
+      "fim": "00:21",
+      "funcao": "benefício emocional / autoconfirmação",
+      "visual": "Expressão teatral, olhos semicerrados e gesto de satisfação.",
+      "fala": "Não é maravilhoso? Eu sei que é.",
+      "textoNaTela": "eu sei que é"
+    },
+    {
+      "inicio": "00:21",
+      "fim": "00:25",
+      "funcao": "limitação / escassez geográfica + expectativa",
+      "visual": "Gesto amplo com a mão em direção à câmera ('vai chegar').",
+      "fala": "Por enquanto o Glamm tá só em Curitiba, mas já já tá chegando em outros lugares aqui do Brasil",
+      "textoNaTela": "mas já já tá chegando em"
+    },
+    {
+      "inicio": "00:25",
+      "fim": "00:31",
+      "funcao": "CTA secundário (recrutamento de profissionais)",
+      "visual": "Ela aponta para a câmera e depois para baixo (o Direct), em plano médio.",
+      "fala": "e se você é profissional de beleza, entra no Direct, fala: eu sou profissional, quero me cadastrar, de repente você dá aquela pressinha e o Glamm chega logo até você.",
+      "textoNaTela": "e se você é profissional / você dá aquela pressinha e"
+    },
+    {
+      "inicio": "00:31",
+      "fim": "00:34",
+      "funcao": "fecho de personalidade (sem CTA de download falado)",
+      "visual": "Ela inclina a cabeça e sorri de lado, com cara de cumplicidade.",
+      "fala": "Arrasei na dica, não foi? De nada, de nada!",
+      "textoNaTela": "arrasei na dica"
+    }
+  ],
+  "copy": {
+    "angulo": "Conveniência/tempo: 'a beleza cabe na sua rotina corrida', apresentado como dica de amiga e reforçado na legenda por um mini-depoimento ('nunca mais perdi meu sábado no salão').",
+    "dorOuDesejo": "Dor: falta de tempo para ir ao salão e o sacrifício do fim de semana ('perdi meu sábado'). Desejo: se cuidar mesmo nos dias de correria, sem deslocamento nem espera.",
+    "promessa": "Você escolhe o serviço e o horário no app e a profissional vai até a sua casa: 'sem deslocamento, sem espera, sem stress'.",
+    "oferta": "Sem oferta explícita (sem desconto ou cupom). O único benefício numérico é na legenda: 'agenda em 2 minutos'.",
+    "cta": "Legenda: '📲 Baixa o app e agenda em 2 minutos.' + botão 'Fale conosco'. No vídeo não há CTA falado de download; o único CTA falado é para profissionais ('entra no Direct').",
+    "gatilhos": [
+      "Identificação/dor: 'Você sempre tem tempo pra ir tranquilamente no salão...? Claro que não, né?'",
+      "Curiosidade/conteúdo: 'Então anota essa dica que eu vou te passar agora.'",
+      "Facilidade: 'escolhe o serviço que você quer, marca o horário bonitinho'",
+      "Autoridade da influenciadora/prova social implícita: 'Arrasei na dica, não foi?'",
+      "Escassez/novidade geográfica: 'Por enquanto o Glamm tá só em Curitiba, mas já já tá chegando'",
+      "Depoimento na legenda: 'Recebi a manicure em CASA e nunca mais perdi meu sábado no salão'",
+      "Prova/confiança na legenda: 'você escolhe a profissional, vê as avaliações'",
+      "Rapidez: 'agenda em 2 minutos'"
+    ],
+    "tomDeVoz": "Coloquial, íntimo e bem-humorado, de 'amiga dando dica' ('né?', 'bonitinho', 'pressinha', 'arrasei', 'de nada, de nada'). Energia alta e um pouco teatral.",
+    "objecoesQuebradas": [
+      "'Não tenho tempo': a profissional vai até você no dia corrido",
+      "'É complicado agendar': escolhe o serviço e marca o horário pelo app ('em 2 minutos', na legenda)",
+      "'Não conheço a profissional': na legenda, 'você escolhe a profissional, vê as avaliações'",
+      "'Vou ter que me deslocar/esperar': 'sem deslocamento, sem espera, sem stress' (legenda)"
+    ],
+    "palavrasChave": [
+      "salão",
+      "unha",
+      "cabelo",
+      "massagem",
+      "dica",
+      "aplicativo de delivery de serviço de beleza",
+      "marca o horário",
+      "vem na sua casa",
+      "correria",
+      "se cuidar",
+      "manicure em casa",
+      "sábado",
+      "avaliações",
+      "2 minutos"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 25 a 45 anos, urbanas e com rotina corrida, em Curitiba (único lugar atendido), seguidoras de influenciadoras de lifestyle/beleza. Secundariamente, profissionais de beleza autônomas (o anúncio também recruta oferta).",
+  "pontosFortes": [
+    "O gancho funciona sem som: lettering grande que preenche a tela, com uma pergunta de resposta óbvia",
+    "A virada do P&B para a cor viva aos 5s renova a atenção logo depois do gancho",
+    "O formato 'dica' disfarça o anúncio de conteúdo nativo de Reels",
+    "Explica o fluxo do app em uma frase (escolhe → marca → vem na sua casa)",
+    "A pergunta lista vários serviços (unha, cabelo, massagem) e amplia o público",
+    "A legenda do post é mais forte que o vídeo: depoimento em primeira pessoa, avaliações e tempo de agendamento",
+    "A personalidade da influenciadora ('Arrasei na dica') gera simpatia e memorização"
+  ],
+  "pontosFracos": [
+    "Não mostra nenhum serviço sendo feito, nenhuma profissional chegando e nenhuma tela do app: é tudo verbal, sem prova visual",
+    "Sem CTA falado de download no fim; o vídeo termina em 'de nada' em vez de mandar baixar o app",
+    "Mistura dois públicos (cliente e profissional), o que dilui o foco de conversão em 7 segundos de recrutamento",
+    "'Só em Curitiba' derruba a relevância para quem é de fora, e numa campanha de instalação isso desperdiça verba se a segmentação não estiver restrita",
+    "Sem oferta de primeira compra para empurrar a instalação",
+    "Câmera tremida e desfoque em vários trechos (dedo em primeiro plano aos 19s) e legenda ilegível em alguns momentos",
+    "O objeto na mão (aparentemente uma tampa de esmalte) não é explicado e distrai"
+  ],
+  "nota": 6.5,
+  "justificativaNota": "O gancho é muito bom (pergunta de dor + lettering + virada de cor) e o formato de 'dica de amiga' é nativo e fácil de replicar. Mas a execução depois dos 8 segundos é só uma cabeça falando, sem prova visual do serviço nem do app, gasta quase um quarto do vídeo com escassez geográfica e recrutamento de profissionais e não fecha com CTA de download nem oferta. Vale mais pela estrutura do gancho e pela copy da legenda do que pelo vídeo inteiro. Está no ar há só 6 dias, então ainda não há sinal de performance.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Abrir com uma pergunta retórica de resposta óbvia sobre falta de tempo, escrita em lettering grande que ocupa a tela e funciona sem som",
+      "Virada visual depois do gancho (P&B/dessaturado → cor viva, ou casa bagunçada → momento de cuidado) para renovar a atenção por volta dos 4-5s",
+      "Enquadrar o anúncio como 'dica' de uma mulher real ('anota essa dica'), para soar como conteúdo e não como propaganda",
+      "Explicar o fluxo do app em três verbos (escolhe, agenda, ela chega), que no caso da Bluma é o 'Agende em 3 toques'",
+      "Uma pergunta que lista vários serviços para ampliar o público (unha, massagem, spa dos pés)",
+      "Fecho com personalidade e cumplicidade, mas seguido de um CTA claro de download + oferta",
+      "Usar na legenda do post um mini-depoimento em primeira pessoa com um ganho concreto (tempo/fim de semana recuperado)"
+    ],
+    "oQueEvitar": [
+      "Vídeo 100% falado sem prova visual: a Bluma precisa mostrar a profissional chegando, o serviço sendo feito e a tela do app",
+      "Misturar recrutamento de profissionais com aquisição de clientes no mesmo criativo",
+      "Terminar sem CTA de download e sem a oferta de 30% off no primeiro agendamento",
+      "Mencionar limitação de cidade dentro do vídeo; se a cobertura for restrita, resolver na segmentação",
+      "Câmera tremida, mão desfocando a cena e legendas cobertas",
+      "Energia exageradamente teatral, que destoa do tom acolhedor e sofisticado da Bluma",
+      "Prometer tempos que o app não cumpre (ex.: 'em 2 minutos'); usar só o que é real, como o 'Agende em 3 toques'"
+    ],
+    "adaptacaoBluma": "Manter o esqueleto 'pergunta de dor + dica de amiga' e preencher as lacunas do Glamm com prova visual e oferta. A criadora (cliente real ou UGC de 28 a 42 anos) faz a pergunta em lettering sobre uma imagem dessaturada dela no meio da correria (notebook, filhos, celular tocando). Na virada para a cor, ela abre o app e mostra os 3 toques na tela. Corta para a campainha e a profissional Bluma chegando com a maleta. Depois, close das mãos sendo feitas no sofá/home office ou dos pés no spa em casa, e ela relaxada. Fecho com cumplicidade ('de nada' no estilo Bluma, mais elegante) e CTA: 'Baixa a Bluma, seu primeiro agendamento tem 30% off'. Tom acolhedor: em vez de 'loucura/correria' gritado, usar 'aquele dia que não sobra um minuto pra você'. Variações por serviço: manicure no home office, spa dos pés em casa, massagem depois do expediente.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "gancho (pergunta de dor)",
+        "visual": "Imagem dessaturada/P&B: mulher no home office, notebook aberto, olhando para as próprias unhas descascadas, depois olhando para a câmera.",
+        "fala": "Quando foi a última vez que você teve uma hora livre pra ir na manicure?",
+        "textoNaTela": "QUANDO FOI A ÚLTIMA VEZ QUE VOCÊ TEVE 1 HORA LIVRE PRA IR NA MANICURE?"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:05",
+        "funcao": "identificação",
+        "visual": "Ela ri de leve e balança a cabeça, ainda dessaturada.",
+        "fala": "Pois é. Eu também não tinha.",
+        "textoNaTela": "pois é."
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:09",
+        "funcao": "virada + promessa de dica",
+        "visual": "Corte para cor viva: ela pega o celular, em selfie, com luz natural e ambiente de casa aconchegante.",
+        "fala": "Então deixa eu te contar o que eu faço agora.",
+        "textoNaTela": "deixa eu te contar"
+      },
+      {
+        "inicio": "00:09",
+        "fim": "00:14",
+        "funcao": "demonstração do app (3 toques)",
+        "visual": "Gravação de tela ou plano por cima do ombro: abre a Bluma, escolhe 'Manicure', escolhe o horário, confirma. Cada toque com um pop sonoro sutil.",
+        "fala": "Abro a Bluma, escolho o serviço, escolho o horário. Três toques.",
+        "textoNaTela": "1. serviço  2. horário  3. pronto ✨"
+      },
+      {
+        "inicio": "00:14",
+        "fim": "00:17",
+        "funcao": "delivery / chegada",
+        "visual": "Campainha; porta abrindo; profissional sorridente com a maleta Bluma entrando.",
+        "fala": "E no horário marcado, ela chega aqui.",
+        "textoNaTela": "a beleza vai até você"
+      },
+      {
+        "inicio": "00:17",
+        "fim": "00:23",
+        "funcao": "serviço sendo feito (prova visual)",
+        "visual": "Close das mãos recebendo esmalte, com o notebook ao fundo; ela continua numa call, ou relaxa no sofá com um chá. Detalhe da cutícula e do acabamento.",
+        "fala": "Eu faço a unha entre uma reunião e outra, sem trânsito, sem esperar.",
+        "textoNaTela": "sem trânsito • sem espera"
+      },
+      {
+        "inicio": "00:23",
+        "fim": "00:27",
+        "funcao": "resultado / benefício emocional",
+        "visual": "Ela mostra as unhas prontas para a câmera, sorrindo, com luz quente.",
+        "fala": "Unha feita e o sábado livre. Não tem preço.",
+        "textoNaTela": "e o seu sábado continua seu 💅"
+      },
+      {
+        "inicio": "00:27",
+        "fim": "00:32",
+        "funcao": "oferta + CTA",
+        "visual": "Selfie de volta, segurando o celular com a tela do app visível. Card final com o logo da Bluma e o botão de download.",
+        "fala": "Baixa a Bluma, que o seu primeiro agendamento sai com 30% off. De nada!",
+        "textoNaTela": "30% OFF no 1º agendamento • Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Você também deixa a unha pra 'quando sobrar tempo'?\" (lettering + unha descascada na mão segurando o notebook)",
+      "\"A dica que me devolveu o sábado:\" (curiosidade, com ela deitada no sofá e as unhas sendo feitas)",
+      "\"Fiz spa dos pés sem sair de casa. E sem tirar o pijama.\" (contraintuitivo + close dos pés na bacia)",
+      "\"POV: sua manicure chegou e você nem precisou trocar de roupa\" (campainha + porta abrindo)",
+      "\"3 toques no celular e uma massagem em casa às 20h. Como?\" (pergunta + tela do app)"
+    ],
+    "headlinesSugeridas": [
+      "A manicure vem até você. Seu sábado agradece.",
+      "Autocuidado em 3 toques, sem sair de casa",
+      "Seu spa em casa, no horário que cabe na sua rotina",
+      "Unha feita entre uma reunião e outra: Bluma no seu home office",
+      "30% off no seu primeiro agendamento. A beleza vai até você."
+    ],
+    "briefingCaptacao": "Elenco: uma criadora de 28 a 42 anos com cara de cliente real (não modelo), fala natural e calorosa, e uma profissional Bluma uniformizada/com maleta da marca. Locação: apartamento iluminado e aconchegante, com um canto de home office e um sofá. Evitar paredes vazias. Captação: vertical 9:16 no celular, com estabilizador ou apoio (sem tremer); selfie na altura dos olhos para as falas; planos de detalhe (mãos, pés, esmalte, campainha, porta); gravação de tela real do app para a etapa dos 3 toques. Gravar o gancho em duas versões (dessaturada e colorida) para a virada na edição. Duração: 25 a 32s, com versão de corte de 15s (gancho → app → chegada → resultado → oferta). Ritmo: cortes a cada 2-3s depois do gancho; legenda dinâmica sempre legível na área segura (fora do terço inferior coberto pela UI); lettering do gancho grande e na cor da marca. Áudio: voz limpa (lapela), trilha leve e pops sutis nos toques do app. Testar variações do gancho por serviço (manicure, spa dos pés, massagem) mantendo o mesmo miolo."
+  }
+}

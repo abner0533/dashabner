@@ -1,0 +1,247 @@
+{
+  "resumo": "Publi de influenciador fitness (vitorbareto) em parceria com a Stadami, um app marketplace que reúne profissionais de beleza, bem-estar e fitness por cidade. O vídeo parte da dor de quem viaja e não sabe onde achar salão ou personal, mostra o app na mão (busca, perfil, portfólio, avaliações) e termina com uma segunda oferta, voltada a profissionais: código do influenciador para 14 dias de boost grátis.",
+  "categorias": [
+    "ugc",
+    "institucional",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 6,
+  "formato": "Publi de influenciador com produção profissional (câmera de cinema, academia premium) no formato talking head + B-roll de demonstração do app em tela de celular. Tem legenda dinâmica de uma linha no centro da tela. Não é UGC de selfie: é um \"UGC premium\" com cara de conteúdo do criador.",
+  "duracao": "52s (52.3s)",
+  "gancho": {
+    "texto": "Fala: \"Gente, no meio dessa correria toda, e pra quem viaja tanto assim como eu, é sempre difícil...\" | Visual: influenciador musculoso entra no quadro andando com garrafa d'água numa academia sofisticada, põe a mão no peito em \"assim como eu\". Legenda de uma linha (\"assim como eu,\"). Não há headline estática no gancho.",
+    "tipo": "dor + identificação (\"correria\") apoiada na autoridade/estética do influenciador",
+    "porQueFunciona": "\"Correria\" é uma palavra-gatilho que espelha a rotina do público, e o \"assim como eu\" cria proximidade. O que segura nos primeiros segundos, porém, é a figura do criador (beleza, ambiente aspiracional, movimento entrando no quadro) e não o texto. A dor só fica concreta em 00:04-00:08 (\"chegar num lugar novo, encontrar um salão, um personal\"), o que é tarde para Meta Ads. Funciona mais com quem já segue o criador do que com o público frio."
+  },
+  "estruturaNarrativa": "PAS curto + demonstração de produto + oferta secundária: problema (correria/lugar novo) → solução imaginada (\"imagine tudo num lugar só\") → apresentação do app → demonstração das funções (categoria/cidade, perfis, fotos, preços, avaliações) → quebra de objeção (\"sem indicação no escuro\") → oferta B2B com código do influenciador.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:04",
+      "funcao": "gancho / identificação",
+      "visual": "Plano aberto, vertical, numa academia premium com janelões, kettlebells e bolas. O influenciador (regata e short brancos) entra andando com uma garrafa preta, se inclina para a câmera e põe a mão no peito.",
+      "fala": "Gente, no meio dessa correria toda, e pra que viaja tanto assim como eu, é sempre difícil",
+      "textoNaTela": "Legenda dinâmica de uma linha, ex.: \"assim como eu,\""
+    },
+    {
+      "inicio": "00:04",
+      "fim": "00:08",
+      "funcao": "problema",
+      "visual": "Corte para plano médio, sentado num plyo box com mochila e garrafa ao lado, gesticulando e falando direto para a câmera.",
+      "fala": "chegar num lugar novo, encontrar um salão, um personal.",
+      "textoNaTela": "\"no lugar novo, encontrar um salão,\""
+    },
+    {
+      "inicio": "00:08",
+      "fim": "00:15",
+      "funcao": "virada / promessa",
+      "visual": "Mesmo enquadramento sentado: mãos abertas em \"imagine\", depois mãos juntas e sorriso cúmplice em \"100% gratuito\".",
+      "fala": "Agora, imagine encontrar tudo isso num lugar só, o melhor de tudo, 100% gratuito, fácil e rápido.",
+      "textoNaTela": "\"Agora, imagine encontrar tudo isso\" / \"100% gratuito, fácil e rápido,\""
+    },
+    {
+      "inicio": "00:15",
+      "fim": "00:20",
+      "funcao": "apresentação do produto",
+      "visual": "Ainda sentado, ele se vira para a mochila e pega o celular (ação de transição). Corte para close lateral em outro ambiente (lounge com plantas), celular na mão, explicando.",
+      "fala": "O aplicativo Estadami reúne profissionais de beleza, bem-estar e fitness, tudo na plataforma",
+      "textoNaTela": "\"Stadami\" / \"e fitness.\""
+    },
+    {
+      "inicio": "00:20",
+      "fim": "00:23",
+      "funcao": "branding",
+      "visual": "Close de uma mão segurando um iPhone com a splash screen do app (logo STADAMI com um raio) sobre fundo escuro, com color grading quente.",
+      "fala": "só.",
+      "textoNaTela": "Logo STADAMI na tela do celular"
+    },
+    {
+      "inicio": "00:23",
+      "fim": "00:27",
+      "funcao": "demonstração: busca",
+      "visual": "Close do celular: feed com cards de profissionais (ex.: \"EQUILIBRIO Massagem\"), e o dedo toca um card.",
+      "fala": "Você pesquisa pela categoria e pela cidade, já viu os perfis complexos.",
+      "textoNaTela": "\"e já vê os perfis completos.\""
+    },
+    {
+      "inicio": "00:27",
+      "fim": "00:33",
+      "funcao": "demonstração: portfólio e preços",
+      "visual": "Perfil de um massoterapeuta com galeria de fotos de atendimento, \"Sobre mim\", formação e botão verde \"Mensagem\".",
+      "fala": "Dá pra olhar fotos de trabalhos anteriores, lista de preços e avaliações reais de outros",
+      "textoNaTela": "\"fotos de trabalhos anteriores,\""
+    },
+    {
+      "inicio": "00:33",
+      "fim": "00:36",
+      "funcao": "prova social / quebra de objeção",
+      "visual": "Rolagem pelas avaliações com estrelas no perfil; câmera levemente desfocada e em movimento.",
+      "fala": "clientes antes de agendar, sem depender de indicação no escuro.",
+      "textoNaTela": "\"de outros clientes\" / \"de indicação no escuro.\""
+    },
+    {
+      "inicio": "00:36",
+      "fim": "00:42",
+      "funcao": "virada para oferta B2B",
+      "visual": "Volta para o influenciador em pé, plano médio na academia (anilhas 15/20 ao fundo), braços abertos e depois mão no peito em \"meu código\".",
+      "fala": "E se você é profissional de beleza, bem-estar e fitness, crie agora seu perfil usando o meu",
+      "textoNaTela": "\"bem estar\" / \"usando meu código promocional\""
+    },
+    {
+      "inicio": "00:42",
+      "fim": "00:52",
+      "funcao": "oferta + CTA",
+      "visual": "Mesmo plano, gesticulando com as palmas abertas. Não há tela final com logo ou botão.",
+      "fala": "código promocional Victor Barreto, com ele você ganha 14 dias de boost e grátis para impulsionar o seu trabalho e atrair mais clientes da sua região.",
+      "textoNaTela": "\"você ganha 14 dias de boost grátis\" / \"para impulsionar o seu trabalho\""
+    }
+  ],
+  "copy": {
+    "angulo": "Conveniência + confiança: tudo num lugar só e sem precisar de indicação, com a vida corrida e viajante do influenciador como contexto.",
+    "dorOuDesejo": "Dor: perder tempo e correr risco procurando salão ou personal em lugar desconhecido, dependendo de \"indicação no escuro\". Desejo: achar um profissional bom rápido e com segurança.",
+    "promessa": "Encontrar os melhores profissionais de beleza, bem-estar e fitness da sua cidade num só lugar, de graça, fácil e rápido, vendo fotos, preços e avaliações antes de agendar.",
+    "oferta": "Para o consumidor: app 100% gratuito. Para o profissional: código VITORBARRETO com 14 dias de boost grátis no perfil.",
+    "cta": "Implícito para o consumidor (baixar o app). Explícito para o profissional: \"crie agora seu perfil usando o meu código promocional\". Na legenda: \"baixa o app e usa meu código [VITORBARRETO]\".",
+    "gatilhos": [
+      "Identificação: \"no meio dessa correria toda... assim como eu\"",
+      "Autoridade/afinidade do influenciador: a publi é do perfil dele (\"vitorbareto com stadami.app\")",
+      "Gratuidade: \"o melhor de tudo, 100% gratuito\"",
+      "Prova social: \"avaliações reais de outros clientes\"",
+      "Redução de risco: \"sem depender de indicação no escuro\"",
+      "Imaginação/visualização: \"Agora, imagine encontrar tudo isso num lugar só\"",
+      "Exclusividade do código: \"usando o meu código promocional\""
+    ],
+    "tomDeVoz": "Informal, de amigo (\"Gente\", \"dá pra\"), com estética aspiracional e premium. O texto da legenda usa emojis (⏳ 🚀) e linguagem de publi.",
+    "objecoesQuebradas": [
+      "\"Não sei se o profissional é bom\" → fotos de trabalhos e avaliações reais",
+      "\"Não sei quanto custa\" → lista de preços antes de agendar",
+      "\"Deve ser pago\" → 100% gratuito",
+      "\"Dá trabalho procurar\" → busca por categoria e cidade, fácil e rápido"
+    ],
+    "palavrasChave": [
+      "correria",
+      "num lugar só",
+      "100% gratuito",
+      "fácil e rápido",
+      "beleza, bem-estar e fitness",
+      "avaliações reais",
+      "antes de agendar",
+      "indicação no escuro",
+      "código promocional",
+      "boost grátis"
+    ]
+  },
+  "publicoProvavel": "Seguidores do influenciador (jovens de 18 a 35 anos ligados a fitness e lifestyle) e, num segundo nível, profissionais autônomos de beleza, bem-estar e fitness que querem captar clientes. O anúncio tenta falar com os dois lados do marketplace ao mesmo tempo.",
+  "pontosFortes": [
+    "Produção cinematográfica com cara de conteúdo nativo do criador, que se destaca no feed",
+    "Demonstração real do app (busca → perfil → portfólio → avaliações), que deixa o produto tangível",
+    "Frase-síntese forte para quebrar objeção: \"sem depender de indicação no escuro\"",
+    "Legenda dinâmica de uma linha, legível sem som",
+    "B-roll do celular com color grading quente, que dá sofisticação à demo de tela",
+    "Alterna locações e enquadramentos (academia em pé, sentado, lounge, close do celular), mantendo o ritmo visual"
+  ],
+  "pontosFracos": [
+    "Gancho lento e genérico: a dor concreta só aparece depois dos 4 segundos e não há headline na tela",
+    "Duas audiências num só vídeo: os últimos 16 segundos falam só com profissionais e diluem o CTA do consumidor",
+    "Não tem CTA final claro para o consumidor nem end card com logo ou loja de apps",
+    "Longo demais para Meta Ads (52s) e sem pico de emoção",
+    "Depende muito da figura do influenciador; a mensagem do produto é genérica",
+    "Erro de transcrição/pronúncia (\"Estadami\") e o nome do código não bate com o @ do perfil",
+    "Pouco tempo no ar (16 dias) para afirmar que está performando"
+  ],
+  "nota": 5.5,
+  "justificativaNota": "É bem produzido e mostra bem o produto, mas falha no que mais pesa em performance: gancho fraco nos 3 primeiros segundos, foco dividido entre duas audiências e ausência de um CTA claro para o consumidor. Vale como referência de mecânica (dor de \"correria\" + demo de tela + quebra de objeção por avaliações), não como modelo de estrutura completa.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Estrutura \"criadora conta a dor da rotina dela → pega o celular → demo de tela do app\", com o gesto de pegar o celular servindo de transição",
+      "B-roll de close do celular com color grading quente e mão manicurada, mostrando o fluxo real do app Bluma (escolher serviço → ver a profissional → avaliações → horário → confirmar)",
+      "Uma frase-síntese de quebra de objeção, no espírito de \"indicação no escuro\", criada para a Bluma (ex.: confiança em receber alguém em casa)",
+      "Legenda dinâmica de uma linha, centralizada, com fonte limpa",
+      "Alternar 3 ou 4 cenários e enquadramentos em menos de 30 segundos para manter o ritmo",
+      "Usar \"imagine\" como ponte entre a dor e a solução"
+    ],
+    "oQueEvitar": [
+      "Falar com duas audiências no mesmo criativo: profissionais parceiras devem ter campanha própria",
+      "Gancho sem texto na tela e com a dor só depois de 4 segundos",
+      "Vídeo de mais de 30 segundos para público frio",
+      "Terminar sem CTA e sem end card: a Bluma deve fechar com \"Agende em 3 toques\" + 30% off + logo/loja",
+      "Prometer o que o app não entrega (ex.: \"as melhores profissionais da cidade\", \"100% gratuito\" se houver taxa, disponibilidade imediata)",
+      "Estética fitness/masculina: para o público da Bluma, a cena deve ser casa, home office ou rotina de mulher de 25 a 50 anos",
+      "Copiar falas ou a frase \"indicação no escuro\" literalmente"
+    ],
+    "adaptacaoBluma": "A Stadami resolve o problema de \"achar\" o profissional, e a Bluma vai além: a profissional vem até você. Dá para usar a mesma lógica de dor (\"correria\") com uma virada mais forte: \"e se, em vez de procurar e se deslocar, a profissional viesse até você?\". Formato recomendado: criadora ou cliente real (mulher de 30 a 40 anos, rotina corrida) em casa ou no home office, talking head curto + demo de tela do agendamento em 3 toques + cena de chegada da profissional na porta + resultado (unha pronta / pés relaxados) + oferta de 30% off no primeiro agendamento. A quebra de objeção-chave da Bluma não é \"achar alguém bom\", mas \"posso confiar em receber alguém em casa?\": mostrar perfil da profissional, avaliações e o que ela traz (se isso existir no app). Variações: manicure no home office entre reuniões, spa dos pés depois de um dia puxado, massagem em casa no fim de semana.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "gancho (dor + identificação)",
+        "visual": "Selfie vertical, mulher de cerca de 35 anos no home office, notebook aberto, olhando a agenda no celular e mostrando as unhas por fazer para a câmera.",
+        "fala": "Minha agenda não tem espaço nem pra ir na manicure.",
+        "textoNaTela": "Sem tempo pra ir ao salão?"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:07",
+        "funcao": "agitação",
+        "visual": "Cortes rápidos: trânsito pela janela, relógio, ela suspirando entre duas chamadas de vídeo.",
+        "fala": "Deslocamento, espera, trânsito... e lá se vai a tarde inteira.",
+        "textoNaTela": "1h30 entre ir e voltar"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:10",
+        "funcao": "virada (imagine)",
+        "visual": "Ela pega o celular da mesa (gesto de transição) e sorri para a câmera.",
+        "fala": "Aí eu pensei: e se a manicure viesse até mim?",
+        "textoNaTela": "E se ela viesse até você?"
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:16",
+        "funcao": "demonstração do app",
+        "visual": "Close do celular com luz quente: abrir a Bluma, escolher \"Manicure\", ver o perfil da profissional com avaliações, escolher horário e confirmar. Três toques visíveis.",
+        "fala": "Abri a Bluma, escolhi o serviço, vi as avaliações da profissional e marquei o horário. Três toques.",
+        "textoNaTela": "1 toque: serviço · 2: horário · 3: confirmado"
+      },
+      {
+        "inicio": "00:16",
+        "fim": "00:20",
+        "funcao": "entrega / chegada em casa",
+        "visual": "Campainha; ela abre a porta e a profissional chega sorrindo com o kit organizado.",
+        "fala": "No horário marcado, ela chegou aqui.",
+        "textoNaTela": "A beleza vai até você"
+      },
+      {
+        "inicio": "00:20",
+        "fim": "00:25",
+        "funcao": "serviço sendo feito / resultado",
+        "visual": "Plano detalhe do esmalte sendo aplicado com o notebook ao fundo; depois, as mãos prontas mostradas para a câmera.",
+        "fala": "Fiz a unha entre uma reunião e outra. Sem sair de casa.",
+        "textoNaTela": "Unha feita no home office"
+      },
+      {
+        "inicio": "00:25",
+        "fim": "00:30",
+        "funcao": "oferta + CTA",
+        "visual": "Ela segurando o celular com o app aberto; end card com logo Bluma, selo de 30% off e botão de download.",
+        "fala": "Baixa a Bluma e ganha 30% off no primeiro agendamento.",
+        "textoNaTela": "30% off no 1º agendamento · Agende em 3 toques"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Eu fiz a unha no meio de uma reunião. Deixa eu te mostrar como.\"",
+      "\"Quanto tempo você perde indo ao salão? Eu cronometrei.\" (com cronômetro na tela)",
+      "\"POV: a manicure toca a sua campainha e você nem tirou o pijama.\"",
+      "\"Três toques no celular e meu spa dos pés tava marcado em casa.\"",
+      "\"Se você também não tem tempo pra você, assiste até o final.\""
+    ],
+    "headlinesSugeridas": [
+      "Sua agenda não cabe um salão? A Bluma vai até você.",
+      "Manicure no seu home office, agendada em 3 toques.",
+      "Autocuidado sem trânsito: a profissional chega na sua porta.",
+      "Veja avaliações, escolha o horário e relaxe. A Bluma leva o spa até você.",
+      "30% off no seu primeiro agendamento em casa."
+    ],
+    "briefingCaptacao": "Elenco: uma criadora ou cliente real de 30 a 40 anos, com cara de rotina corrida (de preferência quem já usou a Bluma), e uma profissional parceira real. Locações: home office iluminado com luz natural, porta de entrada do apartamento e sofá ou sala para o resultado. Enquadramentos: selfie vertical no gancho (nativo de Reels, mais cru que o da Stadami), close de mão com celular com luz quente para a demo do app (gravar a tela real em alta e também a mão interagindo), plano da porta abrindo, plano detalhe do serviço e mãos prontas para a câmera. Duração: versão de 30s e corte de 15s (gancho → demo → chegada → oferta). Ritmo: cortes a cada 2 ou 3 segundos e dor na tela já no segundo 0. Legenda dinâmica de uma linha mais headline fixa no topo nos 3 primeiros segundos. Fechar com end card de logo + 30% off + \"Agende em 3 toques\". Gravar também 3 ou 4 variações de gancho para teste A/B. Não prometer horário imediato nem \"as melhores profissionais\" sem dados."
+  }
+}

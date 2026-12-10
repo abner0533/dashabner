@@ -1,0 +1,70 @@
+{
+  "texto": "Você sempre tem tempo pra ir tranquilamente no salão, fazer uma unha, um cabelo, uma massagem? Claro que não, né? Então a nota é essa a dica que eu vou te passar agora. O aplicativo de Delivery de Serviço de Beleza. Você entra no aplicativo no Glam, escolha o serviço que você quer, marca o horário bonitinho e naquele dia que você acha que não vai dar pra se cuidar porque tá uma loucura, uma correria, o profissional vem na sua casa. Não é maravilhoso? Eu sei que é. Por enquanto o Glam tá só em Curitiba, mas já já tá chegando em outros lugares aqui do Brasil e se você é profissional de beleza, entra no Direct, fala. Eu sou profissional, quero me cadastrar, de repente você dá aquela pressinha e o Glam chega logo até você. Arrasei na dica, não foi? De nada, de nada!",
+  "trechos": [
+    {
+      "inicio": 0.02,
+      "fim": 4.44,
+      "texto": "Você sempre tem tempo pra ir tranquilamente no salão, fazer uma unha, um cabelo, uma massagem?"
+    },
+    {
+      "inicio": 4.44,
+      "fim": 5.92,
+      "texto": "Claro que não, né?"
+    },
+    {
+      "inicio": 5.92,
+      "fim": 8.54,
+      "texto": "Então a nota é essa a dica que eu vou te passar agora."
+    },
+    {
+      "inicio": 8.54,
+      "fim": 11.16,
+      "texto": "O aplicativo de Delivery de Serviço de Beleza."
+    },
+    {
+      "inicio": 11.16,
+      "fim": 15.1,
+      "texto": "Você entra no aplicativo no Glam, escolha o serviço que você quer, marca o horário bonitinho"
+    },
+    {
+      "inicio": 15.1,
+      "fim": 18.54,
+      "texto": "e naquele dia que você acha que não vai dar pra se cuidar porque tá uma loucura, uma correria,"
+    },
+    {
+      "inicio": 18.54,
+      "fim": 19.96,
+      "texto": "o profissional vem na sua casa."
+    },
+    {
+      "inicio": 19.96,
+      "fim": 21.58,
+      "texto": "Não é maravilhoso? Eu sei que é."
+    },
+    {
+      "inicio": 21.58,
+      "fim": 25.18,
+      "texto": "Por enquanto o Glam tá só em Curitiba, mas já já tá chegando em outros lugares aqui do Brasil"
+    },
+    {
+      "inicio": 25.18,
+      "fim": 28.16,
+      "texto": "e se você é profissional de beleza, entra no Direct, fala."
+    },
+    {
+      "inicio": 28.16,
+      "fim": 31.4,
+      "texto": "Eu sou profissional, quero me cadastrar, de repente você dá aquela pressinha e o Glam chega logo até você."
+    },
+    {
+      "inicio": 31.4,
+      "fim": 32.8,
+      "texto": "Arrasei na dica, não foi?"
+    },
+    {
+      "inicio": 32.8,
+      "fim": 34.3,
+      "texto": "De nada, de nada!"
+    }
+  ]
+}

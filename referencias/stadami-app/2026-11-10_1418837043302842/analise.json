@@ -1,0 +1,159 @@
+{
+  "resumo": "Anúncio estático (formato vertical 9:16) do app Stadami voltado ao lado da OFERTA: convida profissionais de beleza (cabeleireiras) a divulgar seus serviços de tratamento capilar no app e captar clientes da região. A imagem mostra uma escova modeladora sendo feita num salão, com headline em três cores, oferta de 7 dias grátis em botão rosa e selos das lojas App Store/Google Play.",
+  "categorias": [
+    "servico-sendo-feito",
+    "oferta"
+  ],
+  "relevanciaParaBluma": 5,
+  "formato": "Estático vertical (9:16, Stories/Reels), foto do serviço sendo feito (escova com secador e escova redonda) e bloco de texto sobreposto no terço inferior, CTA em botão e selos de loja. A foto tem cara de banco de imagem ou de imagem gerada por IA.",
+  "duracao": "Não é vídeo (criativo estático)",
+  "gancho": {
+    "texto": "Visual: cabelo longo, brilhante e ondulado sendo escovado com secador e escova redonda num salão com luz quente. Texto: \"Divulgue seus serviços de tratamento capilar\".",
+    "tipo": "Resultado/serviço sendo feito (visual aspiracional) + chamada direta ao público (profissional)",
+    "porQueFunciona": "O cabelo volumoso e brilhante ocupa mais de 60% da tela e para o scroll pelo apelo estético. A palavra \"tratamento capilar\" em rosa-choque funciona como filtro de público: a cabeleireira se reconhece na hora. O contraste de cor (verde-limão e rosa sobre fundo escuro) destaca o texto no feed."
+  },
+  "estruturaNarrativa": "Estático de oferta direta: imagem aspiracional do serviço → chamada ao público (\"Divulgue seus serviços de...\") → posicionamento (\"Your personal care app\") → oferta + CTA (\"Baixe e ganhe 7 dias de acesso grátis\") → selos das lojas. Na copy da legenda: benefício (crescer o negócio) → mecânica (perfil, portfólio, clientes da região) → oferta (7 dias grátis).",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Gancho visual / demonstração do serviço",
+      "visual": "Foto vertical tirada por trás de uma cliente sentada na cadeira de salão, de capa preta, com cabelo longo castanho e mechas iluminadas, ondulado e brilhante. A profissional (só aparecem os braços, de preto) segura um secador preto e uma escova redonda. Ao fundo, espelhos de camarim com luzes e uma planta, em tons quentes e desfocados.",
+      "fala": "",
+      "textoNaTela": "Logo \"STADAMI\" (amarelo e branco, à esquerda, no meio da tela)"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Headline / chamada ao público",
+      "visual": "Bloco de texto alinhado à esquerda no terço inferior, sobre a capa escura da cliente, com hierarquia em três cores: branco, verde-limão e rosa-choque (a maior).",
+      "fala": "",
+      "textoNaTela": "Divulgue / seus serviços de / tratamento capilar / Your personal care app"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Oferta + CTA",
+      "visual": "Botão em pílula rosa com texto preto em caixa alta e, logo abaixo, os selos oficiais da App Store e do Google Play.",
+      "fala": "",
+      "textoNaTela": "BAIXE E GANHE 7 DIAS DE ACESSO GRÁTIS / Download on the App Store / GET IT ON Google Play"
+    }
+  ],
+  "copy": {
+    "angulo": "Crescimento de negócio para a profissional de beleza: vitrine digital e captação de clientes locais pelo app, com teste grátis.",
+    "dorOuDesejo": "Desejo de mais clientes e visibilidade. A dor implícita é a agenda vazia e a dependência do boca a boca.",
+    "promessa": "\"Faça crescer seu negócio de beleza\" e \"conecte-se com clientes da sua região que procuram cabeleireiros\".",
+    "oferta": "7 dias de acesso grátis ao app (trial). Não há preço explícito depois do período.",
+    "cta": "\"Baixe e ganhe 7 dias de acesso grátis\" (na arte) / \"Instalar agora\" (botão) / título \"Ganhe 7 Dias de Acesso Grátis\".",
+    "gatilhos": [
+      "Gratuidade/redução de risco: \"7 DIAS DE ACESSO GRÁTIS\"",
+      "Proximidade/geolocalização: \"clientes da sua região\"",
+      "Identificação de público: \"seus serviços de tratamento capilar\"",
+      "Urgência leve: \"Comece hoje\"",
+      "Aspiração estética: o cabelo brilhante e volumoso como prova visual de qualidade"
+    ],
+    "tomDeVoz": "Direto, motivacional e comercial (\"Faça crescer seu negócio\"), com emojis (✨💇) e uma mistura de português com inglês (\"Your personal care app\").",
+    "objecoesQuebradas": [
+      "\"E se não valer a pena pagar?\": trial de 7 dias grátis",
+      "\"Vai trazer cliente de longe?\": \"clientes da sua região\"",
+      "\"É complicado?\": \"Crie seu perfil, mostre seu trabalho\" (passos simples)"
+    ],
+    "palavrasChave": [
+      "divulgue",
+      "tratamento capilar",
+      "negócio de beleza",
+      "clientes da sua região",
+      "7 dias grátis",
+      "crie seu perfil",
+      "mostre seu trabalho",
+      "personal care app"
+    ]
+  },
+  "publicoProvavel": "Profissionais autônomas de beleza (cabeleireiras, especialistas em tratamento capilar), provavelmente mulheres de 22 a 45 anos que trabalham em salão ou em domicílio e querem mais clientes. O anúncio é de aquisição do lado da oferta do marketplace (B2B2C), não da cliente final. Observação: a Biblioteca foi consultada com filtro \\\"Estados Unidos\\\" e a arte mistura PT e EN, o que sugere teste com público brasileiro/lusófono, inclusive fora do Brasil.",
+  "pontosFortes": [
+    "Imagem do serviço com resultado aspiracional (brilho, volume, movimento), que para o scroll",
+    "Hierarquia tipográfica clara em três cores, com a palavra-chave do nicho (\"tratamento capilar\") em destaque máximo",
+    "Oferta concreta e sem risco (7 dias grátis) repetida na arte, no título e na legenda",
+    "Botão de CTA visualmente parecido com um botão real e selos das lojas que deixam claro que é app",
+    "Arte segmentável: dá para trocar \"tratamento capilar\" por outros serviços e escalar variações",
+    "No ar há cerca de 30 dias, indício de que performa razoavelmente"
+  ],
+  "pontosFracos": [
+    "A foto parece genérica, de banco de imagem ou gerada por IA: não transmite autenticidade nem mostra o app",
+    "Não mostra a interface do app nem como a cliente chega até a profissional, então o mecanismo fica abstrato",
+    "\"Your personal care app\" em inglês quebra o tom e confunde a mensagem para o público brasileiro",
+    "Falta prova social (número de profissionais, clientes, avaliações)",
+    "Não diz quanto custa depois do trial, o que pode gerar desconfiança ou cancelamento",
+    "O logo fica pequeno no meio da arte e pode se perder"
+  ],
+  "nota": 6,
+  "justificativaNota": "É um estático bem executado no básico (visual que para o scroll, hierarquia de texto, oferta clara e CTA de app) e ficou 30 dias no ar. Perde pontos pela imagem genérica sem prova de autenticidade, pela ausência do produto (app) e de prova social, e pela mistura de idiomas. Como referência vale mais pela estrutura de layout e pela fórmula \\\"verbo + serviço específico + oferta de primeira experiência\\\" do que pela criatividade.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Layout vertical: foto do serviço ocupando 2/3 da tela e bloco de texto no terço inferior, sobre a área escura da imagem",
+      "Headline modular em 3 linhas com a palavra do serviço em destaque de cor (ex.: \"Seu / [serviço] / em casa\"), o que permite gerar variações por serviço (manicure, spa dos pés, massagem)",
+      "Oferta de primeira experiência dentro da arte, em botão em pílula (no caso da Bluma, os 30% off do primeiro agendamento)",
+      "Selos de App Store/Google Play no rodapé para deixar claro que é instalação de app (alinhado ao objetivo da campanha)",
+      "Repetir a mesma oferta na arte, no título e no texto principal para dar consistência",
+      "Se a Bluma fizer captação de profissionais: usar a mesma lógica (\"Atenda clientes da sua região\") numa campanha separada"
+    ],
+    "oQueEvitar": [
+      "Fotos genéricas, de banco de imagem ou geradas por IA: a Bluma vende a experiência real em casa, então use captação própria com profissionais e clientes reais",
+      "Cenário de salão: contradiz o diferencial da Bluma, que é o serviço em casa; o ambiente deve ser sala, varanda ou home office",
+      "Misturar inglês e português no lettering",
+      "Prometer resultado ou volume de clientes que a Bluma não possa garantir",
+      "Esconder condições da oferta: deixe claro \"no primeiro agendamento\" e a regra do desconto",
+      "Copiar a paleta neon da Stadami: use a identidade da Bluma (tom acolhedor e sofisticado)"
+    ],
+    "adaptacaoBluma": "Transformar a fórmula \"serviço sendo feito + headline modular + oferta + selos de loja\" num estático (e numa versão animada de 6 a 8 s) voltado à cliente final, trocando o salão pelo lar. Exemplo: cliente de roupa confortável no sofá da sala, pés no balde do spa dos pés ou mão apoiada numa almofada enquanto a manicure Bluma trabalha, com luz natural de janela. Headline modular em três linhas: \"A beleza / vai até / a sua casa\" ou \"Seu spa / dos pés / no sofá da sala\". Botão: \"30% OFF NO 1º AGENDAMENTO\" e, abaixo, \"Agende em 3 toques\" + selos das lojas. Gerar uma variação por serviço (manicure, pedicure, spa dos pés, massagem, home office) para testar qual serviço puxa mais instalações. Opcionalmente, incluir um recorte da tela do app no canto (o que a Stadami não fez) para materializar o \"3 toques\". Num segundo momento, a mesma estrutura serve para recrutar profissionais (\"Atenda clientes perto de você com a Bluma\"), em campanha separada.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho visual: serviço sendo feito em casa",
+        "visual": "Close vertical das mãos de uma cliente apoiadas numa almofada no sofá, com a profissional Bluma aplicando esmalte nude. Luz natural, caneca de café e notebook ao fundo, desfocados.",
+        "fala": "",
+        "textoNaTela": "Sua manicure"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:04",
+        "funcao": "Headline modular / diferencial",
+        "visual": "Zoom-out lento revelando a sala de estar e a cliente relaxada, de roupa confortável, sorrindo para o celular.",
+        "fala": "",
+        "textoNaTela": "Sua manicure / no sofá / da sua sala"
+      },
+      {
+        "inicio": "00:04",
+        "fim": "00:06",
+        "funcao": "Mecanismo / conveniência",
+        "visual": "Inserção da tela do app Bluma (mockup do celular) mostrando a escolha do serviço, do horário e a confirmação em 3 toques.",
+        "fala": "",
+        "textoNaTela": "Agende em 3 toques"
+      },
+      {
+        "inicio": "00:06",
+        "fim": "00:08",
+        "funcao": "Oferta + CTA",
+        "visual": "Volta para a cena da unha finalizada (mão exibindo o resultado). Aparecem o botão em pílula na cor da marca e os selos das lojas.",
+        "fala": "",
+        "textoNaTela": "30% OFF NO SEU 1º AGENDAMENTO / Baixe a Bluma / App Store · Google Play"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Manicure sem sair do sofá\" (texto sobre close da unha sendo feita na sala)",
+      "\"Seu spa dos pés chegou e você nem tirou o pijama\"",
+      "\"Reunião às 10h, unha feita às 10h30, sem sair do home office\"",
+      "\"E se o salão viesse até você?\"",
+      "\"Massagem em casa: nada de trânsito depois de relaxar\""
+    ],
+    "headlinesSugeridas": [
+      "A beleza vai até você: 30% off no seu 1º agendamento",
+      "Seu spa em casa, agendado em 3 toques",
+      "Manicure no seu sofá. Baixe a Bluma e ganhe 30% off",
+      "Unha feita sem sair do home office",
+      "Autocuidado na sua casa, no seu horário"
+    ],
+    "briefingCaptacao": "Fotografar ou gravar em casa real (sala com sofá, varanda ou home office com notebook), com luz natural de janela e paleta quente e neutra; evitar cenário de salão. Elenco: cliente de 28 a 45 anos de roupa confortável e elegante, e profissional com uniforme ou avental da Bluma, em que basta aparecerem mãos e braços. Enquadramentos verticais (9:16): (1) close do serviço (mão com esmalte, pés no spa, mãos na massagem nas costas), deixando o terço inferior com área escura ou limpa para o texto; (2) plano médio mostrando o ambiente da casa; (3) detalhe do resultado final. Fazer um estático por serviço e uma versão animada de 6 a 8 s (zoom-out lento + 3 cortes de lettering + mockup do app). Ritmo do texto: uma ideia por tela, palavra do serviço em destaque de cor. Manter botão de oferta e selos de loja sempre no rodapé, fora da zona de corte da interface do Stories e do Reels (deixar cerca de 14% de margem inferior)."
+  }
+}
