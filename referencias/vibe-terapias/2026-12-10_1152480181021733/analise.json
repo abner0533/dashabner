@@ -1,0 +1,187 @@
+{
+  "resumo": "Não é um anúncio para clientes: é uma vaga de emprego. A Vibe Terapias, clínica de terapias em Campinas/SP, procura uma Consultora Comercial (no texto, \"Consultora de Vendas para Recepção de Clínica\"). A peça é um estático vertical em formato de ficha: título da vaga, checklist do perfil, horário, local e o salário em destaque (\"R$ 5.000 + comissões\"). O CTA leva para o envio do currículo.",
+  "categorias": [
+    "institucional",
+    "outro"
+  ],
+  "relevanciaParaBluma": 2,
+  "formato": "Estático vertical (9:16, Stories/Reels) em estilo \"ficha de vaga\": foto de banco de imagem recortada (mulher sorrindo ao telefone com uma caneca), blocos de texto com fundo laranja e marrom, ícones de checklist e um selo de localização.",
+  "duracao": "Não é vídeo (imagem estática). Tempo total ativo informado: 2h, ou seja, não há nenhum sinal de performance.",
+  "gancho": {
+    "texto": "Na imagem: \"VAGA ABERTA\" + \"CONSULTORA COMERCIAL\" (blocos no topo). No texto principal: \"🚀 VAGA ABERTA EM CAMPINAS | R$ 5.000 + COMISSÕES!\"",
+    "tipo": "Oferta direta: anúncio da vaga com o salário logo na primeira linha",
+    "porQueFunciona": "Filtra o público na hora: quem não procura emprego de vendas em Campinas passa reto, e quem procura vê logo o que mais importa (o salário). No texto, salário e cidade aparecem na primeira linha, antes do \"ver mais\". Na imagem, porém, o salário fica lá embaixo e o topo é só o cargo, o que enfraquece o gancho visual."
+  },
+  "estruturaNarrativa": "Ficha informativa em lista: título/cargo, requisitos (checklist), condições (horário, local), oferta (salário) e CTA (enviar currículo). Não tem narrativa de problema e solução. É uma leitura de cima para baixo por blocos.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Marca + gancho (topo da imagem)",
+      "visual": "Logo Vibe Terapias (símbolo de coluna/figura estilizada) no canto superior esquerdo, fundo marrom com curvas laranja. Logo abaixo, uma faixa creme e uma faixa laranja com o nome da vaga. À direita, foto recortada de uma mulher de camisa branca e calça cinza, sorrindo, com o celular no ouvido e uma caneca branca na mão.",
+      "fala": "",
+      "textoNaTela": "VIBE TERAPIAS | VAGA ABERTA | CONSULTORA COMERCIAL"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Qualificação / requisitos (meio, à esquerda)",
+      "visual": "Etiqueta com contorno e, abaixo, uma lista com marcadores laranja em texto branco, ao lado da foto.",
+      "fala": "",
+      "textoNaTela": "O QUE BUSCAMOS • Boa comunicação e negociação • Comunicativa • Proativa • Perfil orientado a metas e resultados • Experiência com atendimento na área da saúde"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Condições (horário e local)",
+      "visual": "Dois cartões com borda laranja lado a lado: à esquerda o horário em itálico amarelo/branco; à direita um ícone de pin de localização.",
+      "fala": "",
+      "textoNaTela": "VAGA: 14H30 – 21H + SÁB: 08H – 18H | CAMPINAS - SP PRESENCIAL"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Oferta (remuneração)",
+      "visual": "Faixa laranja larga com texto branco em caixa alta, o maior destaque cromático da metade de baixo.",
+      "fala": "",
+      "textoNaTela": "R$ 5.000 + COMISSÕES"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "Contato alternativo",
+      "visual": "Pílula com contorno e ícone do WhatsApp.",
+      "fala": "",
+      "textoNaTela": "Dúvidas? Entre em contato: (43) 9 8452-0852"
+    },
+    {
+      "inicio": "00:00",
+      "fim": "00:00",
+      "funcao": "CTA",
+      "visual": "Bloco creme arredondado no rodapé, com texto marrom.",
+      "fala": "",
+      "textoNaTela": "FAÇA PARTE DA VIBE | Envie seu currículo pelo link de candidatura"
+    }
+  ],
+  "copy": {
+    "angulo": "Oportunidade de carreira: emprego fixo com ganho alto (salário-base mais comissão) numa clínica da área da saúde/bem-estar.",
+    "dorOuDesejo": "Desejo de ganhar mais e crescer profissionalmente (\"busca uma oportunidade de crescimento profissional?\"; \"oportunidades de ganhos e desenvolvimento profissional\").",
+    "promessa": "Remuneração de R$ 5.000 + comissões e desenvolvimento profissional.",
+    "oferta": "Não é oferta comercial. É uma vaga: R$ 5.000 + comissões, contratação PJ, presencial em Campinas/SP.",
+    "cta": "\"Clique no botão abaixo, envie seu currículo e participe do nosso processo seletivo.\" Botão: Learn More (Saiba mais). Título: \"Venha para Vibe Terapias!\"",
+    "gatilhos": [
+      "Especificidade numérica: \"R$ 5.000 + COMISSÕES\" e horários exatos (\"14H30 – 21H + SÁB: 08H – 18H\")",
+      "Localização/proximidade: \"VAGA ABERTA EM CAMPINAS\" e pin \"CAMPINAS - SP PRESENCIAL\"",
+      "Identificação/autosseleção: a pergunta \"Você tem experiência com vendas, gosta de lidar com pessoas...?\"",
+      "Pertencimento: \"FAÇA PARTE DA VIBE\" / \"Venha fazer parte de uma empresa...\"",
+      "Novidade/urgência leve: \"🚀 VAGA ABERTA\""
+    ],
+    "tomDeVoz": "Corporativo e direto, de anúncio de RH, com emojis funcionais (🚀📍💰📄). Bem informativo, quase nada emocional.",
+    "objecoesQuebradas": [
+      "\"Quanto paga?\": salário explícito no título e na arte",
+      "\"Onde é / é remoto?\": Campinas, presencial",
+      "\"Qual o horário?\": horário completo, inclusive sábado",
+      "\"Qual o vínculo?\": PJ declarado no texto",
+      "\"E se eu tiver dúvida?\": WhatsApp na arte"
+    ],
+    "palavrasChave": [
+      "vaga aberta",
+      "consultora comercial",
+      "R$ 5.000 + comissões",
+      "Campinas",
+      "presencial",
+      "PJ",
+      "metas e resultados",
+      "atendimento",
+      "área da saúde",
+      "faça parte da Vibe"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 22 a 40 anos em Campinas e região, com experiência em vendas ou recepção comercial (de preferência em clínicas de estética/saúde), procurando emprego ou aumento de renda. Não é o público consumidor da Bluma.",
+  "pontosFortes": [
+    "A primeira linha do texto concentra o que importa (cargo + cidade + salário), então funciona mesmo truncada",
+    "Transparência total (salário, horário, local, vínculo), que filtra candidatos e reduz atrito",
+    "Checklist escaneável, fácil de ler em 3 a 5 segundos",
+    "Paleta consistente com a marca (marrom e laranja) e hierarquia de blocos clara",
+    "Há uma saída alternativa (WhatsApp) para quem não quer clicar no link"
+  ],
+  "pontosFracos": [
+    "Na arte, o salário (o maior chamariz) fica na parte de baixo, e o topo usa um título genérico (\"VAGA ABERTA\")",
+    "Foto de banco de imagem genérica de escritório que não mostra a clínica, a equipe nem o ambiente de terapias, então não há prova de cultura",
+    "Excesso de texto e de blocos: a imagem parece um cartaz e não conversa com a linguagem nativa de Stories",
+    "O CTA \"Learn More\" (em inglês) e o link de currículo são fracos para o objetivo (\"Candidate-se\" seria melhor)",
+    "Há divergência entre a arte (\"Consultora Comercial\") e o texto (\"Consultora de Vendas para Recepção de Clínica\")",
+    "O DDD (43, Paraná) aparece numa vaga de Campinas (DDD 19), o que pode gerar desconfiança",
+    "Ativo há apenas 2h: não há nenhum indício de performance"
+  ],
+  "nota": 4,
+  "justificativaNota": "É uma peça de recrutamento correta, bem organizada e transparente, mas genérica: banco de imagem, cartaz cheio de texto, o gancho visual não aproveita o salário e há inconsistências de copy e DDD. Ficou no ar só 2h, então não serve como prova de que funciona. Para a Bluma, o valor é baixo: não é anúncio de serviço, de delivery, UGC nem depoimento. Só aproveitam a lógica de \"ficha escaneável\" (checklist + faixa de oferta + CTA em bloco) e, se a Bluma recrutar profissionais parceiras, o formato de vaga com números claros.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Primeira linha do texto com o benefício concreto e o número (ex.: o desconto de primeiro agendamento) antes do \"ver mais\"",
+      "Checklist curto e escaneável com ícones: na Bluma, em vez de requisitos, listar o que está incluso ou por que é prático (profissional verificada, material próprio/esterilizado, horário que você escolhe)",
+      "Uma faixa de cor forte e isolada só para a oferta, separada do resto da informação",
+      "Responder às objeções práticas na própria arte, assim como a vaga responde onde, quando e quanto. Na Bluma: onde (na sua casa), quando (você escolhe o horário), quanto (oferta de primeiro agendamento)",
+      "Se a Bluma recrutar profissionais parceiras: estrutura de vaga transparente (ganho, flexibilidade, região, como se cadastrar), com um anúncio separado do de clientes"
+    ],
+    "oQueEvitar": [
+      "Foto de banco de imagem genérica: usar profissional e cliente reais, em casa, com o serviço acontecendo",
+      "Excesso de blocos de texto na arte. Para Stories, no máximo 3 elementos de texto",
+      "Esconder o maior benefício no rodapé: oferta ou promessa no topo, ou no centro",
+      "Botão genérico em inglês (\"Learn More\"). Para o objetivo de instalação, usar \"Instalar agora\"",
+      "Divergência entre arte e texto (nomes diferentes para a mesma coisa)",
+      "Tom de RH/corporativo: a Bluma deve soar acolhedora e sofisticada",
+      "Prometer ganhos específicos para profissionais parceiras sem dado real que comprove"
+    ],
+    "adaptacaoBluma": "A referência serve pouco para aquisição de clientes. O aproveitável é a mecânica de \"ficha escaneável\" virar um estático ou motion curto de \"Seu spa em casa, sem sair do sofá\", com 3 benefícios em checklist, a faixa \"30% off no primeiro agendamento\" e o CTA de instalar o app, usando foto real de uma profissional Bluma atendendo numa sala de estar. Há também um uso secundário, de oferta (lado das profissionais): se a Bluma precisa de manicures, massoterapeutas e esteticistas na plataforma, a estrutura de vaga transparente (região, flexibilidade de agenda, como funciona o repasse) é um formato direto para captar parceiras. Esse caso pede campanha e público separados e números de ganho só se forem reais e comprováveis.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho (oferta + conveniência)",
+        "visual": "Close vertical de mãos com esmalte recém-feito apoiadas numa caneca, no sofá de casa. Luz natural, tons quentes. O texto entra animado no topo.",
+        "fala": "",
+        "textoNaTela": "Manicure no seu sofá. Hoje."
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:05",
+        "funcao": "Demonstração / prova de que é em casa",
+        "visual": "Plano médio: a profissional Bluma, de uniforme, montando o kit numa mesinha da sala enquanto a cliente está de meias e moletom. Os 3 itens do checklist aparecem um a um com ícone.",
+        "fala": "",
+        "textoNaTela": "✓ A profissional vai até você ✓ Você escolhe o horário ✓ Agende em 3 toques"
+      },
+      {
+        "inicio": "00:05",
+        "fim": "00:07",
+        "funcao": "Oferta",
+        "visual": "Tela do app no celular da cliente mostrando o agendamento sendo confirmado. A faixa de cor da marca cobre a parte inferior.",
+        "fala": "",
+        "textoNaTela": "30% OFF no seu primeiro agendamento"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:08",
+        "funcao": "CTA",
+        "visual": "Logo Bluma sobre fundo limpo, ícone do app e bloco arredondado de CTA.",
+        "fala": "",
+        "textoNaTela": "A beleza vai até você. Baixe a Bluma."
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"Sua manicure chega antes da sua próxima reunião.\"",
+      "\"Spa dos pés sem sair de casa: é só abrir a porta.\"",
+      "\"O que está incluso quando a Bluma vai até você ✓✓✓\"",
+      "\"Massagem hoje, no seu horário, na sua sala.\"",
+      "\"Pare de encaixar o salão na agenda. Encaixe a Bluma.\""
+    ],
+    "headlinesSugeridas": [
+      "Seu spa em casa, com 30% off no primeiro agendamento",
+      "Manicure na sua casa, agendada em 3 toques",
+      "A beleza vai até você: escolha o serviço, o horário e pronto",
+      "Unha feita no home office, sem pausar o dia",
+      "Autocuidado sem trânsito: a profissional chega até você"
+    ],
+    "briefingCaptacao": "Elenco: uma profissional real da Bluma (uniforme e kit visíveis) e uma cliente de 30 a 45 anos, com aparência natural, nada de modelo de banco de imagem. Locação: apartamento real e bem iluminado (sala com sofá, mesinha de centro, plantas), além de um canto de home office para a variação \"unha no home office\". Enquadramentos: vertical 9:16, um close de detalhe (mãos, esmalte, pés na bacia do spa), um plano médio da profissional montando o kit e um insert da tela do app. Deixar a área de texto limpa no terço superior e no rodapé. Ritmo: corte a cada 1,5 a 2 s, de 6 a 8 s no total. Fazer também uma versão estática (frame do close + checklist + faixa de oferta). Arte: no máximo 3 blocos de texto, oferta numa faixa de cor própria da Bluma, CTA \"Instalar agora\". Se a oferta for de recrutamento de profissionais, gravar à parte, com a profissional falando para a câmera sobre a rotina dela, e sem números de ganho não comprovados."
+  }
+}
