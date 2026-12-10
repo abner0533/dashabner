@@ -1,0 +1,270 @@
+{
+  "resumo": "A Vibe Terapias é uma rede de clínicas especializadas em dor, com 8 unidades no PR, em SP e em SC. Aqui ela vende sessões de terapia para pés e pernas: ventosaterapia, massagem, liberação miofascial com instrumento e pressoterapia. O vídeo junta takes curtos do serviço sendo feito, sem fala, com letterings que seguem a ordem dor → método → benefício → CTA (\"Agende sua sessão!\"). A copy do post resume a dor em três sintomas (\"Pernas pesadas, pés cansados, circulação travada\") e coloca a clínica como solução.",
+  "categorias": [
+    "servico-sendo-feito",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 7,
+  "formato": "Montagem vertical 9:16 mostrando o serviço (b-roll de procedimentos em clínica), com letterings animados, logo fixo no topo, rodapé fixo com as unidades e cartela final da marca. Não tem UGC, rosto nem narração.",
+  "duracao": "30.8s",
+  "gancho": {
+    "texto": "00:00–00:02: nenhum texto além do logo e do rodapé '8 Unidades: Paraná | São Paulo | Santa Catarina'. O gancho é só visual: uma fileira de ventosas de acrílico sobre a panturrilha e a coxa de uma mulher deitada, com a sola do pé em primeiro plano. Às 00:02 entra o lettering 'PÉS E PERNAS RELAX' + 'COMO TRATAMOS?'. Na copy do post, o gancho é 'Pernas pesadas, pés cansados, circulação travada.'",
+    "tipo": "Curiosidade visual (procedimento incomum na tela) + pergunta ('Como tratamos?'). Na copy, o gancho é de dor (lista de sintomas).",
+    "porQueFunciona": "As ventosas enfileiradas na perna são uma imagem estranha e fácil de reconhecer no feed, e isso faz o polegar parar antes de qualquer texto. O 'Como tratamos?' abre uma lacuna que o resto do vídeo responde. Na copy, os três sintomas curtos fazem a leitora pensar 'isso sou eu'. Ponto fraco: o primeiro frame não tem texto nenhum, então quem assiste sem som e rola rápido não entende a proposta nos primeiros 2s."
+  },
+  "estruturaNarrativa": "Problema-solução em letterings: pergunta (Como tratamos?) → método (liberação miofascial) → benefício (mobilidade e leveza) → merecimento emocional (Seus pés e pernas merecem descanso) → CTA (Agende sua sessão) → assinatura de marca (Liberte-se da dor!). É uma demonstração em sequência de técnicas, sem personagem.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:02",
+      "funcao": "Gancho visual",
+      "visual": "Cliente de bruços em maca com lençol bege e cortina ao fundo. Fileira de ventosas de acrílico na panturrilha/posterior da coxa (perna tatuada) e sola do pé em primeiro plano. Logo fixo no topo.",
+      "fala": "",
+      "textoNaTela": "Logo 'VIBE TERAPIAS – Clínica Especializada em Dor' | Rodapé: '8 Unidades: Paraná | São Paulo | Santa Catarina'"
+    },
+    {
+      "inicio": "00:02",
+      "fim": "00:04",
+      "funcao": "Gancho / pergunta",
+      "visual": "Close das ventosas sobre a perna, câmera em movimento.",
+      "fala": "",
+      "textoNaTela": "PÉS E PERNAS RELAX | COMO TRATAMOS?"
+    },
+    {
+      "inicio": "00:04",
+      "fim": "00:06",
+      "funcao": "Demonstração",
+      "visual": "Terapeuta de camiseta preta segura e massageia com óleo o pé e a panturrilha da cliente deitada. Sola do pé em primeiro plano, toalha felpuda branca.",
+      "fala": "",
+      "textoNaTela": "PÉS E PERNAS RELAX | COMO TRATAMOS?"
+    },
+    {
+      "inicio": "00:06",
+      "fim": "00:08",
+      "funcao": "Transição",
+      "visual": "Flash/light leak amarelo-claro estourando a imagem para mudar de bloco.",
+      "fala": "",
+      "textoNaTela": "(logo esmaecido)"
+    },
+    {
+      "inicio": "00:08",
+      "fim": "00:12",
+      "funcao": "Solução / método",
+      "visual": "Mãos da terapeuta, uniformizada, fazem deslizamento firme com as duas mãos na coxa/panturrilha da cliente. Toalha branca em primeiro plano.",
+      "fala": "",
+      "textoNaTela": "ALIVIAMOS DORES NOS PÉS, JOELHOS E PERNAS | COM LIBERAÇÃO MIOFASCIAL"
+    },
+    {
+      "inicio": "00:12",
+      "fim": "00:14",
+      "funcao": "Demonstração (técnica com instrumento)",
+      "visual": "Close de um instrumento metálico em anel (tipo gua sha/IASTM) passando no calcanhar e no arco do pé. Fundo de madeira escura, luz quente.",
+      "fala": "",
+      "textoNaTela": "ALIVIAMOS DORES NOS PÉS, JOELHOS E PERNAS | COM LIBERAÇÃO MIOFASCIAL"
+    },
+    {
+      "inicio": "00:14",
+      "fim": "00:16",
+      "funcao": "Benefício",
+      "visual": "Mesma cena do instrumento no pé. O lettering novo entra animado.",
+      "fala": "",
+      "textoNaTela": "RECUPERAMOS A SUA MOBILIDADE | E PROPORCIONAMOS LEVEZA EM SUAS PERNAS"
+    },
+    {
+      "inicio": "00:16",
+      "fim": "00:20",
+      "funcao": "Demonstração (tecnologia) / benefício",
+      "visual": "Cliente deitada com botas de pressoterapia pretas ('LALUME Recovery Boot') nas duas pernas. Sala com luz azul/roxa, planta e mesinha ao fundo, câmera em leve movimento.",
+      "fala": "",
+      "textoNaTela": "RECUPERAMOS A SUA MOBILIDADE | E PROPORCIONAMOS LEVEZA EM SUAS PERNAS"
+    },
+    {
+      "inicio": "00:20",
+      "fim": "00:26",
+      "funcao": "Apelo emocional + CTA",
+      "visual": "Vista de cima (POV da terapeuta): mãos com unhas vinho massageiam o joelho/coxa da cliente, coberta por toalha. Maca com protetor matelassê cinza.",
+      "fala": "",
+      "textoNaTela": "SEUS PÉS E PERNAS MERECEM DESCANÇO! (sic, com Ç) | AGENDE SUA SESSÃO!"
+    },
+    {
+      "inicio": "00:26",
+      "fim": "00:28",
+      "funcao": "Assinatura de marca",
+      "visual": "Tela branca com textura de linho e logo centralizado em cinza.",
+      "fala": "",
+      "textoNaTela": "VIBE TERAPIAS – Clínica Especializada em Dor"
+    },
+    {
+      "inicio": "00:28",
+      "fim": "00:31",
+      "funcao": "Slogan + CTA final",
+      "visual": "Mesma cartela branca com logo em vinho, slogan e URL dentro de um botão com contorno.",
+      "fala": "",
+      "textoNaTela": "LIBERTE-SE DA DOR! | www.vibeterapia.com"
+    }
+  ],
+  "copy": {
+    "angulo": "Alívio de desconforto físico em pés e pernas por meio de terapias manuais e tecnológicas feitas por clínica especialista ('Tratamos isso também': amplia o portfólio além da coluna/dor geral).",
+    "dorOuDesejo": "Dor: pernas pesadas, pés cansados, sensação de circulação travada, dores em pés/joelhos/pernas, falta de mobilidade. Desejo: leveza, descanso, ficar livre da dor.",
+    "promessa": "'Aliviamos dores nos pés, joelhos e pernas', 'Recuperamos a sua mobilidade e proporcionamos leveza em suas pernas', 'Liberte-se da dor!'",
+    "oferta": "Sem oferta explícita (sem desconto, preço ou bônus).",
+    "cta": "'Agende sua sessão!' no vídeo e 'Saiba mais' no botão, que leva a VIBECHAT.VIBEAPI.COM.BR (provavelmente um chat/WhatsApp de agendamento). Na cartela final aparece www.vibeterapia.com.",
+    "gatilhos": [
+      "Identificação/dor: 'Pernas pesadas, pés cansados, circulação travada.'",
+      "Curiosidade: 'COMO TRATAMOS?'",
+      "Autoridade/especialização: 'Clínica Especializada em Dor' e o termo técnico 'LIBERAÇÃO MIOFASCIAL'",
+      "Prova de escala/confiança: '8 Unidades: Paraná | São Paulo | Santa Catarina' fixo no vídeo inteiro",
+      "Merecimento/autocuidado: 'SEUS PÉS E PERNAS MERECEM DESCANÇO!'",
+      "Demonstração/tangibilização: ventosas, instrumento e botas de pressoterapia na tela"
+    ],
+    "tomDeVoz": "Institucional-clínico com toque de bem-estar: frases afirmativas na 1ª pessoa do plural ('Tratamos', 'Aliviamos', 'Recuperamos'), tipografia fina e elegante, sem humor nem linguagem nativa de rede social.",
+    "objecoesQuebradas": [
+      "'Será que funciona?': mostra técnicas e equipamentos variados e cita método técnico",
+      "'É sério/profissional?': especialização em dor, uniforme e rede com 8 unidades",
+      "'Eles tratam só coluna?': 'Tratamos isso também' / 'Pés e pernas também'"
+    ],
+    "palavrasChave": [
+      "pernas pesadas",
+      "pés cansados",
+      "circulação",
+      "liberação miofascial",
+      "mobilidade",
+      "leveza",
+      "descanso",
+      "relax",
+      "dor",
+      "agende sua sessão"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 30 a 60 anos (e algum público masculino, como sugere a cena das botas) em cidades do PR, de SP e de SC perto das unidades. Gente que passa o dia em pé ou sentada, atletas amadores e quem tem desconforto crônico nas pernas e procura alívio físico mais do que estética.",
+  "pontosFortes": [
+    "Mostra o serviço sendo feito o vídeo inteiro: cada take deixa claro o que a cliente recebe",
+    "Variedade de técnicas em 20s (ventosa, massagem com óleo, instrumento, pressoterapia) passa a ideia de um tratamento completo",
+    "Letterings sequenciais contam uma história completa sem precisar de áudio, então o vídeo funciona no mudo",
+    "Close de pés e pernas com óleo e toalha felpuda passa sensação tátil de relaxamento",
+    "Sobe de 'problema' para 'merecimento' ('merecem descanso') antes do CTA, um fecho emocional e não só técnico",
+    "Rodapé fixo de unidades dá credibilidade sem ocupar o roteiro",
+    "Copy do post enxuta com três sintomas em ritmo de lista"
+  ],
+  "pontosFracos": [
+    "O primeiro frame não tem texto de gancho: a proposta só aparece aos 2s",
+    "Erro de ortografia no lettering-chave ('DESCANÇO'), que pesa contra uma marca que se diz especialista",
+    "Promessas terapêuticas fortes ('Aliviamos dores', 'Recuperamos a sua mobilidade', 'Liberte-se da dor!') sem prova, depoimento ou antes/depois",
+    "Sem pessoa falando, sem rosto e sem reação da cliente: fica frio e com cara de vídeo institucional, pouco nativo",
+    "Sem oferta nem motivo para agir agora",
+    "Cartela final branca de 5s (00:26–00:31) é tempo morto que costuma derrubar a retenção",
+    "Planos e iluminação mudam muito (azul, quente, branco), o que dá cara de banco de imagens juntado",
+    "A transição em flash amarelo (00:06) não acrescenta nada e parece datada"
+  ],
+  "nota": 6,
+  "justificativaNota": "É um bom exemplo da mecânica 'serviço sendo feito + letterings que contam a história' e funciona no mudo. A execução é genérica: o gancho é tardio, falta prova social e oferta, há erro de português e o final tem 5s de cartela parada. Vale como referência de estrutura e de cenas de pés e pernas, não como benchmark de performance. Também foi publicado hoje, então não há sinal de que esteja performando.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "A sequência de letterings dor → 'como funciona' → benefício → merecimento → CTA, que conta a história sem áudio",
+      "Abrir com uma imagem tátil e incomum de pés e pernas sendo cuidados (para a Bluma: pés mergulhados na bacia com espuma e pétalas, ou toalha quente envolvendo o pé)",
+      "Takes curtos de 2 a 4s, cada um com uma técnica ou etapa diferente, para mostrar que o cuidado é completo",
+      "Rodapé fixo com o diferencial da marca o vídeo inteiro (na Bluma: '📍 Na sua casa' ou 'Agende em 3 toques no app')",
+      "Fechamento emocional de merecimento antes do CTA",
+      "Copy do post com três sintomas curtos em lista + frase de virada"
+    ],
+    "oQueEvitar": [
+      "Promessas terapêuticas ou médicas ('aliviamos dores', 'recuperamos mobilidade', 'melhora a circulação', 'libere-se da dor'): a Bluma vende bem-estar e relaxamento, não tratamento",
+      "Termos clínicos que a Bluma não oferece (liberação miofascial, ventosaterapia, pressoterapia), a não ser que façam parte do serviço real",
+      "Abrir sem texto: na Bluma o lettering do gancho tem que estar na tela no frame 0",
+      "Cartela final longa e parada: no máximo 2s, com a tela do app e a oferta",
+      "Erros de ortografia nos letterings (revisar sempre)",
+      "Ambiente de clínica: a força da Bluma é a sala, o sofá e o quarto da própria cliente",
+      "Juntar takes com iluminação e estética muito diferentes"
+    ],
+    "adaptacaoBluma": "Pegar a estrutura 'Pés e pernas também' e virar 'Spa dos pés + massagem nas pernas, na sua casa'. A dor continua sendo pernas pesadas e pés cansados depois de um dia corrido, de salto ou em pé, mas a solução é o relaxamento que chega até ela, sem trânsito nem clínica. O diferencial da Bluma é o lugar: em vez de '8 unidades', o rodapé fixo diz 'Na sua casa'. Vale incluir uma cena curta de chegada (profissional tocando a campainha com a maleta) para juntar o delivery ao serviço sendo feito, e terminar com a tela do app ('Agende em 3 toques') e a oferta '30% off no primeiro agendamento', que falta no anúncio da Vibe. Os benefícios ficam no campo sensorial e emocional (leveza, descanso, pausa só sua) e nunca no terapêutico.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "Gancho (dor + identificação)",
+        "visual": "Close de pés de mulher tirando um salto/tênis no fim do dia e se jogando no sofá de casa. Luz quente de fim de tarde.",
+        "fala": "",
+        "textoNaTela": "Pernas pesadas. Pés cansados. Zero vontade de sair de casa."
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:04",
+        "funcao": "Virada / curiosidade",
+        "visual": "Celular na mão dela: abre o app Bluma e toca em 'Spa dos pés'. Corte seco a cada toque (3 toques).",
+        "fala": "",
+        "textoNaTela": "E se o spa viesse até você?"
+      },
+      {
+        "inicio": "00:04",
+        "fim": "00:06",
+        "funcao": "Delivery / chegada",
+        "visual": "Porta se abrindo: a profissional Bluma uniformizada chega sorrindo com a maleta. POV de quem abre.",
+        "fala": "",
+        "textoNaTela": "Ela chega na sua porta"
+      },
+      {
+        "inicio": "00:06",
+        "fim": "00:10",
+        "funcao": "Demonstração 1",
+        "visual": "Pés mergulhando em bacia com água morna, espuma e pétalas no tapete da sala. Close lento, vapor leve.",
+        "fala": "",
+        "textoNaTela": "Escalda-pés morno pra começar"
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:14",
+        "funcao": "Demonstração 2",
+        "visual": "Esfoliação suave no pé, depois toalha quente envolvendo o pé. Planos de 2s.",
+        "fala": "",
+        "textoNaTela": "Esfoliação + toalha quentinha"
+      },
+      {
+        "inicio": "00:14",
+        "fim": "00:19",
+        "funcao": "Demonstração 3 / benefício sensorial",
+        "visual": "Massagem com creme nos pés e nas panturrilhas, com a cliente recostada no sofá ou na cama. Corte para o rosto dela de olhos fechados, relaxada.",
+        "fala": "",
+        "textoNaTela": "Massagem nos pés e nas pernas. Sem trânsito, sem fila."
+      },
+      {
+        "inicio": "00:19",
+        "fim": "00:23",
+        "funcao": "Merecimento / emocional",
+        "visual": "Plano aberto da sala: ela relaxada, pés sobre a toalha, a profissional guardando o material com cuidado.",
+        "fala": "",
+        "textoNaTela": "Seus pés também merecem uma pausa."
+      },
+      {
+        "inicio": "00:23",
+        "fim": "00:27",
+        "funcao": "Oferta + CTA",
+        "visual": "Tela do app Bluma com o serviço Spa dos pés e o botão Agendar sendo tocado. Mão da cliente segurando o celular.",
+        "fala": "",
+        "textoNaTela": "Agende em 3 toques | 30% off no seu primeiro agendamento"
+      },
+      {
+        "inicio": "00:27",
+        "fim": "00:29",
+        "funcao": "Assinatura",
+        "visual": "Logo Bluma sobre o último frame desfocado (sem tela branca).",
+        "fala": "",
+        "textoNaTela": "Bluma. A beleza vai até você. | Baixe o app"
+      }
+    ],
+    "ganchosAlternativos": [
+      "'Passou o dia de salto? Seus pés pedem isso aqui 👇' (close do pé entrando na bacia)",
+      "'Spa dos pés sem sair do sofá. Sim, existe.'",
+      "'POV: você chegou exausta e o spa já estava agendado pra 19h'",
+      "'3 toques no app e quem sai de casa é a profissional, não você'",
+      "'Pernas pesadas no fim do dia? A gente leva o descanso até a sua casa.'"
+    ],
+    "headlinesSugeridas": [
+      "Pernas pesadas, pés cansados, agenda lotada. Seu spa vai até você.",
+      "Spa dos pés na sua casa, em 3 toques",
+      "Seus pés também merecem uma pausa (e ela chega na sua porta)",
+      "Massagem nos pés e nas pernas sem sair de casa: 30% off no 1º agendamento",
+      "Chega de esperar o fim de semana pra se cuidar. A Bluma vai até você."
+    ],
+    "briefingCaptacao": "Elenco: uma cliente de 30 a 45 anos com visual de 'rotina corrida' (roupa de trabalho no início, depois confortável) e uma profissional Bluma uniformizada, simpática, com maleta da marca. Locação: apartamento real e bem iluminado (sala com sofá e tapete, ou quarto), luz quente de fim de tarde ou abajur. Nada de clínica. Enquadramentos: 9:16, closes macro de pés e mãos (água, espuma, creme, toalha quente), POV da porta se abrindo, tela do app gravada em celular real, um plano do rosto relaxado e um plano aberto do ambiente. Duração alvo: 25 a 30s, com versões de 15s (gancho + 2 demonstrações + CTA). Ritmo: cortes a cada 2 a 3s, com micro-movimento de câmera na mão (gimbal leve). Sem flashes ou transições exageradas. Letterings: fonte elegante da marca, em caixa alta e baixa, com o texto do gancho já no frame 0 e revisão ortográfica. Rodapé fixo '📍 Na sua casa · Agende em 3 toques'. Áudio: o anúncio da Vibe não tem fala (não dá para saber se há trilha), mas para a Bluma vale testar som ambiente ASMR (água, toalha, creme) com trilha suave, e uma variação com voz em off da cliente ('Eu só toquei três vezes no app...'). Cartela final de no máximo 2s. Peça autorização de imagem e evite mostrar resultado terapêutico."
+  }
+}

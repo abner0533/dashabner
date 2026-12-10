@@ -1,0 +1,208 @@
+{
+  "resumo": "A Vibe Terapias, que se apresenta como \"Clínica Especializada em Dor\", anuncia uma sessão de liberação de pescoço e crânio. O vídeo é uma colagem de cenas reais de atendimento (gua sha no pescoço, terapeuta tatuado manipulando a cervical, massagem craniana). A narração segue a lógica de dor: o pescoço trava o corpo, causa dor nas costas e de cabeça, e a Vibe resolve. Termina com o CTA \"Agende sua sessão\" e a assinatura da marca.",
+  "categorias": [
+    "servico-sendo-feito",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 7,
+  "formato": "Vertical 9:16, colagem de cenas reais do serviço sendo feito (close nas mãos do terapeuta e no rosto relaxado da cliente) com narração em off, legenda dinâmica palavra a palavra, lettering serifado de abertura e cartela final com logo. Sem UGC e sem depoimento.",
+  "duracao": "19,9s (~20s)",
+  "gancho": {
+    "texto": "Fala em off: \"Seu pescoço pode estar travando seu corpo inteiro.\" Texto na tela (fonte serifada grande, centralizada): \"SEU PESCOÇO PODE ESTAR TRAVANDO SEU CORPO INTEIRO\". Visual: close de gua sha (pedra/ferramenta) deslizando no pescoço de uma mulher deitada, com a mão da terapeuta segurando a cabeça dela.",
+    "tipo": "Dor + curiosidade (causa escondida / contraintuitivo)",
+    "porQueFunciona": "Liga uma parte do corpo que todo mundo sente tensa (o pescoço) a um problema maior e vago (\"o corpo inteiro\"). Isso cria uma curiosidade do tipo 'e se for isso?'. O visual ASMR da ferramenta deslizando prende o olho no primeiro segundo, e o texto grande se lê sem som. O 'pode estar' faz o espectador se identificar sem que a frase vire uma afirmação médica categórica."
+  },
+  "estruturaNarrativa": "PAS curto (Problema, Agitação, Solução) + CTA. O problema é o pescoço travando o corpo. A agitação são a dor nas costas, a dor de cabeça e o \"seu corpo está pedindo socorro\". A solução é \"descubra com a Vibe Terapias como resolver de uma vez por todas\", seguida do CTA \"Agende sua sessão\" e da cartela de marca.",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:03",
+      "funcao": "Gancho",
+      "visual": "Close lateral: terapeuta passa gua sha no pescoço/atrás da orelha de mulher deitada sobre toalha branca, com a outra mão apoiando o rosto. Logo Vibe Terapias no topo e URL na base (a partir de 00:02).",
+      "fala": "Seu pescoço pode estar travando seu corpo inteiro.",
+      "textoNaTela": "SEU PESCOÇO PODE ESTAR TRAVANDO SEU CORPO INTEIRO / www.vibeterapias.com.br"
+    },
+    {
+      "inicio": "00:03",
+      "fim": "00:05",
+      "funcao": "Problema (validação)",
+      "visual": "Corte para outro atendimento: terapeuta homem de terno escuro, com mão/braço tatuado (polvo), segura e alonga a cervical da cliente deitada com a cabeça inclinada.",
+      "fala": "Acredite, sua dor nas costas e até mesmo aquela dor de cabeça",
+      "textoNaTela": "acredite / sua dor nas costas e até mesmo aquela dor de cabeça"
+    },
+    {
+      "inicio": "00:05",
+      "fim": "00:08",
+      "funcao": "Agitação (relação de causa)",
+      "visual": "Corte para cena mais cinematográfica e de luz quente: mulher de olhos fechados, rosto sereno, recebendo massagem com as duas mãos na base do pescoço e nos ombros.",
+      "fala": "pode estar vindo do seu pescoço.",
+      "textoNaTela": "pode estar vindo do seu pescoço"
+    },
+    {
+      "inicio": "00:08",
+      "fim": "00:11",
+      "funcao": "Agitação (urgência emocional)",
+      "visual": "Mesma cena em plano mais próximo, com as mãos deslizando pelo pescoço e a cliente totalmente relaxada.",
+      "fala": "Seu corpo está pedindo socorro. (a transcrição automática registrou 'Seu corpo se dá pedindo socô'; a legenda na tela confirma 'socorro')",
+      "textoNaTela": "seu corpo está pedindo socorro"
+    },
+    {
+      "inicio": "00:11",
+      "fim": "00:13",
+      "funcao": "Solução / apresentação da marca",
+      "visual": "Plano de cima: mulher negra de olhos fechados em maca branca, terapeuta com as mãos nas têmporas/testa fazendo massagem craniana.",
+      "fala": "Descubra com a Vibe Terapias",
+      "textoNaTela": "descubra com a Vibe Terapias"
+    },
+    {
+      "inicio": "00:13",
+      "fim": "00:18",
+      "funcao": "Promessa + CTA",
+      "visual": "Volta ao terapeuta tatuado manipulando o queixo/cervical da cliente. Caixa sólida vinho/marrom sobreposta no centro.",
+      "fala": "como resolver de uma vez por todas todas essas dores que você está sentindo.",
+      "textoNaTela": "AGENDE SUA SESSÃO / como resolver de uma vez por todas / todas essas dores que você está sentindo"
+    },
+    {
+      "inicio": "00:18",
+      "fim": "00:20",
+      "funcao": "Assinatura de marca",
+      "visual": "Cartela com fundo desfocado lilás/pêssego e logo (coluna vertebral estilizada).",
+      "fala": "",
+      "textoNaTela": "VIBE TERAPIAS / Clínica Especializada em Dor"
+    }
+  ],
+  "copy": {
+    "angulo": "A dor que você sente tem uma origem escondida, o pescoço, e a terapia certa resolve na raiz.",
+    "dorOuDesejo": "Dor: tensão no pescoço, dor nas costas, dor de cabeça e a sensação de corpo travado. Desejo implícito: alívio definitivo e relaxamento profundo.",
+    "promessa": "Resolver \"de uma vez por todas\" as dores causadas pela tensão cervical, com liberação de pescoço e crânio.",
+    "oferta": "Sem oferta explícita (sem preço, desconto ou bônus). Só o convite \"Agende sua sessão\".",
+    "cta": "\"Agende sua sessão\" (lettering) + botão \"Saiba mais\" levando a um chat (vibechat.vibeapi.com.br).",
+    "gatilhos": [
+      "Curiosidade/causa oculta: \"Seu pescoço pode estar travando seu corpo inteiro\"",
+      "Identificação com a dor: \"sua dor nas costas e até mesmo aquela dor de cabeça\"",
+      "Urgência emocional: \"seu corpo está pedindo socorro\"",
+      "Autoridade: \"Clínica Especializada em Dor\" na assinatura e no logo fixo",
+      "Solução definitiva: \"resolver de uma vez por todas\"",
+      "Prova visual: cenas reais de atendimento com clientes relaxadas"
+    ],
+    "tomDeVoz": "Didático-alarmista e sério, de clínica de saúde. Narração direta na 2ª pessoa (\"seu\", \"você\"), com estética visual premium e acolhedora (luz quente, toalhas brancas).",
+    "objecoesQuebradas": [
+      "\"Minha dor de cabeça/costas não tem nada a ver com massagem\": o anúncio religa a dor ao pescoço",
+      "\"Massagem é só luxo\": o anúncio reposiciona como tratamento especializado em dor"
+    ],
+    "palavrasChave": [
+      "pescoço",
+      "travando",
+      "corpo inteiro",
+      "dor nas costas",
+      "dor de cabeça",
+      "pedindo socorro",
+      "liberação de pescoço e crânio",
+      "de uma vez por todas",
+      "agende sua sessão"
+    ]
+  },
+  "publicoProvavel": "Adultos de 25 a 55 anos, com predominância feminina, que trabalham sentados ou no celular, sentem tensão cervical e dor de cabeça recorrente e buscam alívio físico mais do que estética. O público é local (clínica física), com intenção de agendar uma sessão terapêutica.",
+  "pontosFortes": [
+    "Gancho forte e universal: quase todo mundo sente o pescoço tenso, e a frase funciona sem som pelo lettering grande",
+    "Primeiro frame com movimento tátil (gua sha), que tem apelo ASMR e segura o scroll",
+    "Muita variedade de cenas em 20s (3 a 4 atendimentos diferentes), o que mantém o ritmo e passa sensação de volume e experiência",
+    "Rostos relaxados de olhos fechados vendem o resultado emocional sem precisar de depoimento",
+    "Legenda dinâmica sincronizada e logo fixo garantem leitura e recall de marca",
+    "Duração enxuta (~20s), adequada para Reels/Stories"
+  ],
+  "pontosFracos": [
+    "Promessa \"resolver de uma vez por todas\" é exagerada e de cunho quase médico, com risco de reprovação na Meta e de frustrar a cliente",
+    "Sem oferta, sem preço e sem prova social (nenhum depoimento ou número), o que torna o CTA fraco para conversão fria",
+    "Inconsistência visual: mistura cenas cinematográficas com takes de celular mais crus, e o terapeuta de terno e tatuagem destoa do clima de spa",
+    "A caixa \"AGENDE SUA SESSÃO\" cobre o centro do vídeo e o rosto da cliente",
+    "O CTA não diz onde nem como agendar (o link vai para um chat genérico), com fricção alta",
+    "A narração repete \"todas todas\", sinal de produção pouco revisada"
+  ],
+  "nota": 6.5,
+  "justificativaNota": "O gancho é muito bom e o visual de serviço sendo feito é eficiente, com ritmo correto para 20s. Perde pontos pela promessa exagerada e arriscada, pela falta de oferta e de prova social e pelo CTA genérico. Também está no ar há só 1h, com menos de 100 impressões, então ainda não há sinal de performance. Vale como referência de gancho de 'causa oculta' e de montagem de cenas de toque, não como modelo completo de conversão.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Estrutura de gancho 'causa oculta': ligar um incômodo cotidiano (cansaço, tensão, ombro duro) a algo que a cliente não percebia, usando 'pode' para não virar promessa médica",
+      "Abrir com close tátil em movimento (mãos trabalhando na pele, óleo, toalha) já no frame 0, sem logo ou intro",
+      "Lettering grande e elegante no gancho e depois legenda dinâmica na base para o resto da fala",
+      "Montagem com 3 a 4 clientes e cenas diferentes em 20s para passar volume e dinamismo",
+      "Mostrar o resultado emocional no rosto (olhos fechados, respiração solta) em vez de explicar",
+      "Estrutura PAS de 20s: gancho (0-3s), agitação (3-11s), solução e marca (11-15s), CTA (15-20s)"
+    ],
+    "oQueEvitar": [
+      "Promessas terapêuticas ou médicas (\"resolver de uma vez por todas\", \"curar dor de cabeça\"). A Bluma oferece bem-estar e relaxamento, não tratamento de dor",
+      "Tom alarmista (\"seu corpo está pedindo socorro\") em excesso, que foge do tom acolhedor da Bluma",
+      "CTA sem oferta e sem caminho claro. A Bluma tem o 30% off e o 'agende em 3 toques' e deve usá-los",
+      "Tarja sólida tampando o rosto da cliente na hora do CTA",
+      "Misturar estéticas muito diferentes sem coerência (terno escuro x spa)",
+      "Deixar de mostrar o diferencial (a profissional indo até a casa), que é o que a Vibe não tem"
+    ],
+    "adaptacaoBluma": "Usar o mesmo gancho de 'tensão escondida' para vender a Massagem em casa, com o diferencial que a clínica não tem: a cliente não precisa sair de casa, enfrentar trânsito e voltar tensa. A virada narrativa fica assim: 'a tensão que você acumula no dia (home office, celular, trânsito) fica no seu pescoço e nos ombros, e o relaxamento pode chegar até você'. Cenas: cliente em casa real (sala ou quarto iluminado, notebook fechado ao lado), profissional Bluma chegando com a maca dobrável e montando o espaço, close de mãos com óleo no pescoço e nos ombros, rosto relaxado no próprio sofá ou cama. Fechar com o app ('agende em 3 toques') e a oferta de 30% off no primeiro agendamento. O tom deve ser acolhedor e sofisticado, trocando 'socorro' por 'pausa'. Dá para replicar a mesma estrutura no Spa dos pés ('seus pés carregam o seu dia inteiro').",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:03",
+        "funcao": "Gancho (causa oculta)",
+        "visual": "Close de mãos com óleo deslizando na nuca e no ombro de uma mulher deitada numa maca montada na sala de casa (sofá e plantas desfocados ao fundo).",
+        "fala": "Sabe aquele peso no fim do dia? Ele mora aqui.",
+        "textoNaTela": "O CANSAÇO DO SEU DIA MORA NO SEU PESCOÇO"
+      },
+      {
+        "inicio": "00:03",
+        "fim": "00:07",
+        "funcao": "Problema (identificação)",
+        "visual": "Corte rápido de 2 cenas: mulher no home office massageando a própria nuca, depois olhando o celular com o ombro encolhido.",
+        "fala": "Horas no notebook, no celular, no trânsito… e o corpo vai acumulando.",
+        "textoNaTela": "notebook • celular • trânsito"
+      },
+      {
+        "inicio": "00:07",
+        "fim": "00:10",
+        "funcao": "Agitação + virada (sem sair de casa)",
+        "visual": "Campainha/porta abrindo: profissional Bluma sorridente chega com maca dobrável e bolsa. Corte para ela montando a maca com toalha branca na sala.",
+        "fala": "E se, em vez de sair pra relaxar, o relaxamento viesse até você?",
+        "textoNaTela": "a pausa chega até a sua porta"
+      },
+      {
+        "inicio": "00:10",
+        "fim": "00:14",
+        "funcao": "Demonstração / resultado emocional",
+        "visual": "Sequência de closes: mãos no pescoço e nos ombros, massagem nas têmporas, rosto de olhos fechados respirando fundo. Usar 2 clientes diferentes.",
+        "fala": "Massagem com profissional selecionada, no conforto da sua casa.",
+        "textoNaTela": "Massagem em casa com a Bluma"
+      },
+      {
+        "inicio": "00:14",
+        "fim": "00:18",
+        "funcao": "Oferta + facilidade",
+        "visual": "Mão segurando o celular com a tela do app Bluma: escolhe Massagem, horário, confirma (3 toques). Selo de oferta no canto, sem cobrir o rosto.",
+        "fala": "Agenda em 3 toques no app e ganha 30% off no primeiro agendamento.",
+        "textoNaTela": "3 toques • 30% OFF no 1º agendamento"
+      },
+      {
+        "inicio": "00:18",
+        "fim": "00:20",
+        "funcao": "CTA + marca",
+        "visual": "Cliente no sofá, já relaxada, sorrindo de olhos fechados. Logo Bluma entra suave.",
+        "fala": "Bluma. A beleza vai até você.",
+        "textoNaTela": "Baixe o app Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "\"O cansaço do seu dia não vai embora sozinho. Ele mora no seu pescoço.\"",
+      "\"Você relaxa na massagem… e tensiona tudo de novo no trânsito de volta.\"",
+      "\"Home office deixou seus ombros assim? (close no ombro encolhido)\"",
+      "\"Seus pés carregam sua rotina inteira. Quando foi a última vez que você cuidou deles?\" (Spa dos pés)",
+      "\"POV: a massagista toca a campainha e você nem tirou o pijama.\""
+    ],
+    "headlinesSugeridas": [
+      "Massagem em casa: o relaxamento chega até você",
+      "Seu pescoço pede uma pausa. Agende em 3 toques",
+      "Relaxe sem enfrentar trânsito: 30% off no 1º agendamento",
+      "Seu spa em casa, do jeito que sua rotina precisa",
+      "A tensão do dia fica. Você não precisa sair para tirá-la"
+    ],
+    "briefingCaptacao": "Formato 9:16, 18 a 22s, cortes a cada 2 a 3s. Elenco: 2 a 3 clientes mulheres de 25 a 50 anos, com diversidade de tom de pele e cabelo, e 1 a 2 profissionais com uniforme Bluma (tom neutro claro, coerente com spa, nada de terno escuro). Locação: apartamentos reais e bem iluminados (sala com sofá, plantas, luz natural de fim de tarde ou abajur quente) para reforçar o 'em casa'. Enquadramentos obrigatórios: (1) close macro das mãos com óleo no pescoço e nos ombros para abrir o vídeo, com áudio de ASMR suave; (2) chegada na porta (POV de dentro do apartamento); (3) montagem da maca com toalha branca; (4) close do rosto relaxado, olhos fechados, respiração; (5) tela do app em uso real (3 toques) na mão da cliente; (6) plano final da cliente sorrindo no sofá. Gravar também versões alternativas da abertura para testar ganchos. Lettering do gancho grande e elegante no terço central; legenda dinâmica no terço inferior; oferta como selo discreto sem cobrir rostos. Narração feminina calma e próxima. Trilha lo-fi/ambiente. Evitar qualquer fala que prometa tratar ou curar dores."
+  }
+}

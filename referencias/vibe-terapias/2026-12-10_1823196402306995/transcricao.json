@@ -1,0 +1,25 @@
+{
+  "texto": "Seu pescoço pode estar travando seu corpo inteiro. Acredite, sua dor nas costas e até mesmo aquela dor de cabeça pode estar vindo do seu pescoço. Seu corpo se dá pedindo socô. Descubra com a vibe terapias, como resolver de uma vez por todas todas essas dores que você está sentindo.",
+  "trechos": [
+    {
+      "inicio": 0,
+      "fim": 3.2,
+      "texto": "Seu pescoço pode estar travando seu corpo inteiro."
+    },
+    {
+      "inicio": 3.2,
+      "fim": 8.8,
+      "texto": "Acredite, sua dor nas costas e até mesmo aquela dor de cabeça pode estar vindo do seu pescoço."
+    },
+    {
+      "inicio": 8.8,
+      "fim": 11,
+      "texto": "Seu corpo se dá pedindo socô."
+    },
+    {
+      "inicio": 11,
+      "fim": 18,
+      "texto": "Descubra com a vibe terapias, como resolver de uma vez por todas todas essas dores que você está sentindo."
+    }
+  ]
+}
