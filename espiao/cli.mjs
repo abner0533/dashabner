@@ -144,6 +144,11 @@ function deduplicar(anuncios) {
 async function processar(anuncio, pasta, config, contextoMarca, log) {
   log("abrindo anúncio na Biblioteca…");
   const midia = await coletarMidia(anuncio.snapshotUrl);
+  if (midia.indisponivel && !midia.videos.length && !midia.imagens.length) {
+    throw new Error(
+      "a Biblioteca não mostrou este anúncio (sem impressões ainda, restrito por região ou removido). Tente de novo mais tarde.",
+    );
+  }
   if (!anuncio.textos.length && midia.textoPagina) anuncio.textoPagina = midia.textoPagina;
 
   await mkdir(pasta, { recursive: true });

@@ -21,9 +21,12 @@ export async function fecharNavegador() {
   navegador = null;
 }
 
+// A Biblioteca às vezes não mostra o anúncio (ainda sem impressões, restrito por região ou removido).
+const PAGINA_SEM_ANUNCIO = /não está na Biblioteca de Anúncios|isn't in the Ad Library|is not in the Ad Library/i;
+
 /**
  * Abre a página do anúncio na Biblioteca e coleta as URLs de mídia e o texto visível.
- * @returns {Promise<{videos: string[], imagens: string[], poster: string|null, textoPagina: string}>}
+ * @returns {Promise<{videos: string[], imagens: string[], poster: string|null, textoPagina: string, indisponivel: boolean}>}
  */
 export async function coletarMidia(snapshotUrl) {
   const browser = await abrirNavegador();
@@ -51,7 +54,7 @@ export async function coletarMidia(snapshotUrl) {
         .filter((s) => s && !s.startsWith("blob:"));
       const poster = document.querySelector("video")?.poster || null;
       const imagens = [...document.querySelectorAll("img")]
-        .filter((img) => img.naturalWidth >= 300 && /fbcdn|scontent/.test(img.src))
+        .filter((img) => img.naturalWidth >= 300 && /scontent/.test(img.src))
         .map((img) => img.src);
       return { videos, poster, imagens, textoPagina: document.body.innerText.slice(0, 8000) };
     });
@@ -61,6 +64,7 @@ export async function coletarMidia(snapshotUrl) {
       imagens: [...new Set(dados.imagens)],
       poster: dados.poster,
       textoPagina: dados.textoPagina,
+      indisponivel: PAGINA_SEM_ANUNCIO.test(dados.textoPagina),
     };
   } finally {
     await contexto.close();
