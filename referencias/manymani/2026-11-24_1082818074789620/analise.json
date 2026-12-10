@@ -1,0 +1,244 @@
+{
+  "resumo": "A ManyMani vende adesivos de unha (película pronta para aplicar em casa, sem esperar secar) e usa este vídeo para lançar uma nova coleção com 5 designs exclusivos. O anúncio abre com 3 microcenas de dor do dia a dia (falta de tempo, esquecer de marcar horário, odiar esperar secar) e corta para as duas fundadoras, com cara de bastidor, revelando o lançamento como um 'segredo' e mandando a pessoa correr para o site.",
+  "categorias": [
+    "ugc",
+    "oferta",
+    "institucional"
+  ],
+  "relevanciaParaBluma": 7,
+  "formato": "UGC/lo-fi vertical gravado com celular: esquete de dores (POV/over-the-shoulder) + fundadoras falando para a câmera (founder-led), sem letterings, com o logo no cartão final",
+  "duracao": "22,4s",
+  "gancho": {
+    "texto": "Fala (00:00-00:02), transcrição automática: 'Puts, preciso fazer a linha' (provavelmente 'preciso fazer a unha'). Visual: mulher de óculos, de costas/over-the-shoulder, no notebook de um home office com vista para a cidade, para de digitar e olha para as próprias unhas com a mão fechada. Não há texto na tela.",
+    "tipo": "dor / identificação (situação cotidiana encenada)",
+    "porQueFunciona": "É uma frase que toda mulher do público já disse em voz alta. O enquadramento por cima do ombro parece um story real, não um anúncio, então a pessoa não pula. E a dor ('preciso fazer a unha' no meio do trabalho) é reconhecida em menos de 2 segundos, antes de aparecer qualquer marca."
+  },
+  "estruturaNarrativa": "PAS rápido (problema empilhado em 3 microcenas → virada → solução/lançamento) com fechamento founder-led de 'segredo revelado' + urgência ('corre pro site')",
+  "roteiro": [
+    {
+      "inicio": "00:00",
+      "fim": "00:02",
+      "funcao": "gancho / dor 1 (falta de tempo)",
+      "visual": "Por cima do ombro: mulher de óculos trabalhando no notebook sobre uma base de corte rosa, janela com vista urbana e vaso de flores. Ela para e olha para as unhas com a mão fechada.",
+      "fala": "Puts, preciso fazer a linha. [provável: 'preciso fazer a unha']",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:02",
+      "fim": "00:05",
+      "funcao": "dor 2 (esqueceu de agendar)",
+      "visual": "Mesma mulher sentada perto do tapete rosa felpudo, com caderno vermelho aberto e caneta rosa na mão, como se checasse a agenda.",
+      "fala": "Não me droga, esqueci de marcar o horário. [provável: 'Ai, droga, esqueci de marcar o horário']",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:05",
+      "fim": "00:08",
+      "funcao": "dor 3 (esperar secar)",
+      "visual": "Na janela, câmera por cima do ombro: ela segura um objeto branco, impaciente, com a rua movimentada lá embaixo e a câmera tremida, que reforça a impaciência.",
+      "fala": "Cara, mas eu lutei esperar secar. [provável: 'eu odeio esperar secar']",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:08",
+      "fim": "00:10",
+      "funcao": "virada / apresentação da solução",
+      "visual": "Plano aberto: duas mulheres (as fundadoras, aparentemente) em pé no mesmo apartamento, sorrindo e mostrando cartelas de adesivos de unha em leque.",
+      "fala": "Puts, hoje a gente criou a linha, hein? [trecho ininteligível na transcrição; provavelmente apresenta a Many como solução]",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:10",
+      "fim": "00:13",
+      "funcao": "anúncio do lançamento",
+      "visual": "Mesmo plano aberto, as duas olhando para a câmera com as cartelas na mão e expressão de 'novidade'.",
+      "fala": "E hoje a gente tá fazendo um lançamento super especial.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:13",
+      "fim": "00:16",
+      "funcao": "curiosidade / exclusividade",
+      "visual": "Close na fundadora de cabelo longo e franja, com gesto de mão e depois a mão ao lado da boca, como quem conta um segredo. As cartelas coloridas aparecem embaixo do quadro.",
+      "fala": "E a gente guardou esse segredo por muito tempo.",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:16",
+      "fim": "00:18",
+      "funcao": "CTA com urgência",
+      "visual": "Close na outra fundadora (cabelo curto, franja), com cara de surpresa/biquinho, segurando as cartelas perto do rosto.",
+      "fala": "Corre pro site!",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:18",
+      "fim": "00:20",
+      "funcao": "prova do lançamento / detalhe da oferta",
+      "visual": "A mesma fundadora sorri com cumplicidade e mostra as cartelas de adesivos com estampas (xadrez, cores, desenhos).",
+      "fala": "Sim, cinco desenhos específicos. [provável: 'cinco designs exclusivos', como diz a legenda do post]",
+      "textoNaTela": ""
+    },
+    {
+      "inicio": "00:20",
+      "fim": "00:22",
+      "funcao": "assinatura de marca",
+      "visual": "Fundo desfocado da cena anterior, com o logo 'MANY MANI' em laranja/vermelho no centro.",
+      "fala": "",
+      "textoNaTela": "MANY MANI"
+    }
+  ],
+  "copy": {
+    "angulo": "Fazer as unhas sem esforço: a solução para quem não tem tempo, esquece de agendar e odeia esperar secar, junto com o lançamento de uma coleção exclusiva",
+    "dorOuDesejo": "Dor: unha feita vira mais uma tarefa difícil na rotina (falta tempo, falta paciência, esquecer de marcar horário, esperar secar). Desejo: unha bonita e com novidade sem complicação.",
+    "promessa": "'Fazer as unhas não precisa entrar na sua lista de tarefas difíceis' e 'a Many tem uma solução pra você'",
+    "oferta": "Sem desconto explícito. A oferta é a novidade: 'nova coleção com 5 designs exclusivos'",
+    "cta": "'Corre pro site!' (vídeo) / 'Corre para o site e conheça a coleção: manymani.com.br 🧡' (texto)",
+    "gatilhos": [
+      "Identificação: 'Se falta tempo, sobra preguiça ou a paciência para esperar a unha secar já acabou'",
+      "Novidade: 'E tem novidade: nossa nova coleção chegou'",
+      "Exclusividade: '5 designs exclusivos'",
+      "Curiosidade/segredo: 'a gente guardou esse segredo por muito tempo'",
+      "Urgência: 'Corre pro site!'",
+      "Autoridade/proximidade das fundadoras: as donas da marca aparecem falando direto com a câmera"
+    ],
+    "tomDeVoz": "Leve, bem-humorado, de amiga, com gírias ('Puts', 'Cara', 'droga') e energia de bastidor/story",
+    "objecoesQuebradas": [
+      "Não tenho tempo para ir ao salão",
+      "Esqueci de marcar horário e agora não tem vaga",
+      "Odeio esperar o esmalte secar",
+      "É sempre a mesma coisa (resolvida com a coleção nova/exclusiva)"
+    ],
+    "palavrasChave": [
+      "fazer as unhas",
+      "falta tempo",
+      "esperar secar",
+      "marcar horário",
+      "lançamento",
+      "nova coleção",
+      "5 designs exclusivos",
+      "segredo",
+      "corre pro site"
+    ]
+  },
+  "publicoProvavel": "Mulheres de 22 a 40 anos, urbanas, que trabalham em escritório ou home office, gostam de unhas com design e têm pouco tempo ou paciência para salão e esmalte tradicional",
+  "pontosFortes": [
+    "Gancho de dor reconhecível em menos de 2s, sem cara de anúncio",
+    "Três dores empilhadas em 8s, com ritmo rápido e cortes curtos",
+    "Cenário de home office/apartamento urbano com que o público se identifica",
+    "Fundadoras na câmera trazem autenticidade e proximidade",
+    "O 'segredo guardado' gera curiosidade e valoriza o lançamento",
+    "Produto bem visível nas mãos, sem precisar de lettering",
+    "A legenda do post repete as mesmas dores do vídeo, e as duas peças se reforçam"
+  ],
+  "pontosFracos": [
+    "Não há legendas ou letterings na tela, o que é grave porque a maioria assiste sem som (e o áudio é pouco claro: a transcrição automática errou várias falas)",
+    "Não mostra o produto sendo aplicado nem o resultado na unha, então falta demonstração",
+    "A transição das dores para as fundadoras é brusca e não fica claro o que a Many é para quem não conhece",
+    "As 3 primeiras cenas usam o mesmo enquadramento por cima do ombro e a mesma pessoa, o que confunde visualmente",
+    "A oferta é fraca para conversão de primeira compra (só 'novidade', sem incentivo)",
+    "O logo só aparece no final"
+  ],
+  "nota": 6.5,
+  "justificativaNota": "A estrutura de 'dores empilhadas + revelação' é ótima e fácil de replicar, e o gancho é forte. Mas a execução perde por não ter legendas, ter áudio pouco claro e não demonstrar o produto nem o resultado. Vale como referência de estrutura e ritmo, não como peça acabada. Está no ar há 16 dias, o que sugere desempenho razoável, provavelmente puxado pela base de seguidores no lançamento.",
+  "direcionamento": {
+    "oQueCopiar": [
+      "Abrir com uma fala de dor dita em voz alta, como pensamento espontâneo, no cenário real da cliente (home office, sala)",
+      "Empilhar 3 microdores em cortes de 2 a 3s cada antes de apresentar a solução",
+      "Fazer a virada com uma pessoa 'da marca' (fundadora, profissional parceira) falando direto para a câmera",
+      "Usar o tom de 'segredo/novidade' para lançar um serviço ou parceria (ex.: novo serviço, nova profissional parceira)",
+      "Manter estética lo-fi de story (celular, luz natural, câmera levemente tremida)",
+      "Repetir as dores do vídeo no texto principal para reforçar a mensagem"
+    ],
+    "oQueEvitar": [
+      "Publicar sem legenda e sem lettering (a Bluma precisa de legendas grandes e de um texto-chave em cada cena)",
+      "Pular a demonstração: a Bluma precisa mostrar a profissional chegando e o serviço sendo feito",
+      "Mudar de cena sem explicar o que é a marca (deixar claro 'app que leva a profissional até você')",
+      "Gírias pesadas que fujam do tom acolhedor e sofisticado da Bluma",
+      "Prometer horários ou disponibilidade imediata que a operação não garante ('chega em 10 minutos' etc.)",
+      "Copiar falas, a cena da janela ou o formato 'fundadoras com cartelas' da ManyMani"
+    ],
+    "adaptacaoBluma": "Usar a mesma mecânica de 'três dores e uma virada', trocando o produto pela chegada da profissional. As dores da Bluma são de logística: não ter tempo de ir ao salão, esquecer de agendar e não ter horário livre, e perder uma hora no trânsito ou na espera. A virada é a campainha tocando e a profissional da Bluma entrando com o kit, seguida da cena da manicure sendo feita enquanto a cliente continua no notebook ('unha no seu home office'). Fecha com a tela do app mostrando o agendamento em 3 toques e a oferta de 30% off no primeiro agendamento. Variação de lançamento: no lugar das fundadoras, uma profissional parceira (ou uma parceria conhecida, como 'Renata França na sua casa') revela o novo serviço no tom de 'a gente guardou esse segredo', mantendo o clima de novidade e exclusividade.",
+    "roteiroSugerido": [
+      {
+        "inicio": "00:00",
+        "fim": "00:02",
+        "funcao": "gancho / dor 1",
+        "visual": "Por cima do ombro: mulher no home office, em reunião no notebook, olha para a unha descascada e esconde a mão da câmera.",
+        "fala": "Gente, olha o estado da minha unha… e eu sem um minuto livre hoje.",
+        "textoNaTela": "Sem tempo nem pra unha?"
+      },
+      {
+        "inicio": "00:02",
+        "fim": "00:04",
+        "funcao": "dor 2",
+        "visual": "Ela pega o celular, abre a agenda e suspira.",
+        "fala": "E o salão só tem horário semana que vem.",
+        "textoNaTela": "Salão lotado 😩"
+      },
+      {
+        "inicio": "00:04",
+        "fim": "00:06",
+        "funcao": "dor 3",
+        "visual": "Close na janela com o trânsito parado lá embaixo.",
+        "fala": "E ainda enfrentar esse trânsito? Não.",
+        "textoNaTela": "+1h no trânsito? Não."
+      },
+      {
+        "inicio": "00:06",
+        "fim": "00:08",
+        "funcao": "virada",
+        "visual": "Ela sorri, abre o app da Bluma e agenda em 3 toques, com a tela visível em close.",
+        "fala": "Por isso eu agendo pelo app.",
+        "textoNaTela": "Agende em 3 toques"
+      },
+      {
+        "inicio": "00:08",
+        "fim": "00:11",
+        "funcao": "chegada (delivery)",
+        "visual": "A campainha toca e a profissional da Bluma entra com a maleta, com sorriso e cumprimento.",
+        "fala": "Oi! Cheguei!",
+        "textoNaTela": "A beleza vai até você"
+      },
+      {
+        "inicio": "00:11",
+        "fim": "00:16",
+        "funcao": "demonstração",
+        "visual": "Cortes rápidos: manicure sendo feita na mesa do home office, a cliente digitando com a outra mão, close no esmalte sendo aplicado.",
+        "fala": "Enquanto eu trabalho, ela faz a minha unha. Sem sair de casa.",
+        "textoNaTela": "Unha no seu home office 💅"
+      },
+      {
+        "inicio": "00:16",
+        "fim": "00:19",
+        "funcao": "resultado / prova",
+        "visual": "Ela mostra as unhas prontas para a câmera, satisfeita.",
+        "fala": "Pronto. Linda e nem saí da reunião.",
+        "textoNaTela": ""
+      },
+      {
+        "inicio": "00:19",
+        "fim": "00:22",
+        "funcao": "oferta + CTA",
+        "visual": "Tela do app com o logo da Bluma, a oferta e o botão de baixar.",
+        "fala": "Baixa a Bluma e ganha 30% off no primeiro agendamento.",
+        "textoNaTela": "30% OFF no 1º agendamento | Baixe a Bluma"
+      }
+    ],
+    "ganchosAlternativos": [
+      "'Minha unha tá assim e eu tenho reunião em 1 hora…' (close na unha descascada)",
+      "'Esqueci de marcar o salão. De novo.'",
+      "'Eu não acredito que ainda tinha gente indo ao salão no trânsito'",
+      "'POV: a manicure chegou e eu nem tirei o pijama'",
+      "'A gente guardou esse segredo por um tempo… agora tem spa dos pés na sua casa'"
+    ],
+    "headlinesSugeridas": [
+      "Sem tempo pro salão? A manicure vai até você.",
+      "Esqueceu de agendar? Agende em 3 toques.",
+      "Unha feita no seu home office, sem pausar o dia.",
+      "Seu spa em casa, do jeito que a sua rotina pede.",
+      "30% off no seu primeiro agendamento na Bluma."
+    ],
+    "briefingCaptacao": "Elenco: uma cliente de 28 a 40 anos com cara de profissional urbana, natural (não modelo), e uma profissional da Bluma de uniforme ou visual da marca com maleta. Locação: apartamento real com home office, janela com luz natural e algum detalhe de decoração acolhedora. Enquadramentos: abrir por cima do ombro, estilo story (celular na vertical, 9:16, levemente na mão); close nas unhas antes e depois; close na tela do app no agendamento; plano médio da chegada na porta; detalhes do serviço (pincel, esmalte, mãos). Duração: 20 a 25s. Ritmo: as 3 dores em até 6s, com cortes a cada 2s, e a chegada visível antes de 10s. Áudio: falas naturais captadas com lapela e legendas grandes queimadas em todas as falas, porque o vídeo precisa funcionar sem som. Grave versões alternativas do gancho (5 ganchos) mantendo o miolo, para testar. Encerrar com o cartão da oferta e o logo por 2 a 3s."
+  }
+}

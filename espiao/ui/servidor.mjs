@@ -145,7 +145,7 @@ async function checarAmbiente() {
   }
   return {
     itens: [
-      { chave: "claude", nome: "Claude Code (análise no plano)", ...claude, dica: "Instale o Claude Code e faça /login com a conta do plano." },
+      { chave: "claude", nome: "Claude Code (análise no plano)", ...claude, dica: "Rode o INSTALAR e depois o LOGIN-CLAUDE, na pasta do espião (login uma vez só)." },
       { chave: "ffmpeg", nome: "ffmpeg (vídeo e áudio)", ...ffmpeg, dica: "brew install ffmpeg · winget install ffmpeg · apt install ffmpeg" },
       { chave: "whisper", nome: "faster-whisper (transcrição local)", ...whisper, dica: "pip install faster-whisper" },
       { chave: "navegador", nome: "Navegador do Playwright", ...navegador, dica: "npx playwright install chromium" },
@@ -190,7 +190,13 @@ function rodarProcesso(cmd, args, { stdin, json } = {}) {
             if (b.type === "tool_use") emitir("ferramenta", b.name.split("__").pop());
           }
         } else if (ev.type === "result") {
-          emitir(ev.is_error ? "erro" : "claude", ev.is_error ? `Claude Code: ${ev.result || ev.subtype}` : "Fila montada.");
+          const semLogin = ev.is_error && /not logged in|\/login/i.test(String(ev.result));
+          emitir(
+            ev.is_error ? "erro" : "claude",
+            semLogin
+              ? "O Claude Code não está logado. Na pasta do espião, dê dois cliques em LOGIN-CLAUDE (uma vez só) e depois clique em Rodar de novo."
+              : ev.is_error ? `Claude Code: ${ev.result || ev.subtype}` : "Fila montada.",
+          );
         }
       } catch {
         emitir("log", l);

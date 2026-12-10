@@ -68,7 +68,8 @@ anúncio). A transcrição roda localmente no seu computador com o faster-whispe
 
 **Sem terminal:** dê dois cliques em `espiao/instalar/INSTALAR-windows.cmd` (Windows) ou clique com o botão
 direito em `espiao/instalar/INSTALAR-mac.command` e escolha Abrir (Mac). Ele instala tudo o que está abaixo, cria o
-atalho "Espião Bluma" na área de trabalho e abre a interface. Depois, faça login no Claude Code uma vez.
+atalho "Espião Bluma" na área de trabalho e abre a interface. Depois, faça login no Claude Code uma vez com dois
+cliques em `LOGIN-CLAUDE-windows.cmd` (ou `LOGIN-CLAUDE-mac.command`), na mesma pasta.
 
 Ou, passo a passo:
 
